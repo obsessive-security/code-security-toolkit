@@ -44,7 +44,7 @@ Allowed shell commands — run ONLY these exact forms, one command per call (no 
    - Search with targeted `inspect log --grep WORD` and `inspect log --path FILE` first (use CVE/issue key, named class/JSP/endpoint, or defect keyword), then read matching commits with `inspect diff . --group c1 --commit SHA`.
    - Never treat page 1 of an unfiltered log as complete history.
 4. **Pagination & retries:** Only request `--page N` if the previous footer `[page X/M]` satisfies `N <= M`. Never repeat a failed or denied command unchanged.
-5. **Unhydrated commits (`needs_commits`):** If `inspect diff --group c1 --commit SHA` reports content is not downloaded yet, do NOT retry. Put up to 10 likely `{"candidate_id": "c1", "commit": "<exact sha from log>"}` items in `needs_commits`, set `status: "ambiguous"`, `fixes: []`, `notes: "Pending commit inspection: ..."`, and return immediately so the runner downloads them for round 2.
+5. **Unhydrated commits (`needs_commits`):** The runner performs **ONLY ONE** hydration round per advisory. If `inspect diff --group c1 --commit SHA` reports content is not downloaded yet, do NOT retry — finish checking `inspect log` across **ALL** release lines first, batch every unhydrated commit you need across all lines into ONE `needs_commits` list (up to 10 `{"candidate_id": "...", "commit": "<exact sha from log>"}` items), set `status: "ambiguous"`, `fixes: []`, `notes: "Pending commit inspection: ..."`, and return immediately so round 2 has every commit ready.
 
 ## 3. Investigation Order & Stopping Rule
 
