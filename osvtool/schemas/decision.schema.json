@@ -1,0 +1,93 @@
+{
+  "title": "osvtool judge decision",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "fixes", "labels", "evidence", "needs_commits", "notes"],
+  "properties": {
+    "status": {"type": "string", "enum": ["fixed", "no_fix_found", "not_code_fix", "ambiguous", "refused"]},
+    "fixes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["candidate_ids", "commit", "fix_source", "confidence", "selected", "dropped", "selection_reason"],
+        "properties": {
+          "candidate_ids": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^c[0-9]+$"}},
+          "commit": {"anyOf": [{"type": "string", "pattern": "^[0-9a-f]{7,40}$"}, {"type": "null"}]},
+          "fix_source": {"type": "string",
+                         "enum": ["commit_ref", "svn", "vhash", "pr", "compare", "log_grep", "tag_diff", "tag_log"]},
+          "confidence": {"type": "string", "enum": ["high", "medium", "low"]},
+          "selected": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["path", "hunks"],
+              "properties": {
+                "path": {"type": "string", "minLength": 1},
+                "hunks": {"anyOf": [
+                  {"type": "string", "enum": ["all"]},
+                  {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}}
+                ]}
+              }
+            }
+          },
+          "dropped": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["path", "reason"],
+              "properties": {
+                "path": {"type": "string"},
+                "reason": {"type": "string", "enum": ["test", "unrelated", "version_bump", "refactor", "docs", "other"]}
+              }
+            }
+          },
+          "selection_reason": {"type": "string"}
+        }
+      }
+    },
+    "labels": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["vuln_class", "cwe_primary", "detectability", "problem_text", "code_hints", "incomplete_fix_of"],
+      "properties": {
+        "vuln_class": {"type": ["string", "null"]},
+        "cwe_primary": {"anyOf": [{"type": "string", "pattern": "^CWE-[0-9]+$"}, {"type": "null"}]},
+        "detectability": {"anyOf": [{"type": "string", "enum": ["diff_local", "needs_context", "hard"]}, {"type": "null"}]},
+        "problem_text": {"type": ["string", "null"]},
+        "code_hints": {"type": "array", "items": {"type": "string"}},
+        "incomplete_fix_of": {"type": ["string", "null"]}
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["candidate_id", "verdict", "reason"],
+        "properties": {
+          "candidate_id": {"type": "string"},
+          "verdict": {"type": "string", "enum": ["accepted", "rejected"]},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "needs_commits": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["candidate_id", "commit"],
+        "properties": {
+          "candidate_id": {"type": "string", "pattern": "^c[0-9]+$"},
+          "commit": {"type": "string", "pattern": "^[0-9a-f]{7,40}$"}
+        }
+      }
+    },
+    "notes": {"type": "string"}
+  }
+}

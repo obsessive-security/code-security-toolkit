@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osvtool"
+version = "2.0.0"
+description = "Open-source code security toolkit and code vulnerability dataset extraction pipeline (Java, Kotlin, multi-ecosystem)"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Dmitry Protsenko", email = "tech@protsenko.dev"}]
+requires-python = ">=3.10"
+classifiers = [
+  "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+dependencies = [
+  "tree-sitter",
+  "tree-sitter-java",
+  "tree-sitter-kotlin",
+  "jsonschema",
+]
+
+[project.urls]
+Homepage = "https://github.com/NordCoderd/code-security-toolkit"
+Repository = "https://github.com/NordCoderd/code-security-toolkit"
+Dataset = "https://huggingface.co/datasets/NordCoderd/code-security-dataset"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+export = ["pyarrow"]
+
+[project.scripts]
+osvtool = "osvtool.cli:main"
+
+[tool.setuptools]
+packages = ["osvtool"]
+
+[tool.setuptools.package-data]
+osvtool = ["schemas/*.json"]

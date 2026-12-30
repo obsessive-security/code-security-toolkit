@@ -1,0 +1,631 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "osvtool advisory manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "aliases",
+    "cve_year",
+    "packages",
+    "osv_modified",
+    "summary",
+    "details",
+    "problem_text",
+    "cwe_ids",
+    "cwe_primary",
+    "vuln_class",
+    "severity",
+    "cvss_vectors",
+    "detectability",
+    "incomplete_fix_of",
+    "code_hints",
+    "status",
+    "reason",
+    "notes",
+    "repo",
+    "repo_source",
+    "fixes",
+    "file_kinds_touched",
+    "languages",
+    "has_java",
+    "has_kotlin",
+    "project_family",
+    "errors",
+    "pipeline_version",
+    "prompt_hash",
+    "judge",
+    "judge_model",
+    "judge_attempts",
+    "judge_cost_usd",
+    "created_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cve_year": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "osv_modified": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "summary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "details": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "problem_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cwe_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cwe_primary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "vuln_class": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "severity": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cvss_vectors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "detectability": {
+      "enum": [
+        "diff_local",
+        "needs_context",
+        "hard",
+        null
+      ]
+    },
+    "incomplete_fix_of": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "code_hints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "fixed",
+        "no_fix_found",
+        "not_code_fix",
+        "ambiguous",
+        "skipped_withdrawn",
+        "skipped_malicious",
+        "resolve_error",
+        "judge_failed",
+        "agent_budget_exceeded",
+        "refused",
+        "no_candidates"
+      ]
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "repo": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "repo_source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fixes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "dir",
+          "candidate_ids",
+          "fix_source",
+          "repo",
+          "commit",
+          "parent",
+          "commit_date",
+          "message",
+          "version_line",
+          "confidence",
+          "selection_reason",
+          "dropped",
+          "patch_id",
+          "diff_path",
+          "files",
+          "methods"
+        ],
+        "properties": {
+          "dir": {
+            "type": "string"
+          },
+          "candidate_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "range_commit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fix_source": {
+            "type": "string"
+          },
+          "repo": {
+            "type": "string"
+          },
+          "commit": {
+            "type": "string"
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "commit_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "message": {
+            "type": "string"
+          },
+          "version_line": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "selection_reason": {
+            "type": "string"
+          },
+          "dropped": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "reason"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "patch_id": {
+            "type": "string"
+          },
+          "diff_path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "old_path",
+                "change",
+                "file_kind",
+                "language",
+                "is_test",
+                "binary",
+                "symlink",
+                "rebuilt",
+                "rebuild_error",
+                "dropped_hunks",
+                "contains_unselected_changes",
+                "sources",
+                "hunks",
+                "unresolved_symbols"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "old_path": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "change": {
+                  "enum": [
+                    "modified",
+                    "added",
+                    "deleted",
+                    "renamed"
+                  ]
+                },
+                "file_kind": {
+                  "type": "string"
+                },
+                "language": {
+                  "type": "string"
+                },
+                "is_test": {
+                  "type": "boolean"
+                },
+                "binary": {
+                  "type": "boolean"
+                },
+                "symlink": {
+                  "type": "boolean"
+                },
+                "rebuilt": {
+                  "type": "boolean"
+                },
+                "rebuild_error": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "dropped_hunks": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "contains_unselected_changes": {
+                  "type": "boolean"
+                },
+                "sources": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "vulnerable",
+                    "fixed",
+                    "fixed_upstream"
+                  ],
+                  "properties": {
+                    "vulnerable": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "fixed": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "fixed_upstream": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  }
+                },
+                "hunks": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "index",
+                      "header",
+                      "old_start",
+                      "old_len",
+                      "new_start",
+                      "new_len",
+                      "path",
+                      "hunk_hash",
+                      "methods"
+                    ],
+                    "properties": {
+                      "index": {
+                        "type": "integer"
+                      },
+                      "header": {
+                        "type": "string"
+                      },
+                      "old_start": {
+                        "type": "integer"
+                      },
+                      "old_len": {
+                        "type": "integer"
+                      },
+                      "new_start": {
+                        "type": "integer"
+                      },
+                      "new_len": {
+                        "type": "integer"
+                      },
+                      "path": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "hunk_hash": {
+                        "type": "string"
+                      },
+                      "methods": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "unresolved_symbols": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "methods": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "signature",
+                "class",
+                "file",
+                "language",
+                "side_status",
+                "hunks",
+                "vulnerable",
+                "fixed"
+              ],
+              "properties": {
+                "signature": {
+                  "type": "string"
+                },
+                "class": {
+                  "type": "string"
+                },
+                "file": {
+                  "type": "string"
+                },
+                "language": {
+                  "enum": [
+                    "java",
+                    "kotlin"
+                  ]
+                },
+                "side_status": {
+                  "enum": [
+                    "modified",
+                    "added",
+                    "removed"
+                  ]
+                },
+                "hunks": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "vulnerable": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "path",
+                        "start_line",
+                        "end_line"
+                      ],
+                      "properties": {
+                        "path": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "start_line": {
+                          "type": "integer"
+                        },
+                        "end_line": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  ]
+                },
+                "fixed": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "path",
+                        "start_line",
+                        "end_line"
+                      ],
+                      "properties": {
+                        "path": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "start_line": {
+                          "type": "integer"
+                        },
+                        "end_line": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "file_kinds_touched": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "has_java": {
+      "type": "boolean"
+    },
+    "has_kotlin": {
+      "type": "boolean"
+    },
+    "project_family": {
+      "enum": [
+        "jenkins",
+        "apache",
+        "liferay",
+        "spring",
+        "xwiki",
+        "keycloak",
+        "other"
+      ]
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pipeline_version": {
+      "type": "string"
+    },
+    "prompt_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "judge": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "judge_model": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "judge_attempts": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "judge_cost_usd": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": "string"
+    }
+  }
+}
