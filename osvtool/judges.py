@@ -310,9 +310,12 @@ def _sha256_file(p: Path) -> str | None:
         return None
 
 
-def _run(cmd: list[str], cwd: Path, timeout: int) -> tuple[int | None, str, str]:
+def _run(cmd: list[str], cwd: Path, timeout: int,
+         extra_env: dict[str, str] | None = None) -> tuple[int | None, str, str]:
     """(returncode or None on timeout, stdout, stderr). Kills the whole process group on timeout."""
     env = {**os.environ, "OSVTOOL_INSPECT_ADV_DIR": str(Path(cwd).resolve())}
+    if extra_env:
+        env.update(extra_env)
     rc, out, err = run_killable(cmd, cwd=cwd, env=env, timeout=timeout)
     return rc, out.decode("utf-8", "replace"), err.decode("utf-8", "replace")
 
@@ -440,10 +443,14 @@ def _attempt(backend: Backend, adv_dir: Path, prompt: str, base_hash: str, model
     before = _snapshot(adv_dir)
     with tempfile.TemporaryDirectory(prefix="osvtool-judge-") as tmp:
         out_file = Path(tmp) / "answer.txt"
+        zdot = Path(tmp) / "zdot"
+        zdot.mkdir()
         cmd = backend.command(prompt, adv_dir, DECISION_SCHEMA_PATH, model, budget, out_file)
         decision, raw, cost, error, errs = None, "", None, None, []
         try:
-            rc, stdout, stderr = _run(cmd, adv_dir, timeout)
+            # Empty ZDOTDIR skips user login profiles (e.g. ~/.zprofile calling brew shellenv,
+            # which fails inside read-only sandboxes with temp-file errors on every shell call).
+            rc, stdout, stderr = _run(cmd, adv_dir, timeout, extra_env={"ZDOTDIR": str(zdot)})
         except OSError as e:
             rc, stdout, stderr = 127, "", f"cannot start {backend.executable}: {e}"
         if rc is None:
