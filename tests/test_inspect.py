@@ -219,3 +219,14 @@ def test_inspect_locked_to_adv_dir_and_env_repos(adv, capsys, monkeypatch, tmp_p
     d.symlink_to(other)
     code, out = run(capsys, "osv", str(d))
     assert code == 2 and "locked advisory directory unreadable" in out
+
+
+def test_diff_stat_lists_files_without_bodies(adv, capsys):
+    d, _, repos = adv
+    code, out = run(capsys, "diff", str(d), "--group", "c1", "--stat", "--repos-dir", str(repos))
+    assert code == 0
+    assert "files" in out.splitlines()[0]
+    assert "(java, modified)" in out
+    assert "--- hunk" not in out
+    assert "[page 1/1]" in out
+

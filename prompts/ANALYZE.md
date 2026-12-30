@@ -26,7 +26,7 @@ Allowed shell commands — run ONLY these exact forms, one command per call (no 
 
 - `osvtool inspect osv . [--page N]`
 - `osvtool inspect candidates . [--page N]`
-- `osvtool inspect diff . --group G [--file PATH] [--commit SHA] [--page N]`
+- `osvtool inspect diff . --group G [--file PATH] [--commit SHA] [--stat] [--page N]`
 - `osvtool inspect file . --group G PATH --side before|after [--commit SHA] [--lines A:B]`
 - `osvtool inspect log . --group G [--grep WORD] [--path TEXT] [--page N]`
 - `osvtool inspect grep . --group G WORD [--commit SHA]`
@@ -49,7 +49,7 @@ Allowed shell commands — run ONLY these exact forms, one command per call (no 
 ## 3. Investigation Order & Stopping Rule
 
 1. Run `osvtool inspect osv .` and `osvtool inspect candidates .`. Identify the affected component, entry point, defect mechanism, and explicit release lines (`line=`).
-2. Always read actual diffs with `osvtool inspect diff` before deciding `fixed` or `ambiguous` (except provisional `needs_commits`). Never decide from commit subjects or file names alone.
+2. Always read actual diffs with `osvtool inspect diff` before deciding `fixed` or `ambiguous` (except provisional `needs_commits`). Never decide from commit subjects or file names alone. On large commits (>8 files or with generated/catalog/test noise), run `osvtool inspect diff . --group G [--commit SHA] --stat` first to see every changed file in one call, then read only the relevant production files with `--file PATH` rather than paging through generated/test diffs or bailing out as `ambiguous`.
 3. Inspect the strongest candidate on each release line (direct `commit_ref`/`pr`/`svn`/`vhash` first, then `log_grep`/`tag_log`, then targeted `inspect log` inside `tag_diff`).
 4. Check whether the fix was later amended on that release line (`inspect log --grep KEY` and `inspect log --path FILE` on the release range).
 5. If the advisory names a specific file, JSP, or endpoint and referenced commits look unrelated, search that path with `inspect log --path` — the fix may be a **deletion** of that file/endpoint.

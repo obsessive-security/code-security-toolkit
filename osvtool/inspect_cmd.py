@@ -90,8 +90,20 @@ def _not_hydrated(repo: Repo, frm: str, to: str, group: str, commit: str) -> str
             "needs_commits in your answer; it is downloaded and you are asked again)\n")
 
 
-def cmd_diff(adv_dir, group, file=None, page=1, repos_dir=None, commit=None) -> str:
+def cmd_diff(adv_dir, group, file=None, page=1, repos_dir=None, commit=None, stat=False) -> str:
     repo, frm, to = _open(adv_dir, group, repos_dir, commit)
+    if stat:
+        # Trees-only file list: instant even on large commits with generated/test noise.
+        raw = _git(repo, "diff", "--name-status", "--no-renames", frm, to).decode("utf-8", "surrogateescape")
+        rows = []
+        for ln in raw.splitlines():
+            code, _, p = ln.partition("\t")
+            if not p or (file and file != p):
+                continue
+            ch = {"A": "added", "D": "deleted", "M": "modified"}.get(code[:1], code)
+            rows.append(f"{p} ({file_kind(p)}, {ch})")
+        lines = [f"{len(rows)} files"] + rows if rows else ["(empty diff)"]
+        return _paginate(lines, page, PAGE_LINES)
     # Whole group diff, filtered afterwards (Repo.diff explains why there is no pathspec).
     try:
         files = parse_diff(repo.diff(frm, to, lazy_fetch=False))
@@ -236,7 +248,9 @@ def cmd_candidates(adv_dir, page=1) -> str:
             lines.append(f"    {subject}")
         lines.append(f"    files={len(files)}{'+ (truncated)' if c.get('files_truncated') else ''}"
                      f" code={len(code)} tests={len(tests)}")
-        shown = [f for f in code if f not in tests][:CANDIDATE_FILES]
+        prod = [f for f in code if f not in tests]
+        prod.sort(key=lambda f: ("/generated/" in (f.get("path") or ""), f.get("path") or ""))
+        shown = prod[:CANDIDATE_FILES]
         lines += [f"      {f.get('path')}" for f in shown]
         if len(code) - len(tests) > len(shown):
             lines.append(f"      ... {len(code) - len(tests) - len(shown)} more code files")
@@ -258,7 +272,7 @@ def _cmd(args) -> int:
         elif args.view == "osv":
             text = cmd_osv(args.adv_dir, args.page)
         elif args.view == "diff":
-            text = cmd_diff(args.adv_dir, args.group, args.file, args.page, args.repos_dir, args.commit)
+            text = cmd_diff(args.adv_dir, args.group, args.file, args.page, args.repos_dir, args.commit, args.stat)
         elif args.view == "file":
             text = cmd_file(args.adv_dir, args.group, args.path, args.side, args.lines, args.repos_dir,
                             args.commit)
@@ -298,6 +312,7 @@ def add_cli(sub) -> None:
     d = views.add_parser("diff")
     with_commit(d)
     d.add_argument("--file", default=None)
+    d.add_argument("--stat", action="store_true", help="list changed files (kind, change) without diff bodies")
     d.add_argument("--page", type=int, default=1)
     f = views.add_parser("file")
     with_commit(f)
