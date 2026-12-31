@@ -41,3 +41,4 @@ namespaces = false
 [tool.setuptools.package-data]
 osvtool = ["schemas/*.json"]
 "osvtool.review" = ["prompts/*.md"]
+"osvtool.dataset" = ["*.md"]

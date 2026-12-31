@@ -192,6 +192,30 @@ def test_export_dataset_end_to_end(tmp_path: Path):
     assert file_row["license_spdx"] == "Apache-2.0"
     assert "check()" in file_row["fixed_code"]
 
+    # Tracked dataset card + LICENSE-DATA.md are rendered/copied into the export bundle.
+    card_path = out / "README.md"
+    lic_data_path = out / "LICENSE-DATA.md"
+    assert card_path.is_file()
+    assert lic_data_path.is_file()
+    card = card_path.read_text(encoding="utf-8")
+    assert "license: other" in card
+    assert "license_link: LICENSE-DATA.md" in card
+    assert "CC-BY-4.0" in card
+    assert "{{" not in card
+    assert "cc-by-nc-sa" not in card.lower()
+    assert "—" not in card
+
+    # Every exported field across all 6 tables must be documented in LICENSE-DATA.md.
+    lic_doc = lic_data_path.read_text(encoding="utf-8")
+    for cfg in ("advisories", "files", "methods", "hunks", "licenses", "prompts"):
+        with gzip.open(out / f"data/{cfg}/full-00000-of-00001.jsonl.gz", "rt") as f:
+            first = f.readline()
+        if not first:
+            continue
+        row = json.loads(first)
+        missing = [k for k in row if f"`{k}`" not in lic_doc]
+        assert not missing, f"LICENSE-DATA.md missing fields for {cfg}: {missing}"
+
 
 def test_prompt_history_across_move(make_repo):
     old = "prompts/ANALYZE.md"

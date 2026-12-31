@@ -21,6 +21,7 @@ import gzip
 import hashlib
 import json
 import re
+import shutil
 import subprocess
 import sys
 from collections import Counter, defaultdict
@@ -31,6 +32,8 @@ from osvtool import paths
 from osvtool.review import DEFAULT_PROMPT
 from osvtool.jsonio import read_json
 from osvtool.dataset.taxonomy import canonicalize_vuln_class
+
+DATASET_CARD_TEMPLATE = Path(__file__).resolve().parent / "DATASET_CARD.md"
 
 _REPOS_PATH_RE = re.compile(r"(?:/Users|/home)/[^\s'\"\]),]+/(repos/[^\s'\"\]),]+)")
 _LOCAL_PATH_RE = re.compile(r"(?:/Users|/home|/private/var/folders|/var/folders)/[^\s'\"\]),]+")
@@ -276,6 +279,124 @@ def _verify_no_leaks(rows: Iterable[dict[str, Any]], config: str, host_markers: 
     return leaks
 
 
+def _size_category(n: int) -> str:
+    if n < 1_000:
+        return "n<1K"
+    if n < 10_000:
+        return "1K<n<10K"
+    if n < 100_000:
+        return "10K<n<100K"
+    if n < 1_000_000:
+        return "100K<n<1M"
+    return "1M<n<10M"
+
+
+def _two_col_table(items: list[tuple[str, int]], col_header: str, val_header: str, limit: int = 20) -> str:
+    top = items[:limit]
+    rest = items[limit:]
+    half = (len(top) + 1) // 2
+    left, right = top[:half], top[half:]
+    lines = [
+        f"| {col_header} | {val_header} | {col_header} | {val_header} |",
+        "|---|---:|---|---:|",
+    ]
+    for i in range(half):
+        lk, lv = left[i]
+        if i < len(right):
+            rk, rv = right[i]
+            lines.append(f"| `{lk}` | {lv:,} | `{rk}` | {rv:,} |")
+        else:
+            lines.append(f"| `{lk}` | {lv:,} | | |")
+    if rest:
+        tail = ", ".join(f"`{k}` {v:,}" for k, v in rest)
+        lines.append("")
+        lines.append(f"*(Remaining {len(rest)}: {tail}.)*")
+    return "\n".join(lines)
+
+
+def _license_table(lic_counts: dict[str, int], top_n: int = 11) -> str:
+    items = list(lic_counts.items())
+    top = items[:top_n]
+    other = sum(v for _, v in items[top_n:])
+    display = list(top)
+    if other:
+        display.append(("Other (dual / secondary SPDX)", other))
+    half = (len(display) + 1) // 2
+    left, right = display[:half], display[half:]
+    lines = [
+        "| SPDX License | Files | SPDX License | Files |",
+        "|---|---:|---|---:|",
+    ]
+    for i in range(half):
+        lk, lv = left[i]
+        lfmt = f"`{lk}`" if not lk.startswith("Other ") else lk
+        if i < len(right):
+            rk, rv = right[i]
+            rfmt = f"`{rk}`" if not rk.startswith("Other ") else rk
+            lines.append(f"| {lfmt} | {lv:,} | {rfmt} | {rv:,} |")
+        else:
+            lines.append(f"| {lfmt} | {lv:,} | | |")
+    return "\n".join(lines)
+
+
+def render_dataset_card(
+    stats: dict[str, Any],
+    *,
+    release_label: str = "next",
+    template_path: Path = DATASET_CARD_TEMPLATE,
+) -> str:
+    """Render a Hugging Face dataset card from the tracked template and export stats."""
+    tmpl = template_path.read_text(encoding="utf-8")
+    rows = stats["rows"]
+    status = stats["advisory_status"]
+    total = rows["advisories"]
+    pending = status.get("pending", 0)
+    processed = total - pending
+    fixed = status.get("fixed", 0)
+    files_n = rows["files"]
+    noassertion = stats["file_licenses"].get("NOASSERTION", 0)
+    exact_spdx = files_n - noassertion
+    processed_pct = f"{(processed / total * 100):.1f}" if total else "0.0"
+    exact_spdx_pct = f"{(exact_spdx / files_n * 100):.1f}" if files_n else "0.0"
+
+    status_parts = [f"`{k}`: {v:,}" for k, v in status.items() if k != "pending"]
+    status_line = " · ".join(status_parts) if status_parts else "`none`: 0"
+    pending_note = (
+        f"The remaining {pending:,} advisories appear in `advisories` with `status=\"pending\"` and `processed=false`."
+        if pending
+        else "All snapshotted advisories in this export have been processed."
+    )
+    max_rows = max(rows.get("advisories", 0), rows.get("files", 0), rows.get("methods", 0), rows.get("hunks", 0))
+    replacements = {
+        "{{release_label}}": release_label,
+        "{{size_category}}": _size_category(max_rows),
+        "{{ext}}": stats["format"],
+        "{{advisories_total}}": f"{total:,}",
+        "{{processed_count}}": f"{processed:,}",
+        "{{processed_pct}}": processed_pct,
+        "{{pending_count}}": f"{pending:,}",
+        "{{pending_note}}": pending_note,
+        "{{fixed_count}}": f"{fixed:,}",
+        "{{files_count}}": f"{files_n:,}",
+        "{{methods_count}}": f"{rows['methods']:,}",
+        "{{hunks_count}}": f"{rows['hunks']:,}",
+        "{{licenses_count}}": f"{rows['licenses']:,}",
+        "{{prompts_count}}": f"{rows['prompts']:,}",
+        "{{repos_count}}": f"{stats['distinct_repos_fixed']:,}",
+        "{{dup_clusters}}": f"{stats['duplicate_clusters_multi']:,}",
+        "{{status_line}}": status_line,
+        "{{vuln_class_table}}": _two_col_table(list(stats["vuln_class"].items()), "`vuln_class`", "Count"),
+        "{{exact_spdx_pct}}": exact_spdx_pct,
+        "{{exact_spdx_count}}": f"{exact_spdx:,}",
+        "{{noassertion_count}}": f"{noassertion:,}",
+        "{{license_table}}": _license_table(stats["file_licenses"]),
+    }
+    out = tmpl
+    for k, v in replacements.items():
+        out = out.replace(k, v)
+    return out
+
+
 def export_dataset(
     dataset_dir: Path,
     out_dir: Path,
@@ -284,6 +405,7 @@ def export_dataset(
     repo_root: Path | None = None,
     fmt: str = "auto",
     include_pending: bool = True,
+    release_label: str = "next",
 ) -> dict[str, Any]:
     """Build all HF dataset configs from `dataset_dir` into `out_dir`. Returns export stats."""
     resolved_fmt = _detect_format(fmt)
@@ -658,6 +780,16 @@ def export_dataset(
         ],
     }
     (out_dir / "stats.json").write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8")
+    if DATASET_CARD_TEMPLATE.is_file():
+        (out_dir / "README.md").write_text(
+            render_dataset_card(stats, release_label=release_label),
+            encoding="utf-8",
+        )
+    license_data = (repo_root or Path(".")) / "LICENSE-DATA.md"
+    if not license_data.is_file():
+        license_data = Path(__file__).resolve().parents[2] / "LICENSE-DATA.md"
+    if license_data.is_file():
+        shutil.copy2(license_data, out_dir / "LICENSE-DATA.md")
     return stats
 
 
@@ -669,6 +801,7 @@ def _cmd(args) -> int:
         repo_root=Path(args.repo_root),
         fmt=args.format,
         include_pending=not args.only_processed,
+        release_label=args.release_version,
     )
     print(f"exported ({stats['format']}) -> {args.out}")
     for k, n in stats["rows"].items():
@@ -686,6 +819,7 @@ def add_cli(sub) -> None:
     p.add_argument("--repo-root", default=".")
     p.add_argument("--format", choices=("auto", "parquet", "jsonl.gz", "jsonl"), default="auto")
     p.add_argument("--only-processed", action="store_true", help="omit unprocessed pending advisories")
+    p.add_argument("--release-version", default="next", help="release label rendered into README.md")
     p.set_defaults(func=_cmd)
 
 
@@ -698,4 +832,5 @@ if __name__ == "__main__":
     ap.add_argument("--repo-root", default=".")
     ap.add_argument("--format", choices=("auto", "parquet", "jsonl.gz", "jsonl"), default="auto")
     ap.add_argument("--only-processed", action="store_true")
+    ap.add_argument("--release-version", default="next")
     sys.exit(_cmd(ap.parse_args()))

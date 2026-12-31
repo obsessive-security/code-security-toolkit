@@ -93,8 +93,11 @@ pytest
 Dual-licensed under **AGPL-3.0-or-later** ([LICENSE](LICENSE)) and a commercial license, Copyright (C) 2026 Dmitry Protsenko ([protsenko.dev](https://protsenko.dev)).
 Modified versions and network services must disclose source under AGPL-3.0; contact `tech@protsenko.dev` for a commercial license.
 
-### Dataset Exports (`obsessive-security/code-security-dataset`)
+### Data, Documentation, and Research Reports (`obsessive-security/code-security-dataset`)
 
-- **Curated annotations (`problem_text`, labels, hunk selections, packaging):** **CC-BY-NC-SA-4.0**; contact `tech@protsenko.dev` for commercial use.
-- **Upstream source code, methods, and diffs:** Original per-file license (`license_spdx`, verbatim texts in `licenses`).
-- **OSV / GHSA advisory metadata:** [OSV.dev](https://osv.dev) under **CC-BY-4.0**.
+Starting with the next dataset release after v0.2, original project-controlled annotations, vulnerability-to-commit mappings, selection and arrangement, documentation, and research reports are licensed under **CC-BY-4.0** (https://creativecommons.org/licenses/by/4.0/), allowing commercial and non-commercial reuse with attribution.
+See [LICENSE-DATA.md](LICENSE-DATA.md) for covered fields, exclusions, the v0.1/v0.2 historical release boundary, and attribution examples.
+
+- **Original annotations, labels, mappings, prompts, docs, and `researches/` reports:** **CC-BY-4.0** (no commercial permission required; attribution required).
+- **Upstream source code, methods, diffs, and commit messages:** Excluded from `CC-BY-4.0`; governed by each repository's original license (`license_spdx`, verbatim texts in `licenses`), with links and identifiers only where redistribution rights remain unclear.
+- **Upstream advisory metadata (`summary`, `details`, `aliases`, `cwe_ids`, `severity`):** Sourced via [OSV.dev](https://osv.dev) under source-specific upstream terms (GitHub Security Advisories, Gradle Security Advisories, OpenSSF Malicious Packages, and originating CVE/NVD/CNA records).
