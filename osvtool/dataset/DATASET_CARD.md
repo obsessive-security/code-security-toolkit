@@ -1,7 +1,7 @@
 ---
 license: other
 license_name: cc-by-4.0-annotations-plus-upstream-licenses
-license_link: LICENSE-DATA.md
+license_link: https://github.com/obsessive-security/code-security-toolkit/blob/main/LICENSE-DATA.md
 language:
   - en
   - code

@@ -199,7 +199,7 @@ def test_export_dataset_end_to_end(tmp_path: Path):
     assert lic_data_path.is_file()
     card = card_path.read_text(encoding="utf-8")
     assert "license: other" in card
-    assert "license_link: LICENSE-DATA.md" in card
+    assert "license_link: https://github.com/obsessive-security/code-security-toolkit/blob/main/LICENSE-DATA.md" in card
     assert "CC-BY-4.0" in card
     assert "{{" not in card
     assert "cc-by-nc-sa" not in card.lower()
