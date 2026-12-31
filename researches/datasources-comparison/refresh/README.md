@@ -8,6 +8,8 @@ The priority for further validation is tag-based selection. It accounts for all 
 
 ## Patch coverage
 
+[Follow-up audit of the 1,682 unmatched patches](gap/README.md)
+
 The [patch comparison](patches.csv) counts each distinct selected diff once across the 3,102 fixed advisory IDs. The [script](patches.py) recomputes Git's stable patch ID from each saved diff and checks it against its manifest. The 5,440 fix records yield **4,066 distinct selected patch IDs**. Of these, 896 appear at multiple repository and commit pairs. Stable patch IDs ignore whitespace and line numbers. They can group changes across repositories and do not capture all semantically equivalent edits.
 
 For each source, count a patch as linked when at least one of its canonical repository and SHA pairs occurs anywhere in the [eligible external links](links.csv). A reference under any advisory counts. The union links **2,122 patches (52.2%)** and leaves **1,944 (47.8%)** without an endpoint reference. Several selected patches may share a commit. An endpoint reference alone does not establish that the source distributes the selected diff.
