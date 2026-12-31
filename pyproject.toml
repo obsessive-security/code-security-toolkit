@@ -23,8 +23,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/NordCoderd/code-security-toolkit"
-Repository = "https://github.com/NordCoderd/code-security-toolkit"
+Homepage = "https://github.com/obsessive-security/code-security-toolkit"
+Repository = "https://github.com/obsessive-security/code-security-toolkit"
 Dataset = "https://huggingface.co/datasets/NordCoderd/code-security-dataset"
 
 [project.optional-dependencies]

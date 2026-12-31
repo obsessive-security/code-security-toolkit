@@ -4,7 +4,7 @@ An open-source **code security toolkit** and **code vulnerability dataset** pipe
 The project builds a curated, multi-granularity corpus of real-world vulnerable and fixed open-source code — starting with **Java and Kotlin** (via OSV Maven in v0.1) and expanding across additional languages, ecosystems, vulnerability datasets, and security tools.
 
 - **Dataset on Hugging Face:** [NordCoderd/code-security-dataset](https://huggingface.co/datasets/NordCoderd/code-security-dataset)
-- **GitHub Repository:** [NordCoderd/code-security-toolkit](https://github.com/NordCoderd/code-security-toolkit)
+- **GitHub Repository:** [obsessive-security/code-security-toolkit](https://github.com/obsessive-security/code-security-toolkit)
 - **Author:** Dmitry Protsenko ([protsenko.dev](https://protsenko.dev))
 
 ## What the Dataset Provides
