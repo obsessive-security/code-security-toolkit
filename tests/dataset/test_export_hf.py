@@ -238,3 +238,51 @@ def test_packaged_prompt_without_checkout(tmp_path):
     row, = collect_prompt_versions(tmp_path, {digest[:16]})
     assert row["sha256"] == digest
     assert row["git_commit"] is None
+
+
+def test_export_omits_code_for_noassertion_license(tmp_path):
+    ds = tmp_path / "Maven"
+    adv = ds / "GHSA-no-lic"
+    (adv / "code/sources/vulnerable/a1b2c3").mkdir(parents=True)
+    (adv / "code/sources/fixed/a1b2c3").mkdir(parents=True)
+    (adv / "code/hunks/a1b2c3/h1").mkdir(parents=True)
+    (adv / "code/methods/a1b2c3").mkdir(parents=True)
+    (adv / "code/sources/vulnerable/a1b2c3/A.java").write_text("class A { void f() {} }\n")
+    (adv / "code/sources/fixed/a1b2c3/A.java").write_text("class A { void f() { check(); } }\n")
+    (adv / "code/hunks/a1b2c3/h1/1.diff").write_text("@@ -1 +1 @@\n-old\n+new\n")
+    (adv / "code/methods/a1b2c3/v.java").write_text("void f() {}\n")
+    (adv / "code/methods/a1b2c3/f.java").write_text("void f() { check(); }\n")
+    (adv / "osv.json").write_text(json.dumps({"id": "GHSA-no-lic", "summary": "s", "details": "d"}))
+    (adv / "manifest.json").write_text(json.dumps({
+        "id": "GHSA-no-lic", "status": "fixed", "vuln_class": "xss", "cwe_primary": "CWE-79",
+        "problem_text": "Unsafe output.", "repo": "https://github.com/org/repo",
+        "fixes": [{
+            "dir": "a1b2c3", "repo": "https://github.com/org/repo", "commit": "a1b2c3",
+            "files": [{
+                "path": "src/A.java", "change": "modified", "file_kind": "java", "language": "java",
+                "sources": {
+                    "vulnerable": "code/sources/vulnerable/a1b2c3/A.java",
+                    "fixed": "code/sources/fixed/a1b2c3/A.java",
+                },
+                "hunks": [{"index": 1, "path": "code/hunks/a1b2c3/h1/1.diff"}],
+            }],
+            "methods": [{
+                "file": "src/A.java", "language": "java", "class": "A", "signature": "A#f()",
+                "vulnerable": {"path": "code/methods/a1b2c3/v.java"},
+                "fixed": {"path": "code/methods/a1b2c3/f.java"},
+            }],
+        }],
+    }))
+    # No licenses.json -> spdx defaults to NOASSERTION
+    out = tmp_path / "out"
+    stats = export_dataset(ds, out, fmt="jsonl.gz", release_label="v0.2.1")
+    assert stats["unclear_license_code_omitted"] == 1
+    frow = json.loads(next(gzip.open(out / "data/files/full-00000-of-00001.jsonl.gz", "rt")))
+    assert frow["license_spdx"] == "NOASSERTION"
+    assert frow["repo"] == "https://github.com/org/repo" and frow["commit"] == "a1b2c3"
+    assert frow["vulnerable_code"] is None and frow["fixed_code"] is None and frow["diff_text"] is None
+    mrow = json.loads(next(gzip.open(out / "data/methods/full-00000-of-00001.jsonl.gz", "rt")))
+    assert mrow["signature"] == "A#f()" and mrow["vulnerable_code"] is None and mrow["fixed_code"] is None
+    hrow = json.loads(next(gzip.open(out / "data/hunks/full-00000-of-00001.jsonl.gz", "rt")))
+    assert hrow["hunk_text"] is None
+

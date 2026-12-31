@@ -107,7 +107,7 @@ Treat the dataset as high-signal curated silver data rather than flawless gold l
 
 ### Upstream File Licenses ({{files_count}} Files)
 
-Exact SPDX coverage is **{{exact_spdx_pct}}%** (`{{exact_spdx_count}} / {{files_count}}` files; {{licenses_count}} verbatim license texts; `NOASSERTION`: {{noassertion_count}}).
+Exact SPDX coverage is **{{exact_spdx_pct}}%** (`{{exact_spdx_count}} / {{files_count}}` files; {{licenses_count}} verbatim license texts; `NOASSERTION`: {{noassertion_count}} files published as links and identifiers only with source code omitted).
 
 {{license_table}}
 

@@ -406,6 +406,7 @@ def export_dataset(
     fmt: str = "auto",
     include_pending: bool = True,
     release_label: str = "next",
+    omit_unclear_code: bool = True,
 ) -> dict[str, Any]:
     """Build all HF dataset configs from `dataset_dir` into `out_dir`. Returns export stats."""
     resolved_fmt = _detect_format(fmt)
@@ -538,13 +539,14 @@ def export_dataset(
 
                 sources = f.get("sources") or {}
                 is_binary = bool(f.get("binary"))
-                vuln_code = None if is_binary else _read_text(d, sources.get("vulnerable"))
-                fixed_code = None if is_binary else _read_text(d, sources.get("fixed"))
-                upstream_code = None if is_binary else _read_text(d, sources.get("fixed_upstream"))
+                hide_code = is_binary or (omit_unclear_code and spdx == "NOASSERTION")
+                vuln_code = None if hide_code else _read_text(d, sources.get("vulnerable"))
+                fixed_code = None if hide_code else _read_text(d, sources.get("fixed"))
+                upstream_code = None if hide_code else _read_text(d, sources.get("fixed_upstream"))
 
                 hunk_texts = []
                 for h in f.get("hunks") or []:
-                    ht = _read_text(d, h.get("path"))
+                    ht = None if hide_code else _read_text(d, h.get("path"))
                     if ht is not None:
                         hunk_texts.append(ht)
                     hunks_rows.append({
@@ -610,7 +612,7 @@ def export_dataset(
                     "vulnerable_code": vuln_code,
                     "fixed_code": fixed_code,
                     "fixed_upstream_code": upstream_code,
-                    "diff_text": "".join(hunk_texts) if hunk_texts else fix_diff_text,
+                    "diff_text": None if hide_code else ("".join(hunk_texts) if hunk_texts else fix_diff_text),
                     "hunk_count": len(f.get("hunks") or []),
                     "cwe_primary": cwe_primary,
                     "cwe_ids": list(m.get("cwe_ids") or []),
@@ -635,6 +637,8 @@ def export_dataset(
                 adv_method_count += 1
                 fpath = meth.get("file") or ""
                 flic = file_lic_lookup.get(fpath, {})
+                meth_spdx = flic.get("spdx") or "NOASSERTION"
+                hide_meth = omit_unclear_code and meth_spdx == "NOASSERTION"
                 vside = meth.get("vulnerable") or {}
                 fside = meth.get("fixed") or {}
                 methods_rows.append({
@@ -654,10 +658,10 @@ def export_dataset(
                     "hunk_indices": list(meth.get("hunks") or []),
                     "vulnerable_start_line": vside.get("start_line"),
                     "vulnerable_end_line": vside.get("end_line"),
-                    "vulnerable_code": _read_text(d, vside.get("path")),
+                    "vulnerable_code": None if hide_meth else _read_text(d, vside.get("path")),
                     "fixed_start_line": fside.get("start_line"),
                     "fixed_end_line": fside.get("end_line"),
-                    "fixed_code": _read_text(d, fside.get("path")),
+                    "fixed_code": None if hide_meth else _read_text(d, fside.get("path")),
                     "cwe_primary": cwe_primary,
                     "cwe_ids": list(m.get("cwe_ids") or []),
                     "vuln_class": canon_vc,
@@ -668,7 +672,7 @@ def export_dataset(
                     "problem_text": sanitize_text(m.get("problem_text")),
                     "cve_year": m.get("cve_year"),
                     "project_family": m.get("project_family"),
-                    "license_spdx": flic.get("spdx") or "NOASSERTION",
+                    "license_spdx": meth_spdx,
                     "license_source": flic.get("source") or "none",
                     "license_files": flic.get("files") or [],
                     "vulnerable_license_spdx": flic.get("vulnerable_spdx"),
@@ -774,6 +778,7 @@ def export_dataset(
         "file_licenses": dict(lic_counts.most_common()),
         "distinct_repos_fixed": len({r["repo"] for r in advisories_rows if r["status"] == "fixed" and r["repo"]}),
         "duplicate_clusters_multi": sum(1 for sz in dup_sizes.values() if sz > 1),
+        "unclear_license_code_omitted": sum(1 for r in files_rows if r["license_spdx"] == "NOASSERTION") if omit_unclear_code else 0,
         "judges": [
             {"judge": j, "model": m, "cli_version": cv, "count": n}
             for (j, m, cv), n in model_counts.most_common()
@@ -802,6 +807,7 @@ def _cmd(args) -> int:
         fmt=args.format,
         include_pending=not args.only_processed,
         release_label=args.release_version,
+        omit_unclear_code=not args.include_unclear_code,
     )
     print(f"exported ({stats['format']}) -> {args.out}")
     for k, n in stats["rows"].items():
@@ -820,6 +826,8 @@ def add_cli(sub) -> None:
     p.add_argument("--format", choices=("auto", "parquet", "jsonl.gz", "jsonl"), default="auto")
     p.add_argument("--only-processed", action="store_true", help="omit unprocessed pending advisories")
     p.add_argument("--release-version", default="next", help="release label rendered into README.md")
+    p.add_argument("--include-unclear-code", action="store_true",
+                   help="include third-party source text even when license_spdx is NOASSERTION")
     p.set_defaults(func=_cmd)
 
 
@@ -833,4 +841,5 @@ if __name__ == "__main__":
     ap.add_argument("--format", choices=("auto", "parquet", "jsonl.gz", "jsonl"), default="auto")
     ap.add_argument("--only-processed", action="store_true")
     ap.add_argument("--release-version", default="next")
+    ap.add_argument("--include-unclear-code", action="store_true")
     sys.exit(_cmd(ap.parse_args()))

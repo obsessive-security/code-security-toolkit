@@ -2,15 +2,15 @@
 
 Open-source vulnerability extraction tools and dataset pipeline for AI code security review and vulnerability detection.
 Builds paired vulnerable and fixed code at file, method, and diff hunk granularities.
-Starts with Java and Kotlin from OSV Maven (v0.2) and expands to other languages, ecosystems, and vulnerability sources.
+Starts with Java and Kotlin from OSV Maven (v0.2.1) and expands to other languages, ecosystems, and vulnerability sources.
 
 - **Dataset:** [obsessive-security/code-security-dataset](https://huggingface.co/datasets/obsessive-security/code-security-dataset)
 - **Repository:** [obsessive-security/code-security-toolkit](https://github.com/obsessive-security/code-security-toolkit)
 - **Author:** Dmitry Protsenko ([protsenko.dev](https://protsenko.dev))
 
-## Dataset (v0.2 Snapshot)
+## Dataset (v0.2.1 Snapshot)
 
-v0.2 processes **4,108 of 7,461** OSV Maven advisories (55.1%, December 2026 snapshot).
+v0.2.1 processes **4,108 of 7,461** OSV Maven advisories (55.1%, December 2026 snapshot).
 Every confirmed fix ships at three aligned granularities (file, method, diff hunk) with sanitized problem text, CWE IDs, 28 canonical vulnerability classes, detectability labels, and per-file SPDX licenses.
 
 | Metric | Count |
@@ -95,7 +95,7 @@ Modified versions and network services must disclose source under AGPL-3.0; cont
 
 ### Data, Documentation, and Research Reports (`obsessive-security/code-security-dataset`)
 
-Starting with the next dataset release after v0.2, original project-controlled annotations, vulnerability-to-commit mappings, selection and arrangement, documentation, and research reports are licensed under **CC-BY-4.0** (https://creativecommons.org/licenses/by/4.0/), allowing commercial and non-commercial reuse with attribution.
+Starting with v0.2.1, original project-controlled annotations, vulnerability-to-commit mappings, selection and arrangement, documentation, and research reports are licensed under **CC-BY-4.0** (https://creativecommons.org/licenses/by/4.0/), allowing commercial and non-commercial reuse with attribution.
 See [LICENSE-DATA.md](LICENSE-DATA.md) for covered fields, exclusions, the v0.1/v0.2 historical release boundary, and attribution examples.
 
 - **Original annotations, labels, mappings, prompts, docs, and `researches/` reports:** **CC-BY-4.0** (no commercial permission required; attribution required).

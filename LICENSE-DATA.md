@@ -25,7 +25,7 @@ Software code remains dual-licensed under `AGPL-3.0-or-later` (see [LICENSE](LIC
 ## 2. Release Boundary
 
 - **Historical releases (v0.1 and v0.2):** Previously published under `CC-BY-NC-SA-4.0`; historical release archives and cards (`workspace/export/hf-v0.1/`, `workspace/export/hf-v0.2/`) are preserved as historical records.
-- **Next release (v0.3+) and current repository docs/research:** Original project-controlled data, annotations, mappings, documentation, and research reports are licensed under `CC-BY-4.0`.
+- **v0.2.1 onward and current repository docs/research:** Original project-controlled data, annotations, mappings, documentation, and research reports are licensed under `CC-BY-4.0`.
 
 ## 3. Field-by-Field Licensing Matrix
 
@@ -62,7 +62,7 @@ Third-party content bundled in or referenced by exports is **excluded** from `CC
 ## 5. Unresolved Rights and Redistribution Policy
 
 - **Unclear upstream code licenses (`NOASSERTION`):** Files whose upstream license could not be mapped to an exact SPDX identifier are flagged with `license_spdx="NOASSERTION"` (342 of 14,716 files across 64 repositories in the v0.2 snapshot).
-- **Redistribution rule:** Where upstream redistribution rights are unclear or incompatible with open redistribution, future releases should verify the upstream license before bundling code or publish repository URLs, commit SHAs, and advisory identifiers only without third-party source text.
+- **Redistribution rule:** Where upstream redistribution rights are unclear (`license_spdx="NOASSERTION"`), `osvtool export-hf` omits third-party source code, diffs, and hunk text (`vulnerable_code`, `fixed_code`, `fixed_upstream_code`, `diff_text`, `hunk_text` set to `null`) and publishes repository URLs, commit SHAs, paths, and advisory identifiers only.
 - **Mixed-license bundle notice:** Dataset exports are mixed-license bundles (`CC-BY-4.0` original annotations plus third-party upstream code and advisory records). Consumers must honor both `CC-BY-4.0` attribution for project annotations and the per-file `license_spdx` notices for any third-party source code used.
 
 ## 6. Attribution Example
