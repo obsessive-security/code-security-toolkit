@@ -5,7 +5,19 @@ import importlib
 import sys
 
 # Modules that register subcommands via add_cli(subparsers); imported lazily to keep startup cheap.
-COMMAND_MODULES = ["osvtool.repomap", "osvtool.resolve", "osvtool.inspect_cmd", "osvtool.decision", "osvtool.materialize", "osvtool.runner", "osvtool.report", "osvtool.licenses", "osvtool.export_hf", "osvtool.codex_quota"]
+COMMAND_MODULES = [
+    "osvtool.dataset.dump",
+    "osvtool.repositories.repomap",
+    "osvtool.resolution.resolve",
+    "osvtool.review.inspect_cmd",
+    "osvtool.review.decision",
+    "osvtool.extraction.materialize",
+    "osvtool.runner",
+    "osvtool.review.report",
+    "osvtool.dataset.licenses",
+    "osvtool.dataset.export_hf",
+    "osvtool.review.codex_quota",
+]
 
 
 def build_parser() -> argparse.ArgumentParser:

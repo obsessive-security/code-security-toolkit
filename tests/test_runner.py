@@ -1,12 +1,10 @@
 import json
 import shutil
-from pathlib import Path
 
 import pytest
 
 from osvtool import runner
 
-FAKE = Path(__file__).parent / "fake_judges" / "fake_judge.py"
 URL = "https://github.com/o/r"
 DEAD = "https://github.com/o/dead"
 
@@ -24,7 +22,7 @@ def adv(ds, id_, refs=(), withdrawn=False, pkg="org.x:r", modified="2024-01-01T0
 
 
 @pytest.fixture
-def world(tmp_path, make_repo, github_alias, monkeypatch):
+def world(tmp_path, make_repo, github_alias, monkeypatch, fake_judge):
     src, shas = make_repo([{"files": {"A.java": "class A {}\n"}},
                            {"files": {"A.java": "class A { int x; }\n"}, "message": "fix"}])
     github_alias(URL, src)
@@ -37,7 +35,7 @@ def world(tmp_path, make_repo, github_alias, monkeypatch):
     prompt = tmp_path / "ANALYZE.md"
     prompt.write_text("Judge this advisory.")
     for name in ("CLAUDE", "CODEX", "AGY"):
-        monkeypatch.setenv(f"OSVTOOL_JUDGE_{name}_BIN", str(FAKE))
+        monkeypatch.setenv(f"OSVTOOL_JUDGE_{name}_BIN", fake_judge)
         monkeypatch.setenv(f"FAKE_{name}_MODE", "auto")
     calls = tmp_path / "calls.jsonl"
     monkeypatch.setenv("FAKE_CALLS_FILE", str(calls))
@@ -163,7 +161,6 @@ def test_pilot_sample(tmp_path):
 
 
 
-
 def test_default_judge_order_has_fallbacks():
     assert runner.build_parser().parse_args([]).judges == "claude,agy,codex"
 
@@ -188,8 +185,8 @@ def test_only_clone(world, capsys):
 
 
 def test_clone_falls_back_to_next_selected_repo(tmp_path, make_repo, github_alias):
-    from osvtool.clone_cmd import clone_all, needed
-    from osvtool.gitrepo import RepoCache
+    from osvtool.resolution.clone_cmd import clone_all, needed
+    from osvtool.repositories.gitrepo import RepoCache
     src, _ = make_repo([{"files": {"A": "a\n"}}])
     github_alias(URL, src)
     github_alias(DEAD, tmp_path / "nope")
@@ -203,7 +200,7 @@ def test_clone_falls_back_to_next_selected_repo(tmp_path, make_repo, github_alia
 
 
 def test_clone_failure_kinds():
-    from osvtool.clone_cmd import failure_kind
+    from osvtool.resolution.clone_cmd import failure_kind
     assert failure_kind("fatal: could not read Username for 'https://github.com': terminal prompts disabled") == "gone_or_private"
     assert failure_kind("git ['clone', '--bare'] timed out after 900s") == "timeout"
     assert failure_kind("fatal: unable to access 'https://x/': Could not resolve host: x") == "network"
@@ -211,7 +208,7 @@ def test_clone_failure_kinds():
 
 def test_no_fetch_skips_fetching_existing_clones(world, monkeypatch):
     world("--only-resolve", "--ids", "GHSA-fix")
-    from osvtool import gitrepo
+    from osvtool.repositories import gitrepo
     calls = []
     real = gitrepo.run_git
     monkeypatch.setattr(gitrepo, "run_git", lambda args, **k: (calls.append(list(args)), real(args, **k))[1])
@@ -234,7 +231,7 @@ def test_rate_limit_halts_run_and_leaves_no_manifest(world, capsys):
     assert statuses(world.ds)["GHSA-fix"] == "fixed"
 
 
-def test_needs_commits_round(tmp_path, make_repo, github_alias, monkeypatch):
+def test_needs_commits_round(tmp_path, make_repo, github_alias, monkeypatch, fake_judge):
     src, shas = make_repo([{"files": {"A.java": "class A {}\n"}},
                            {"files": {"A.java": "class A { int x; }\n"}, "message": "LPS-1 fix"},
                            {"files": {"B.java": "class B {}\n"}, "message": "other"}])
@@ -251,7 +248,7 @@ def test_needs_commits_round(tmp_path, make_repo, github_alias, monkeypatch):
     monkeypatch.setattr(runner, "resolve", fake_resolve)
     prompt = tmp_path / "P.md"
     prompt.write_text("Judge.")
-    monkeypatch.setenv("OSVTOOL_JUDGE_CLAUDE_BIN", str(FAKE))
+    monkeypatch.setenv("OSVTOOL_JUDGE_CLAUDE_BIN", fake_judge)
     monkeypatch.setenv("FAKE_CLAUDE_MODE", "needs")
     monkeypatch.setenv("FAKE_NEEDS", json.dumps([{"candidate_id": "c1", "commit": shas[1]}]))
     monkeypatch.setenv("FAKE_FIX", json.dumps([{
@@ -270,7 +267,7 @@ def test_needs_commits_round(tmp_path, make_repo, github_alias, monkeypatch):
     assert "downloaded" in log
 
 
-def test_failed_follow_up_is_not_published(tmp_path, make_repo, github_alias, monkeypatch):
+def test_failed_follow_up_is_not_published(tmp_path, make_repo, github_alias, monkeypatch, fake_judge):
     """After a commit request the provisional first answer must never become the result."""
     src, shas = make_repo([{"files": {"A.java": "class A {}\n"}},
                            {"files": {"A.java": "class A { int x; }\n"}, "message": "fix"}])
@@ -287,7 +284,7 @@ def test_failed_follow_up_is_not_published(tmp_path, make_repo, github_alias, mo
     monkeypatch.setattr(runner, "resolve", fake_resolve)
     prompt = tmp_path / "P.md"
     prompt.write_text("Judge.")
-    monkeypatch.setenv("OSVTOOL_JUDGE_CLAUDE_BIN", str(FAKE))
+    monkeypatch.setenv("OSVTOOL_JUDGE_CLAUDE_BIN", fake_judge)
     monkeypatch.setenv("FAKE_CLAUDE_MODE", "needs")
     monkeypatch.setenv("FAKE_NEEDS", json.dumps([{"candidate_id": "c1", "commit": shas[1]}]))
     monkeypatch.setenv("FAKE_FIX", "not json")  # the follow-up crashes

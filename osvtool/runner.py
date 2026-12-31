@@ -1,8 +1,8 @@
 """Stage 2 runner: resolve -> judge (with rotation) -> materialize, for every advisory directory.
 
 Resumable and parallel. One advisory failing never stops the run; every advisory ends with a
-manifest.json carrying its status. Logs: runs/<UTC timestamp>.jsonl (one line per judge attempt plus
-one `final` line per advisory) and runs/judges/<id>/ (per-attempt logs, written by osvtool.judges).
+manifest.json carrying its status. Logs: workspace/runs/<UTC timestamp>.jsonl (one line per judge attempt plus
+one `final` line per advisory) and workspace/runs/judges/<id>/ (per-attempt logs, written by osvtool.review.judges).
 """
 from __future__ import annotations
 
@@ -20,22 +20,22 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
-from osvtool import PIPELINE_VERSION
-from osvtool.canon import Canon, build as canon_build
-from osvtool.clone_cmd import all_urls, clone_all
-from osvtool.decision import validate
-from osvtool.candidates import BadArgs, by_id, range_commit, usable
-from osvtool.gitrepo import EMPTY_TREE, GitError, RepoCache, check_sandbox
-from osvtool.judges import BACKENDS, WorkspaceTamperedError, run_judges
+from osvtool import PIPELINE_VERSION, paths
+from osvtool.repositories.canon import Canon, build as canon_build
+from osvtool.resolution.clone_cmd import all_urls, clone_all
+from osvtool.review import DEFAULT_PROMPT
+from osvtool.review.decision import validate
+from osvtool.resolution.candidates import BadArgs, by_id, range_commit, usable
+from osvtool.repositories.gitrepo import EMPTY_TREE, GitError, RepoCache, check_sandbox
+from osvtool.review.judges import BACKENDS, WorkspaceTamperedError, run_judges
 from osvtool.jsonio import read_json, write_json_atomic
-from osvtool.materialize import materialize, osv_fields, write_status_manifest
-from osvtool.resolve import MAX_FILES, load_repo_map, resolve
-from osvtool.urls import classify
+from osvtool.extraction.materialize import materialize, osv_fields, write_status_manifest
+from osvtool.resolution.resolve import MAX_FILES, load_repo_map, resolve
+from osvtool.repositories.urls import classify
 
 FINAL = {"fixed", "no_fix_found", "not_code_fix", "ambiguous", "skipped_withdrawn", "skipped_malicious"}
 RETRY_FLAG = {"judge_failed", "agent_budget_exceeded"}
 DEFAULT_JUDGES = "claude,agy,codex"
-DEFAULT_PROMPT = Path(__file__).resolve().parent.parent / "prompts" / "ANALYZE.md"
 
 
 # ---------------------------------------------------------------- selection
@@ -294,9 +294,9 @@ def process(d: Path, ctx: Ctx) -> dict:
 
 def build_parser(p: argparse.ArgumentParser | None = None) -> argparse.ArgumentParser:
     p = p or argparse.ArgumentParser(prog="run_stage2", description="Stage 2: extract fixes for advisories")
-    p.add_argument("--dataset", default="dataset/Maven")
-    p.add_argument("--repos-dir", default="repos")
-    p.add_argument("--runs-dir", default="runs")
+    p.add_argument("--dataset", default=paths.MAVEN)
+    p.add_argument("--repos-dir", default=paths.REPOS)
+    p.add_argument("--runs-dir", default=paths.RUNS)
     p.add_argument("--repo-map", default=None)
     p.add_argument("--git-sandbox", choices=("docker", "host"), default=None,
                    help="where network git runs: docker (default, $OSVTOOL_GIT_SANDBOX) or host")
@@ -401,6 +401,6 @@ def main(argv=None) -> int:
 
 
 def add_cli(sub) -> None:
-    p = sub.add_parser("run", help="stage 2 runner (same as run_stage2.py)")
+    p = sub.add_parser("run", help="stage 2 runner")
     build_parser(p)
     p.set_defaults(func=run)

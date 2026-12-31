@@ -1,0 +1,29 @@
+{
+  "status": "partial",
+  "retrieved_utc": "2026-12-30T23:22:17Z",
+  "record_url": "https://zenodo.org/records/11199120",
+  "api_url": "https://zenodo.org/api/records/11199120",
+  "publication_date": "2024-05-17",
+  "collection_cutoff": "2024-01-24",
+  "cutoff_basis": "Zenodo record description: CVEs up to January 24, 2024",
+  "license": "CC-BY-4.0",
+  "sql_zip": {
+    "url": "https://zenodo.org/api/records/11199120/files/dump_morefixes_27-03-2024_19_52_58.sql.zip/content",
+    "size": 3196682169,
+    "published_md5": "10673aaa111ba637e658915e48a8812c",
+    "expanded_sql_size": 14551559457,
+    "actual_sha256": "5c6645d38a6953cf947e6c87da14637cea7c3f416f68340aad6faf104e0e1017",
+    "md5_verified": true
+  },
+  "patch_zip": {
+    "url": "https://zenodo.org/api/records/11199120/files/cvedataset-patches.zip/content",
+    "size": 1885832757,
+    "published_md5": "d1ec5c32b24e0f0393fba5eacc3ba8aa",
+    "actual_sha256": null,
+    "index_range": "1880580312-1885832756",
+    "index_response": 206,
+    "index_sha256": "bd16372640287aed5b42d57cfa3985388a043886d1b5c5cb786696d1dc478ed3",
+    "entries": 32020,
+    "patch_paths": 32019
+  }
+}

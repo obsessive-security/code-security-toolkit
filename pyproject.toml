@@ -34,8 +34,10 @@ export = ["pyarrow"]
 [project.scripts]
 osvtool = "osvtool.cli:main"
 
-[tool.setuptools]
-packages = ["osvtool"]
+[tool.setuptools.packages.find]
+include = ["osvtool", "osvtool.*"]
+namespaces = false
 
 [tool.setuptools.package-data]
 osvtool = ["schemas/*.json"]
+"osvtool.review" = ["prompts/*.md"]

@@ -1,0 +1,21 @@
+{
+  "status": "partial",
+  "retrieved_utc": "2026-12-30T23:22:00Z",
+  "revision": "67f53000715d0636403261f5f762d9bec13b9b3d",
+  "revision_basis": "GitHub API HEAD, commit dated 2024-11-24T06:07:17Z",
+  "requested_url": "https://drive.google.com/file/d/18pkURdURNzQItFy2DdA0b7lNhfGCnEdZ/view?usp=drive_link",
+  "effective_url": "https://drive.usercontent.google.com/download?id=18pkURdURNzQItFy2DdA0b7lNhfGCnEdZ&export=download",
+  "file": "workspace/runs/comparison/20261230T232200Z/reposvul/java.jsonl",
+  "bytes": 262029996,
+  "sha256": "7c7c49578dd17b50c292e28207fb1fb094e14782607a9425ef8ae52bb749bc1f",
+  "rows_read": 888,
+  "coordinate_rejections": 0,
+  "duplicate_link_rows": 5,
+  "collection_cutoff": null,
+  "release_date": null,
+  "license": "README displays an MIT badge; dataset-specific license not verified",
+  "local_baseline_sha256": "3be0681617b5575f4e4938fded54a8dbed8e5874a25c982c2a3e12c72b4b90be",
+  "local_canon_sha256": "489279ca79afed1bdd7e1449e066d96c48bcb352a15d3c6636aefa6dfbdf1aa1",
+  "limitations": "No Java split membership, date cutoff, ancestry, label semantics, or detail comparison established.",
+  "effective_url_note": "Confirmation form was required; transient confirmation parameters omitted."
+}

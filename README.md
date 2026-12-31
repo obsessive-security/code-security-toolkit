@@ -35,16 +35,16 @@ The initial v0.1 release covers **1,268 processed advisories** (17.3% of 7,322 O
 The current extraction tool (`osvtool`) combines deterministic fix discovery over local partial git clones with a read-only LLM judge that verifies each fix, isolates security-relevant hunks, and rebuilds clean fixed snapshots without unrelated refactors or test noise.
 
 ```
-osv_dump.py                 (Stage 1) Download OSV ecosystem all.zip -> dataset/<ecosystem>/<id>/osv.json
+osvtool dump                (Stage 1) Download OSV ecosystem all.zip -> workspace/dataset/<ecosystem>/<id>/osv.json
      │
      ▼
 osvtool build-repo-map      Learn package -> repo mappings & canonicalize moved/forked repos
-osvtool clone               Clone bare blobless mirrors (--filter=blob:none) into repos/
+osvtool run --only-clone    Clone bare blobless mirrors (--filter=blob:none) into workspace/repos/
 osvtool resolve             (Stage 2a) Discover candidates via 8 strategies -> candidates.json
      │
      ▼
-run_stage2.py               (Stage 2b) Read-only LLM judge (claude -> agy -> codex)
-  └─ prompts/ANALYZE.md       using bounded `osvtool inspect` commands -> decision.json
+osvtool run                 (Stage 2b) Read-only LLM judge (claude -> agy -> codex)
+  └─ osvtool/review/prompts/ANALYZE.md       using bounded `osvtool inspect` commands -> decision.json
      │
      ▼
 osvtool materialize         (Stage 2c) Apply selected hunks, extract tree-sitter methods,
@@ -75,7 +75,7 @@ OSV Maven records contain zero structured `FIX` references and zero `GIT` ranges
 - **No answer leakage:** `problem_text` is rewritten by the judge to strip fixed versions, patch URLs, and workaround sections, while raw `osv.json` `details` remain available separately for provenance.
 - **Upstream license tracking:** `osvtool licenses` resolves the nearest upstream license file or `pom.xml` declaration per changed file and stores verbatim license texts for attribution.
 
-See [docs/analysis/00-synthesis.md](docs/analysis/00-synthesis.md) for the empirical OSV Maven corpus analysis and [docs/analysis/10-javavulbench.md](docs/analysis/10-javavulbench.md) for design notes comparing against JavaVulBench and CVEfixes.
+See the [comparison of six advisory and fix datasets](researches/datasources-comparison/README.md) for coverage, evidence and limitations.
 
 ## Installation
 
@@ -91,25 +91,27 @@ pip install -e ".[export]"
 
 ## Usage
 
+Run these commands from the repository root. The [local workspace](workspace/README.md) holds downloads, Git mirrors, run logs, exports and package metadata. Explicit path options override the defaults.
+
 ### 1. Download advisories
 
 ```bash
-python3 osv_dump.py --ecosystem Maven --out dataset
+osvtool dump --ecosystem Maven
 ```
 
 ### 2. Resolve candidates and run Stage 2
 
 ```bash
-osvtool build-repo-map --dataset dataset/Maven
-osvtool resolve --dataset dataset/Maven --repos-dir repos
-python3 run_stage2.py --dataset dataset/Maven --workers 4 --judges claude,agy,codex
+osvtool build-repo-map
+osvtool run --only-resolve
+osvtool run --workers 4 --judges claude,agy,codex
 ```
 
 ### 3. Resolve upstream licenses and export for Hugging Face
 
 ```bash
-osvtool licenses --dataset dataset/Maven --repos-dir repos --workers 8
-osvtool export-hf --dataset dataset/Maven --out export/hf-v0.1 --runs-dir runs
+osvtool licenses --workers 8
+osvtool export-hf
 ```
 
 `osvtool export-hf` writes six flat, Windows-safe tables (`advisories`, `files`, `methods`, `hunks`, `licenses`, `prompts`) in Parquet (when `pyarrow` is installed) or `jsonl.gz` (natively supported by Hugging Face `datasets`).
@@ -123,13 +125,16 @@ pytest
 
 ## Repository Layout
 
-- `osv_dump.py` — Stage 1 OSV bulk downloader
-- `run_stage2.py` — Stage 2 parallel runner entrypoint
-- `osvtool/` — core extraction, licensing, taxonomy, and export package (`resolve`, `inspect_cmd`, `judges`, `decision`, `materialize`, `methods`, `licenses`, `taxonomy`, `export_hf`, `report`)
+- `osvtool/` — CLI registration, pipeline runner and shared JSON utilities
+- `osvtool/repositories/` — Git access, repository names, URL parsing and package mappings
+- `osvtool/resolution/` — repository cloning, version matching and fix candidates
+- `osvtool/review/` — inspection, decision validation, judges, quotas and reports
+- `osvtool/extraction/` — file classification, diffs, methods and materialization
+- `osvtool/dataset/` — OSV downloads, licensing, taxonomy and dataset export
 - `osvtool/schemas/` — JSON Schemas for `decision.json` and `manifest.json`
-- `prompts/ANALYZE.md` — versioned judge prompt
-- `docs/analysis/` — empirical corpus analyses and benchmark comparisons
-- `tests/` — unit and integration test suite
+- `osvtool/review/prompts/ANALYZE.md` — versioned judge prompt
+- `researches/` — dataset comparisons and validation reports
+- `tests/` — mirrors the package layout, with shared fixtures in `conftest.py` and runner and workspace tests at the top level
 
 ## Licensing
 

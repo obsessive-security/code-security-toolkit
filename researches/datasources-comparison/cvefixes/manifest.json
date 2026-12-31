@@ -1,0 +1,26 @@
+{
+  "status": "partial",
+  "retrieved_utc": "2026-12-30T23:21:48Z",
+  "release": "v1.0.8",
+  "release_date": "2024-07-28",
+  "cutoff": "2024-07-23",
+  "cutoff_basis": "Zenodo release description: published CVEs through cutoff",
+  "license": "CC-BY-4.0, archive LICENSE.txt",
+  "publisher_record": "https://zenodo.org/records/13118970",
+  "requested_publisher_archive": "https://zenodo.org/records/13118970/files/CVEfixes_v1.0.8.zip?download=1",
+  "mirror_archive": "https://huggingface.co/datasets/starsofchance/CVEfixes_v1.0.8/resolve/main/CVEfixes_v1.0.8.zip",
+  "mirror_effective": "Hugging Face CDN redirect; see scratch cvefixes-head.headers",
+  "publisher_effective": "https://zenodo.org/records/13118970/files/CVEfixes_v1.0.8.zip?download=1",
+  "archive_bytes": 12708711268,
+  "archive_sha256": null,
+  "archive_expanded_size": null,
+  "archive_members": "central directory contains 15 entries; Data/CVEfixes_v1.0.8.sql.gz holds SQL",
+  "range_inputs": [
+    {"file": "workspace/runs/comparison/20261230/cvefixes/cvefixes-head.bin", "bytes": "0-10000000", "size": 10000001, "status": 206, "sha256": "6c7f95f481cd89ef28be71bb06ec5719b3a449312425bfe0fa9065eb24ecc295"},
+    {"file": "workspace/runs/comparison/20261230/cvefixes/cvefixes-range.bin", "bytes": "12708645732-12708711267", "size": 65536, "status": 206, "sha256": "ec9ca952b3edad79de0abdef4482d02c443b1d90ec4f629e05f8d65e6327706e"}
+  ],
+  "baseline_sha256": "3be0681617b5575f4e4938fded54a8dbed8e5874a25c982c2a3e12c72b4b90be",
+  "rows_read": 12923,
+  "rows_rejected": 0,
+  "observations": "fixes table complete within prefix; file/method tables unavailable; compressed-stream and archive checksums not verified"
+}

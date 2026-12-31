@@ -1,4 +1,4 @@
-"""Shared git fixtures.
+"""Shared test fixtures.
 
 make_repo(tmp_path, commits) builds a real, non-bare source repo with deterministic SHAs
 (fixed author/committer/date). github_alias(monkeypatch, url, local_path) makes git rewrite
@@ -7,6 +7,7 @@ make_repo(tmp_path, commits) builds a real, non-bare source repo with determinis
 """
 from __future__ import annotations
 
+import json
 import os
 import subprocess
 from pathlib import Path
@@ -30,14 +31,14 @@ def _git(cwd: Path, *args: str, env: dict | None = None) -> str:
 @pytest.fixture(autouse=True)
 def _host_git(monkeypatch):
     """Tests clone local fixture repos (file transport) on the host, without the docker sandbox."""
-    from osvtool import gitrepo
+    from osvtool.repositories import gitrepo
     monkeypatch.setenv("OSVTOOL_GIT_SANDBOX", "host")
     # every git a test runs ignores the user's config (global hooks, signing, identity rules)
     monkeypatch.setenv("GIT_CONFIG_GLOBAL", os.devnull)
     monkeypatch.setenv("GIT_CONFIG_SYSTEM", os.devnull)
     monkeypatch.setattr(gitrepo, "ALLOWED_PROTOCOLS", ("https", "file"))
     # never call the GitHub API from tests; tests that need canon data pass a Canon directly
-    from osvtool import canon
+    from osvtool.repositories import canon
     monkeypatch.setattr(canon, "lookup", lambda url: {"status": "error", "error": "no network in tests"})
 
 
@@ -101,3 +102,20 @@ def github_alias(monkeypatch):
         monkeypatch.setenv(f"GIT_CONFIG_VALUE_{n}", url)
         monkeypatch.setenv("GIT_CONFIG_COUNT", str(n + 1))
     return alias
+
+
+@pytest.fixture
+def fake_judge():
+    return str(Path(__file__).parent / "fixtures" / "fake_judge.py")
+
+
+@pytest.fixture
+def make_advisory(tmp_path):
+    def build(refs):
+        d = tmp_path / "ds" / "GHSA-1"
+        d.mkdir(parents=True)
+        record = {"id": d.name, "modified": "m", "references": refs}
+        (d / "osv.json").write_text(json.dumps(record))
+        return d
+
+    return build

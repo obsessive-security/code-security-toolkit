@@ -1,0 +1,21 @@
+{
+  "status": "partial",
+  "requested_url": "https://github.com/SAP/project-kb/tree/vulnerability-data",
+  "head_api": "https://api.github.com/repos/SAP/project-kb/commits/vulnerability-data",
+  "archive_url": "https://codeload.github.com/SAP/project-kb/tar.gz/730d2192bfa9b909246e02bc051e4fad2958a6d9",
+  "revision": "730d2192bfa9b909246e02bc051e4fad2958a6d9",
+  "revision_committer_date_utc": "2024-12-11T13:29:16Z",
+  "retrieved_utc_date": "2026-12-30",
+  "license": "Apache-2.0 (LICENSE.txt in pinned archive)",
+  "archive_bytes": 62630458,
+  "archive_expanded_member_bytes": 65759300,
+  "archive_members": 3111,
+  "archive_sha256": "b37870da454399610ecfa067f9f6eb958400c92d7d8fc93e59a8c31cce8b868b",
+  "baseline_bytes": 3238811,
+  "baseline_sha256": "3be0681617b5575f4e4938fded54a8dbed8e5874a25c982c2a3e12c72b4b90be",
+  "statement_count": 1297,
+  "statement_rejections": 0,
+  "coverage_cutoff": null,
+  "release_date": null,
+  "limitations": "Exact endpoint comparison only; unresolved short hashes, aliases, history, packages, date coverage and patch equivalence."
+}
