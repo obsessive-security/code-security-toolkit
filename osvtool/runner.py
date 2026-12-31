@@ -293,7 +293,7 @@ def process(d: Path, ctx: Ctx) -> dict:
 # ---------------------------------------------------------------- main
 
 def build_parser(p: argparse.ArgumentParser | None = None) -> argparse.ArgumentParser:
-    p = p or argparse.ArgumentParser(prog="run_stage2", description="Stage 2: extract fixes for advisories")
+    p = p or argparse.ArgumentParser(prog="osvtool run", description="Stage 2: extract fixes for advisories")
     p.add_argument("--dataset", default=paths.MAVEN)
     p.add_argument("--repos-dir", default=paths.REPOS)
     p.add_argument("--runs-dir", default=paths.RUNS)

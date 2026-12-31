@@ -11,5 +11,4 @@ __pycache__/
 .DS_Store
 .idea/
 docs/
-/run_stage2.py
 *.iml
