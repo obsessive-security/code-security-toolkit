@@ -25,7 +25,7 @@ dependencies = [
 [project.urls]
 Homepage = "https://github.com/obsessive-security/code-security-toolkit"
 Repository = "https://github.com/obsessive-security/code-security-toolkit"
-Dataset = "https://huggingface.co/datasets/NordCoderd/code-security-dataset"
+Dataset = "https://huggingface.co/datasets/obsessive-security/code-security-dataset"
 
 [project.optional-dependencies]
 dev = ["pytest"]

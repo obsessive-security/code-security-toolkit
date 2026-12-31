@@ -4,7 +4,7 @@ Open-source vulnerability extraction tools and dataset pipeline for AI code secu
 Builds paired vulnerable and fixed code at file, method, and diff hunk granularities.
 Starts with Java and Kotlin from OSV Maven (v0.2) and expands to other languages, ecosystems, and vulnerability sources.
 
-- **Dataset:** [NordCoderd/code-security-dataset](https://huggingface.co/datasets/NordCoderd/code-security-dataset)
+- **Dataset:** [obsessive-security/code-security-dataset](https://huggingface.co/datasets/obsessive-security/code-security-dataset)
 - **Repository:** [obsessive-security/code-security-toolkit](https://github.com/obsessive-security/code-security-toolkit)
 - **Author:** Dmitry Protsenko ([protsenko.dev](https://protsenko.dev))
 
@@ -93,7 +93,7 @@ pytest
 Dual-licensed under **AGPL-3.0-or-later** ([LICENSE](LICENSE)) and a commercial license, Copyright (C) 2026 Dmitry Protsenko ([protsenko.dev](https://protsenko.dev)).
 Modified versions and network services must disclose source under AGPL-3.0; contact `tech@protsenko.dev` for a commercial license.
 
-### Dataset Exports (`NordCoderd/code-security-dataset`)
+### Dataset Exports (`obsessive-security/code-security-dataset`)
 
 - **Curated annotations (`problem_text`, labels, hunk selections, packaging):** **CC-BY-NC-SA-4.0**; contact `tech@protsenko.dev` for commercial use.
 - **Upstream source code, methods, and diffs:** Original per-file license (`license_spdx`, verbatim texts in `licenses`).
