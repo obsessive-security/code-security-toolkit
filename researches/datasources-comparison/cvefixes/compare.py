@@ -1,3 +1,4 @@
+import os
 import csv, json, re, struct, sys, zlib
 from collections import Counter, defaultdict
 from urllib.parse import urlsplit
@@ -27,11 +28,11 @@ def norm(url):
 bycve = defaultdict(set)
 for cve, sha, repo in rows:
     bycve[cve].add((norm(repo), sha.lower(), repo))
-base = [json.loads(line) for line in (root / 'workspace/runs/comparison/baseline.jsonl').open()]
+base = [json.loads(line) for line in (root / os.environ.get('COMPARISON_BASELINE', 'workspace/runs/comparison/baseline.jsonl')).open()]
 byid = defaultdict(list)
 for row in base: byid[row['advisory_id']].append(row)
 counts = Counter()
-with (scratch / 'matches.csv').open('w', newline='') as f:
+with (Path(os.environ.get('COMPARISON_OUTPUT',str(scratch))) / 'matches.csv').open('w', newline='') as f:
     out = csv.writer(f); out.writerow(['advisory_id','source_id','repo','commit','evidence_type','url','outcome'])
     for aid, group in sorted(byid.items()):
         x = group[0]; status = x['status']; counts['advisories_'+status] += 1

@@ -6,6 +6,8 @@ This study checks which published advisories link to the same repositories and r
 
 [Validation of 142 priority advisories against publisher records, release tags and Git snapshots](validation/README.md)
 
+[Expanded comparison of 3,102 fixed advisories and a 300-link evidence audit](refresh/README.md)
+
 ## Results · 30 December 2026 UTC
 
 Across 963 fixed advisories, **503 have an exact external endpoint match**. Git history connects 19 more to an interior commit, bringing the total to **522**. Among 558 advisories with eligible links, 36 remain unresolved. The other 405 have no qualifying evidence in this comparison. Historical cutoffs, missing identifiers and short hashes limit the scope.

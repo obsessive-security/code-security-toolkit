@@ -1,0 +1,8 @@
+source,fix_records,same_advisory_commit,distinct_repo_commits,referenced_repo_commits,selected_patch_ids,same_advisory_patch_ids,linked_patch_ids,unlinked_patch_ids,external_commits,external_diffs_checked,identical_full_patch_ids,additional_patch_ids,without_either_match
+ghsa,5440,2218,5178,2138,4066,1870,1897,2169,2712,2569,418,5,2164
+osv,5440,2218,5178,2138,4066,1870,1897,2169,2712,2569,418,5,2164
+sap,5440,242,5178,239,4066,228,229,3837,367,324,46,2,3835
+cvefixes,5440,214,5178,212,4066,208,212,3854,254,231,56,3,3851
+morefixes,5440,902,5178,869,4066,867,886,3180,1154,1002,245,16,3164
+reposvul,5440,186,5178,180,4066,180,182,3884,219,201,49,3,3881
+union,5440,2468,5178,2383,4066,2093,2122,1944,3198,2930,467,9,1935

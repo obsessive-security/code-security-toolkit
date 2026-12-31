@@ -1,0 +1,276 @@
+advisory_id,status,repo,commit,sources
+GHSA-23f4-hfmq-94mj,not_code_fix,https://github.com/liuyueyi/quick-media,3970e967f6661328a5544fd0b977dac1a35e380b,ghsa osv
+GHSA-23rx-79r7-6cpx,skipped_withdrawn,https://github.com/ls1intum/ares,af4f28a56e2fe600d8750b3b415352a0a3217392,osv
+GHSA-248h-974q-xrc2,no_fix_found,https://github.com/getaxonflow/axonflow-sdk-java,53c049a2ff34e7d9ef428bf6f24dac050200f5bc,ghsa osv
+GHSA-257q-pv89-v3xv,skipped_withdrawn,https://github.com/jquery/jquery,1d61fd9407e6fbe82fe55cb0b938307aa0791f77,morefixes osv
+GHSA-26hm-r6mg-963c,ambiguous,https://github.com/jeecgboot/jeecgboot,baefc1338dd03de36384ce7d5846b08041b488d0,ghsa morefixes osv
+GHSA-26m4-qjp9-xmc6,no_fix_found,https://github.com/apache/inlong,41981d937f49db17ae9ccb71b0021a4dfc33cffd,reposvul
+GHSA-26wc-3wqp-g3rp,review_failed,https://github.com/jenkinsci/jenkins,36b8285a41eb28333549e8d851f81fd80a184076,ghsa morefixes osv
+GHSA-26wc-3wqp-g3rp,review_failed,https://github.com/jenkinsci/jenkins,f237601afd750a0eaaf961e8120b08de238f2c3f,ghsa osv
+GHSA-29m8-wh9p-5wc4,ambiguous,https://github.com/apache/kylin,21d98f3ef29f71b50dacabbf039905f9f0f71b95,ghsa osv
+GHSA-29rm-6752-gvwv,not_code_fix,https://github.com/apache/struts,ffe0e20edd9d5386f4410fddd970286a69373243,ghsa morefixes osv
+GHSA-2c6g-pfx3-w7h8,review_failed,https://github.com/resteasy/resteasy,3d8a551d80b98f185edaff6f895188ec8211366b,morefixes
+GHSA-2c6g-pfx3-w7h8,review_failed,https://github.com/resteasy/resteasy,807d7456f2137cde8ef7c316707211bf4e542d56,ghsa osv
+GHSA-2c6g-pfx3-w7h8,review_failed,https://github.com/resteasy/resteasy,f1e11ec66aea768b59b00c84a1bbf06f466f4651,morefixes
+GHSA-2f88-5hg8-9x2x,not_code_fix,https://github.com/apache/maven,899465aeec03753ea91e15a79579eab76369c016,ghsa morefixes osv
+GHSA-2f88-5hg8-9x2x,not_code_fix,https://github.com/apache/maven,fa79cb22e456cc65522b5bab8c4240fe08c5775f,ghsa osv
+GHSA-2g86-r6w2-wqqr,no_fix_found,https://github.com/alibaba/nacos,a5cc7178fcc84e63ffa5f00110e40694e91e46ee,morefixes
+GHSA-2h26-qfxm-r3pq,no_fix_found,https://github.com/powerjob/powerjob,9b3a3cd58682ed78f70db139074410afd3f8e8cf,morefixes
+GHSA-2mp8-qvqm-3xwq,not_code_fix,https://github.com/restlet/restlet-framework-java,7c2636718c284598da0eed0839ef69bfccf48071,morefixes
+GHSA-2mp8-qvqm-3xwq,not_code_fix,https://github.com/restlet/restlet-framework-java,87d432633aac573b056fb188eb450a2833db1ad6,morefixes
+GHSA-2mrq-w8pv-5pvq,not_code_fix,https://github.com/nahsra/antisamy,12a2e31d3855430c119480655c2bbbbb79a66ecd,ghsa osv
+GHSA-2mrq-w8pv-5pvq,not_code_fix,https://github.com/nahsra/antisamy,3e84410ed06ab67f0a4cc3183c67528210f4847d,ghsa osv
+GHSA-2mvj-q2q3-wxjv,not_code_fix,https://github.com/liferay/liferay-portal,00750dade0cc81efc380fcc6d7e2f58060c4ad95,ghsa osv
+GHSA-2mvj-q2q3-wxjv,not_code_fix,https://github.com/liferay/liferay-portal,0e881cac66db14a11673c0352def6df04f77d35c,ghsa osv
+GHSA-2mvj-q2q3-wxjv,not_code_fix,https://github.com/liferay/liferay-portal,9658cec331feaaaad8bf93c6f65e1768a1f43ae2,ghsa osv
+GHSA-2mxr-rc97-xrj2,ambiguous,https://github.com/robo-code/robocode,9f882bba2a9cd91da57c16b98699f8cc9b354f3a,ghsa osv
+GHSA-2p6p-v69p-9mm9,no_fix_found,https://github.com/alkacon/apollo-template,e79434ea858a879fd9bc630830d293afb3fc2518,reposvul
+GHSA-2ppp-xj34-vvf7,no_fix_found,https://gitbox.apache.org/repos/asf/struts,34c80dae734e70f13c0e46f9c83602fb71318e58,sap
+GHSA-2ppp-xj34-vvf7,no_fix_found,https://github.com/apache/struts,25e50069d60434a30395e3a98357ffba2bed427e,ghsa morefixes osv
+GHSA-2pvj-p485-cp3m,budget_exceeded,https://github.com/matrix-org/matrix-android-sdk2,77df720a238d17308deab83ecaa37f7a4740a17e,cvefixes ghsa morefixes osv
+GHSA-2v42-xp3j-47m4,not_code_fix,https://github.com/xuxueli/xxl-job,e3b2e1234614195390f46e26c15cd4881bd4dbe3,ghsa osv
+GHSA-2wr2-8qjq-gh55,no_fix_found,https://github.com/craftersoftware/craftercms,0e256ef0372c7be9d6e2fefc4652dd4fd94770a1,ghsa morefixes osv
+GHSA-2x9h-h3c4-wqqh,not_code_fix,https://github.com/jenkinsci/jenkins,6078dd7aa097baf3402de9d5279f6053926a1ea7,ghsa osv
+GHSA-2x9h-h3c4-wqqh,not_code_fix,https://github.com/jenkinsci/jenkins,ce8a2d51a5ee9ca12d0a75659b06161888e0a1bf,ghsa osv
+GHSA-2x9h-h3c4-wqqh,not_code_fix,https://github.com/jenkinsci/jenkins,d84d9a2ad3825f316f805a18b3654b0803e0d7fc,ghsa osv
+GHSA-2x9h-h3c4-wqqh,not_code_fix,https://github.com/jenkinsci/jenkins,f574224cae5ffde2bc4c996305c0dcf5ab135440,ghsa osv
+GHSA-2x9h-h3c4-wqqh,not_code_fix,https://github.com/jenkinsci/jenkins,fde9c42fe05ac925a904b6c09a81d497d0e6ccea,ghsa osv
+GHSA-34fp-xvxp-rg22,not_code_fix,https://github.com/apache/activemq,22bc55b9487df98a3c3cb04f99f4618fcba364fe,ghsa osv
+GHSA-34fp-xvxp-rg22,not_code_fix,https://github.com/apache/activemq,437ea2f6e58d18837ae0e68dcd2fdadc1fff3723,ghsa osv
+GHSA-34fp-xvxp-rg22,not_code_fix,https://github.com/apache/activemq,ced33d2551a040813cb40bd6d36fdd322034fa73,ghsa osv
+GHSA-368x-wmmg-hq5c,ambiguous,https://github.com/apolloconfig/apollo,7df79bf8df6960433ed4ff782a54e3dfc74632bd,cvefixes ghsa morefixes osv reposvul
+GHSA-36h5-vrq6-pp34,ambiguous,https://github.com/samrocketman/jervis,c3981ff71de7b0f767dfe7b37a2372cb2a51974a,ghsa osv
+GHSA-36hf-6hp2-9g4c,no_fix_found,https://github.com/alkacon/opencms-core,d974082acba40c8a4a65774d2cf8241bfc35c201,reposvul
+GHSA-372q-33vh-8mpc,not_code_fix,https://github.com/apache/tomcat,59583245639d8c42ae0009f4a4a70464d3ea70a0,morefixes
+GHSA-38cg-gg9j-q9j9,no_fix_found,https://github.com/keycloak/keycloak,a48698caa32933458916980ab05256f56099a337,morefixes sap
+GHSA-38cg-gg9j-q9j9,no_fix_found,https://github.com/keycloak/keycloak,db271f7150aae914a8f256ccb48e9d1dac9d7126,morefixes
+GHSA-38cr-2ph5-frr9,ambiguous,https://github.com/apache/struts,4260bee634cb606be6071bce2383fddb510608aa,ghsa morefixes osv
+GHSA-38cr-2ph5-frr9,ambiguous,https://github.com/apache/struts,67ecf3a21608e20449bcb7895b22204b400fecd4,ghsa osv sap
+GHSA-38cr-2ph5-frr9,ambiguous,https://github.com/apache/struts,9260720568cee9e868d2899228eceed0c3359323,ghsa osv
+GHSA-3922-2r6r-r4fv,not_code_fix,https://gitee.com/mingsoft/mcms,17679d8fae3df2b433478829b01ab05a56ffdbc8,ghsa osv
+GHSA-3cm9-jrf5-h2cx,no_fix_found,https://github.com/liferay/liferay-portal,dd89fff675f04d146fda38a1bec884cf40d0c756,ghsa osv
+GHSA-3cm9-jrf5-h2cx,no_fix_found,https://github.com/liferay/liferay-portal,fa356d07ab239e790b7e460d33c25184aef58716,ghsa osv
+GHSA-3h7r-4xxj-3mfm,not_code_fix,https://github.com/liferay/liferay-portal,4b638ee704340426d806da8ab3d0f92b4be7a0da,ghsa osv
+GHSA-3hg6-c7f8-3348,review_failed,https://github.com/jenkinsci/azure-vm-agents-plugin,91bfc7d95ae1349ce2a8b6b7e73155848fdc1d82,ghsa osv
+GHSA-3m3f-2323-64m7,review_failed,https://github.com/jenkinsci/config-file-provider-plugin,d615e3278358b033f5e8d0d2e3f38f467b0e29f2,ghsa morefixes osv
+GHSA-3p2m-574v-v257,review_failed,https://github.com/liferay/liferay-portal,41708aa542c103521427ecf06f4b20cb37c65ecf,ghsa osv
+GHSA-3p2m-574v-v257,review_failed,https://github.com/liferay/liferay-portal,cd1c692dfed3bbebe10074ecb89c561893fffaf9,ghsa osv
+GHSA-3p2m-574v-v257,review_failed,https://github.com/liferay/liferay-portal,f23921fc93cf713f27ed9c4d31b8c1854c0e2abb,ghsa osv
+GHSA-43fw-536j-w37j,no_fix_found,https://github.com/yamcs/yamcs,2b98964d8313ce7c7ab4505e6d8f632ed310cd58,morefixes
+GHSA-443j-grxv-2pgv,not_code_fix,https://github.com/apache/artemis,cfb585eaf61d570eecd65c6ad0e92282df7d3869,ghsa osv
+GHSA-444m-px7r-qpvv,no_fix_found,https://github.com/foxinmy/weixin4j,d1c825835802cd3a0c04772be1220ff4476ea27c,ghsa osv
+GHSA-44c3-38h8-9fh9,review_failed,https://github.com/apache/jackrabbit,02786c0a01838580252bdab79bfa54026c30294e,ghsa osv
+GHSA-44h9-xxvx-pg6x,review_failed,https://github.com/xwiki/xwiki-platform,e73b890623efa604adc484ad82f37e31596fe1a6,cvefixes ghsa morefixes osv reposvul
+GHSA-45ph-gxxr-gwgw,budget_exceeded,https://github.com/xwiki/xwiki-platform,448b0f074cc6711410eb2647c4740454c92d1626,ghsa osv
+GHSA-46r5-59fg-2fjc,ambiguous,https://github.com/infinispan/infinispan,1deadcb1c74ea0337abd5382c0150b000f6b106f,ghsa morefixes osv sap
+GHSA-46r5-59fg-2fjc,ambiguous,https://github.com/infinispan/infinispan,2944b0d1369a230bde88392b222921537c99331e,ghsa osv sap
+GHSA-4793-8wwh-jxxr,no_fix_found,https://github.com/erudika/para,fa677c629842df60099daa9c23bd802bc41b48d1,cvefixes ghsa morefixes osv reposvul
+GHSA-4cqv-q33x-wfxw,not_code_fix,https://github.com/yamcs/yamcs,2b98964d8313ce7c7ab4505e6d8f632ed310cd58,morefixes
+GHSA-4fg8-5hwc-wg5v,no_fix_found,https://github.com/alkacon/opencms-core,49c5beded65bf0232cab61b1299b85dee9ae2014,ghsa osv
+GHSA-4hc2-jh7r-wrc3,no_fix_found,https://github.com/lysine-dev/okhttp,3ccb46dd16b6ec98f70b0ee53eafe5ed6380891e,sap
+GHSA-4hc2-jh7r-wrc3,no_fix_found,https://github.com/lysine-dev/okhttp,784fabac7d1586a5614bd4bc8854fd62850dbe26,sap
+GHSA-4hrp-m3f2-643j,skipped_withdrawn,https://github.com/enonic/xp,0189975691e9e6407a9fee87006f730e84f734ff,osv
+GHSA-4hrp-m3f2-643j,skipped_withdrawn,https://github.com/enonic/xp,1f44674eb9ab3fbab7103e8d08067846e88bace4,osv
+GHSA-4hrp-m3f2-643j,skipped_withdrawn,https://github.com/enonic/xp,2abac31cec8679074debc4f1fb69c25930e40842,osv
+GHSA-4hvc-qwr2-f8rv,ambiguous,https://github.com/redisson/redisson,fe6a2571801656ff1599ef87bdee20f519a5d1fe,cvefixes ghsa morefixes osv reposvul
+GHSA-4p4w-6h54-g885,ambiguous,https://github.com/apache/santuario-java,a09b9042f7759d094f2d49f40fc7bcf145164b25,ghsa osv
+GHSA-4qhr-q7wf-94xp,not_code_fix,https://github.com/mbechler/marshalsec,8423a0e0f7642228460a33b6d4011fbc4ed6ee61,morefixes
+GHSA-4qhr-q7wf-94xp,not_code_fix,https://github.com/mbechler/marshalsec,9660973a779d9827a6c28f4b694fd7f49c39d4ed,morefixes
+GHSA-4r64-wf76-c53p,no_fix_found,https://github.com/blynkkk/blynk-server,806bc7847a687203a904d24feb1a0278de889e62,sap
+GHSA-4v5x-9m47-cqr2,skipped_withdrawn,https://github.com/wildfly-security/wildfly-elytron,5ac5e6bbcba58883b3cebb2ddbcec4de140c5ceb,osv
+GHSA-4v5x-9m47-cqr2,skipped_withdrawn,https://github.com/wildfly-security/wildfly-elytron,d7754f5a6a91ceb0f4dbbbfe301991f6a55404cb,osv
+GHSA-52rg-hpwq-qp56,not_code_fix,https://github.com/keycloak/keycloak,bee4ca89897766c4b68856eafe14f1a3dad34251,ghsa morefixes osv reposvul
+GHSA-53v4-42fg-g287,not_code_fix,https://github.com/apache/activemq,6120169e563b55323352431dfe9ac67a8b4de6c2,ghsa morefixes osv
+GHSA-54wc-49qj-5ghj,not_code_fix,https://github.com/ming-soft/mcms,35ccbf1e3d38ab6aa178524a47c38dff6b448b59,ghsa osv
+GHSA-5844-q3fc-56rh,ambiguous,https://github.com/pubnub/go,428517fef5b901db7275d9f5a75eda89a4c28e08,ghsa osv
+GHSA-5844-q3fc-56rh,ambiguous,https://github.com/pubnub/javascript,fb6cd0417cbb4ba87ea2d5d86a9c94774447e119,cvefixes ghsa morefixes osv
+GHSA-5c6q-f783-h888,skipped_withdrawn,https://github.com/aws/amazon-redshift-jdbc-driver,40b143b4698faf90c788ffa89f2d4d8d2ad068b5,osv
+GHSA-5c6q-f783-h888,skipped_withdrawn,https://github.com/aws/amazon-redshift-jdbc-driver,9999659bbc9f3d006fb02a0bf39d5bcf3b503605,osv
+GHSA-5gwh-r76w-934h,ambiguous,https://github.com/jenkinsci/qualys-was-plugin,b4eeb34747fa1b934abbdf686102f6495fdb02ee,ghsa morefixes osv
+GHSA-62pf-hcwj-rcfc,no_fix_found,https://github.com/liferay/liferay-portal,0114bb60238e5ac74b90fba37fa9748c4e6c114a,ghsa osv
+GHSA-62pf-hcwj-rcfc,no_fix_found,https://github.com/liferay/liferay-portal,0837982b91c5f9e837ec11a93f7e0986e00738fa,ghsa osv
+GHSA-62pf-hcwj-rcfc,no_fix_found,https://github.com/liferay/liferay-portal,45492d30bad4084f36e87ef11c29a5bf5fb4046d,ghsa osv
+GHSA-62pf-hcwj-rcfc,no_fix_found,https://github.com/liferay/liferay-portal,90396a201d05be5840f99f7487578aab253dfa87,ghsa osv
+GHSA-62pf-hcwj-rcfc,no_fix_found,https://github.com/liferay/liferay-portal,9e0026c8aa444937a2bfd079bcca35ab3dd18f5a,ghsa osv
+GHSA-62pf-hcwj-rcfc,no_fix_found,https://github.com/liferay/liferay-portal,cc46176ba4142f470d540f2343b36f12a678a240,ghsa osv
+GHSA-62pf-hcwj-rcfc,no_fix_found,https://github.com/liferay/liferay-portal,d001c5ba8a1477755d7d83b8a00aba23036b045b,ghsa osv
+GHSA-62pf-hcwj-rcfc,no_fix_found,https://github.com/liferay/liferay-portal,e83d102bf00af3aa4396c1fc5a1d6b3842ccaeb1,ghsa osv
+GHSA-62pm-mgrh-7p69,not_code_fix,https://github.com/jenkinsci/script-security-plugin,0e7da14171ed1d03ff72f6910392e630b40a8590,ghsa morefixes osv
+GHSA-642r-3gj9-2pj5,skipped_withdrawn,https://github.com/fasterxml/jackson-core,050b429804dce2a7e08f0be1b0b4c3d040fdb9cd,osv
+GHSA-642r-3gj9-2pj5,skipped_withdrawn,https://github.com/fasterxml/jackson-core,4cdd529749da396cc7edf6d4a2aad41d47902641,osv
+GHSA-642r-3gj9-2pj5,skipped_withdrawn,https://github.com/fasterxml/jackson-core,c5941e5aae7fd5aeac55d66933cfb82b9aabeef8,osv
+GHSA-643f-hpcc-2gv8,no_fix_found,https://github.com/yamcs/yamcs,2b98964d8313ce7c7ab4505e6d8f632ed310cd58,morefixes
+GHSA-6566-9526-52v6,ambiguous,https://github.com/walmartlabs/concord,ab32c17f85200545ed6376badc528c7df95f5adb,morefixes sap
+GHSA-6cpg-3w7f-j67q,not_code_fix,https://github.com/apache/openmeetings,d99b5f43337acc3dc29435cab96280764f07a242,morefixes
+GHSA-6h4f-pj3g-q8fq,not_code_fix,https://github.com/undertow-io/undertow,cb854c779b9e2368c3c274ebd7217c8e75d505be,ghsa osv
+GHSA-6h58-c7r7-g2hw,ambiguous,https://github.com/appformer/uberfire,21ec50eb150ab976be060848d6dd0e97ec6c8246,cvefixes morefixes
+GHSA-6mjq-h674-j845,ambiguous,https://github.com/netty/netty,535da17e45201ae4278c0479e6162bb4127d4c32,cvefixes ghsa morefixes osv reposvul
+GHSA-6mpx-pmgp-ww49,skipped_withdrawn,https://github.com/keycloak/keycloak,071032a108bd9e9fce9e66d00c36d56bd4b334df,osv
+GHSA-6mpx-pmgp-ww49,skipped_withdrawn,https://github.com/keycloak/keycloak,36defd5f33b2da5d705f179bbaa21c28b13a9996,osv
+GHSA-6p6v-m64v-jx8q,ambiguous,https://github.com/apache/spark,05ba74e5f8043601b7af530429ceaf828d7bb329,ghsa osv
+GHSA-6p6v-m64v-jx8q,ambiguous,https://github.com/apache/spark,405b23b1aef889fad03bf4e3ced6d427dc9a43f4,ghsa osv
+GHSA-6p6v-m64v-jx8q,ambiguous,https://github.com/apache/spark,f0563ef64c7f42df21b16ccaeb4cf1324ea720f9,ghsa osv
+GHSA-6q37-7866-h27j,no_fix_found,https://github.com/keycloak/keycloak,89a8cddfd669178565ae50989c49216a945d1371,ghsa osv
+GHSA-6qm2-mcq7-53qp,skipped_withdrawn,https://github.com/fasterxml/jackson-core,b0c428e6f993e1b5ece5c1c3cb2523e887cd52cf,osv
+GHSA-6v39-p2xq-g5c3,not_code_fix,https://github.com/apache/shenyu,50e4b5e626ad94b415e26ef4fbe584bd51fd1b77,ghsa osv
+GHSA-6vvc-c2m3-cjf3,no_fix_found,https://github.com/libgit2/libgit2,928429c5c96a701bcbcafacb2421a82602b36915,ghsa morefixes osv
+GHSA-6xx3-rg99-gc3p,review_failed,https://github.com/bcgit/bc-csharp,6a08d931d590fe846921e05d21ef614a9ed07d68,morefixes
+GHSA-72gx-qq2m-6xr2,not_code_fix,https://github.com/jenkinsci/script-security-plugin,415b6e2f3fa0c2e4bd2f9c4a589a9e1fc9cbac8b,ghsa morefixes osv
+GHSA-72m5-fvvv-55m6,review_failed,https://github.com/bcgit/bc-java,930f8b274c4f1f3a46e68b5441f1e7fadb57e8c1,ghsa morefixes osv reposvul
+GHSA-72m6-23ff-7q26,no_fix_found,https://git-wip-us.apache.org/repos/asf/activemq,0b5231ada5ce365b41832ba8752ee210145d1cbe,sap
+GHSA-72m6-23ff-7q26,no_fix_found,https://github.com/apache/activemq,22f2f3dde757d31307da772d579815c1d169bc39,ghsa morefixes osv
+GHSA-72qj-48g4-5xgx,not_code_fix,https://github.com/jruby/jruby-openssl,31a56d690ce9b8af47af09aaaf809081949ed285,ghsa osv
+GHSA-72qj-48g4-5xgx,not_code_fix,https://github.com/jruby/jruby-openssl,b1fc5d645c0d90891b8865925ac1c15e3f15a055,ghsa osv
+GHSA-73cq-fhp3-8rpw,no_fix_found,https://github.com/restlet/restlet-framework-java,b3566017820b15f779c884c87ca8de43a6e11a1e,morefixes
+GHSA-73cq-fhp3-8rpw,no_fix_found,https://github.com/restlet/restlet-framework-java,cf1c551a45bee4b3fbe90716659835321e309e4c,morefixes
+GHSA-743r-5g92-5vgf,not_code_fix,https://github.com/aws/aws-iot-device-sdk-js-v2,7863a40ae225727fd4566b4cbea98c9506addd90,morefixes
+GHSA-74mg-6xqx-2vrq,ambiguous,https://github.com/apache/dubbo,d2e9baf380108950c48e0ab700ccdbf11dd753ab,ghsa morefixes osv
+GHSA-76q7-r3g4-wvm4,not_code_fix,https://github.com/jenkinsci/script-security-plugin,b28e4dc5584ef6515aeb9bc834691176546d0689,ghsa morefixes osv
+GHSA-77rm-9x9h-xj3g,skipped_withdrawn,https://github.com/protocolbuffers/protobuf,ae50d9b9902526efd6c7a1907d09739f959c6297,morefixes
+GHSA-793h-6f7r-6qvm,no_fix_found,https://github.com/apache/druid,9946306d4b2c16a7fc8bac97c9f4815ed4b46570,morefixes
+GHSA-793h-6f7r-6qvm,no_fix_found,https://github.com/naturalintelligence/fast-xml-parser,2b032a4f799c63d83991e4f992f1c68e4dd05804,cvefixes morefixes
+GHSA-793w-g325-hrw2,not_code_fix,https://github.com/xwiki/xwiki-platform,9d9d86179457cb8dc48b4491510537878800be4f,cvefixes ghsa morefixes osv reposvul
+GHSA-794x-8x6x-qpfc,not_code_fix,https://github.com/openzipkin/zipkin,3c7605dfdfab2dd341cf0ea121a56cefcd580d9e,ghsa osv
+GHSA-7gm3-mwjw-j53w,no_fix_found,https://github.com/skyscreamer/nevado,3bff93758010631f76e6140cd982392d229beeec,morefixes
+GHSA-7gm3-mwjw-j53w,no_fix_found,https://github.com/skyscreamer/nevado,78a6c72056813f2cf53ad5d542822865a1e8a459,morefixes
+GHSA-7m9g-pmxf-m9m8,skipped_withdrawn,https://github.com/keycloak/keycloak,9e98f2bf961f68853cea6fbec58b512ed8be7ca9,osv
+GHSA-7qqr-3pj3-q2f5,ambiguous,https://github.com/alkacon/opencms-core,d974082acba40c8a4a65774d2cf8241bfc35c201,reposvul
+GHSA-8477-3v39-ggpm,no_fix_found,https://github.com/bcgit/bc-java,81b00861cd5711e85fe8dce2a0e119f684120255,sap
+GHSA-84q7-p226-4x5w,ambiguous,https://github.com/jetty/jetty.project,a285deea42fcab60d9edcf994e458c238a348b55,morefixes sap
+GHSA-853f-x27w-8r74,not_code_fix,https://github.com/opennms/opennms,e21fc14ce355533493da0db815bd81a66e291382,ghsa morefixes osv
+GHSA-8623-9fwr-4cxv,no_fix_found,https://github.com/liuyueyi/quick-media,29c078450ad2865c7ad196c658cacfab55b207ee,ghsa osv
+GHSA-876p-4wgc-75rx,no_fix_found,https://gitbox.apache.org/repos/asf/struts,15857a69e7baf3675804495a5954cd0756ac8364,sap
+GHSA-876p-4wgc-75rx,no_fix_found,https://github.com/apache/struts,15857a69e7baf3675804495a5954cd0756ac8364,ghsa morefixes osv
+GHSA-87m3-6qj3-p3xh,ambiguous,https://github.com/liferay/liferay-portal,29b73b9b896c7d44fb5d1800a402698c303d1cf6,ghsa osv
+GHSA-87m3-6qj3-p3xh,ambiguous,https://github.com/liferay/liferay-portal,4381c10ad0722b3b00c3e3567b68538ab0994145,ghsa osv
+GHSA-87w9-x2c3-hrjj,ambiguous,https://github.com/apache/tomcat,05c84ff8304a69a30b251f207a7b93c2c882564d,ghsa osv
+GHSA-87w9-x2c3-hrjj,ambiguous,https://github.com/apache/tomcat,78dd7e6f3d8481bc3bcd71ca5b20296de1283888,ghsa osv
+GHSA-87w9-x2c3-hrjj,ambiguous,https://github.com/apache/tomcat,b9e06ead01984483af73f48e7861bc7897f5e84f,ghsa osv
+GHSA-8c9h-4q7g-fp7h,no_fix_found,https://github.com/itext/itext-java,321336392695ead6f071cb60240956282d254782,morefixes
+GHSA-8c9h-4q7g-fp7h,no_fix_found,https://github.com/itext/itext-java,88c9cb7ec7befa096d83206419506ec5c7664912,morefixes
+GHSA-8crv-49fr-2h6j,ambiguous,https://github.com/spring-projects/spring-framework,a30ab30e4e9ae021fdda04e9abfc228476b846b5,ghsa osv sap
+GHSA-8crv-49fr-2h6j,ambiguous,https://github.com/spring-projects/spring-security,e4c13e3c0ee7f06f59d3b43ca6734215ad7d8974,ghsa morefixes osv
+GHSA-8hfm-837h-hjg5,no_fix_found,https://gitlab.gnome.org/archive/xmlsec,34b349675af9f72eb822837a8772cc1ead7115c7,ghsa osv
+GHSA-8qfc-cvjp-mgpq,no_fix_found,https://github.com/apache/ignite,9c401b0dcfc6edb5cc83f6b35bc0d24db6f10347,sap
+GHSA-8rp2-j3vj-hgj4,no_fix_found,https://github.com/jflyfox/jfinal_cms,26f0945c047c5c24698f10115373f0ad8ea1331f,reposvul
+GHSA-8v4x-mgvp-p658,ambiguous,https://github.com/undertow-io/undertow,3ece0bf2b2cf5e01db8ca25e41b831e66d3f5961,ghsa osv
+GHSA-8v4x-mgvp-p658,ambiguous,https://github.com/undertow-io/undertow,904e26f1be62fb00b440538608a9574839821878,ghsa osv
+GHSA-8v4x-mgvp-p658,ambiguous,https://github.com/undertow-io/undertow,c5dc41479e9c3576552d7e98e31bb1c237ae155e,ghsa osv
+GHSA-939x-6mwj-96r2,no_fix_found,https://github.com/jenkinsci/bitbucket-oauth-plugin,b73ac285f8cfcc9727f089c6b2c7f13412285e7c,reposvul
+GHSA-93vm-mqpw-8wh3,skipped_withdrawn,https://github.com/keycloak/keycloak,754c070cf8ca187dcc71f0f72ff3130ff2195328,osv
+GHSA-94jq-q5v2-76wj,no_fix_found,https://github.com/aws/aws-iot-device-sdk-java-v2,67950ad2a02f2f9355c310b69dc9226b017f32f2,ghsa morefixes osv
+GHSA-94jq-q5v2-76wj,no_fix_found,https://github.com/aws/aws-iot-device-sdk-js-v2,4be41394f1aee979e6f4b012fcb01eecabd0c08d,ghsa osv
+GHSA-94jq-q5v2-76wj,no_fix_found,https://github.com/aws/aws-iot-device-sdk-python-v2,fd4c0ba04b35eab9e20c635af5548fcc5a92d8be,ghsa osv
+GHSA-94x4-5g3f-jjxp,skipped_withdrawn,https://github.com/xerial/snappy-java,943c6043a292568575e8347af4507d015e802c75,osv
+GHSA-959q-32g8-vvp7,no_fix_found,https://github.com/keycloak/keycloak-documentation,a2b58aadee42af2c375b72e86dffc2cf23cc3770,ghsa osv
+GHSA-9623-mj7j-p9v4,no_fix_found,https://github.com/quarkusio/quarkus,2b58f59f4bf0bae7d35b1abb585b65f2a66787d1,ghsa osv
+GHSA-9623-mj7j-p9v4,no_fix_found,https://github.com/quarkusio/quarkus,31e8a3bfcf4e223788615d5ce25eb929ca251275,ghsa osv
+GHSA-9623-mj7j-p9v4,no_fix_found,https://github.com/quarkusio/quarkus,d1ee57e7b826872b6355cfec0ae13465840e232c,ghsa osv
+GHSA-97c3-w9cr-6qc2,ambiguous,https://github.com/jenkinsci/jenkins,104c751d907919dd53f5090f84d53c671a66457b,ghsa morefixes osv
+GHSA-97c3-w9cr-6qc2,ambiguous,https://github.com/jenkinsci/jenkins,5a245e42979abe4a26d41727c839521e36cedd74,ghsa osv
+GHSA-97c3-w9cr-6qc2,ambiguous,https://github.com/jenkinsci/jenkins,63cde2daadc705edf086f2213b48c8c547f98358,ghsa osv
+GHSA-97jf-46m3-8953,no_fix_found,https://github.com/azure/azure-sdk-for-java,1b5c5c79d85a5c9a9cfd07f6cdff6fd0f50eccf9,ghsa osv
+GHSA-99c3-qc2q-p94m,ambiguous,https://github.com/geotools/geotools,64fb4c47f43ca818c2fe96a94651bff1b3b3ed2b,cvefixes ghsa morefixes osv reposvul
+GHSA-99mf-f3qh-wqrp,no_fix_found,https://github.com/jenkinsci/workflow-cps-plugin,41cb4e05eed6a901d0c8a8b0a460111a64c5e179,ghsa morefixes osv
+GHSA-99mf-f3qh-wqrp,no_fix_found,https://github.com/jenkinsci/workflow-cps-plugin,90b7f403882e1cab1dec49a011e377f440f8e003,ghsa osv
+GHSA-99p5-qpqx-mhwc,no_fix_found,https://github.com/lessthanoptimal/boofcv,0da6139ff69fd5a49359854ab01935d06c7f5aac,ghsa morefixes osv
+GHSA-9c26-cf8c-mw43,no_fix_found,https://github.com/jenkinsci/jenkins,29351af4bd01f61715418916fc12c52be46bd9b0,morefixes
+GHSA-9ccm-g362-2r35,no_fix_found,https://github.com/apache/struts,885ab3459e146ff830d1f7257f809f4a3dd4493a,ghsa morefixes osv sap
+GHSA-9f3j-pm6f-9fm5,no_fix_found,https://github.com/apache/tomcat,97943959ba721ad5e8e8ba765a68d2b153348530,morefixes
+GHSA-9fp8-64xf-w957,no_fix_found,https://github.com/jenkinsci/script-security-plugin,b28e4dc5584ef6515aeb9bc834691176546d0689,ghsa morefixes osv
+GHSA-9gfh-4fwj-w3rj,no_fix_found,https://github.com/vaadin/flow-components,bfe9e507cdcc5d90a2312c8f0162f798a29ba635,ghsa osv
+GHSA-9gp7-jvm2-r4mx,no_fix_found,https://github.com/apache/struts,931df54ab379bf4eb5a625bf05066b8563c3737b,sap
+GHSA-9hxf-ppjv-w6rq,no_fix_found,https://github.com/grpc/grpc,29d8beee0ac2555773b2a2dda5601c74a95d6c10,ghsa osv
+GHSA-9hxf-ppjv-w6rq,no_fix_found,https://github.com/grpc/grpc,65a2a895afaf1d2072447b9baf246374b182a946,ghsa osv
+GHSA-9rhq-86fm-qxqc,skipped_withdrawn,https://github.com/folio-org/mod-data-export-spring,93aff4566bff59e30f4121b5a2bda5b0b508a446,osv
+GHSA-9rhq-86fm-qxqc,skipped_withdrawn,https://github.com/folio-org/mod-data-export-spring,cb6785565067a2a90c1e2250c241e5b23214c691,osv
+GHSA-9wx7-jrvc-28mm,no_fix_found,https://github.com/starkbank/ecdsa-python,d136170666e9510eb63c2572551805807bd4c17f,ghsa osv
+GHSA-9x53-gr7p-4qf5,ambiguous,https://github.com/apache/seatunnel,53325aa3e76e3939f41a4bf3eaaf3ee56f13f311,ghsa osv
+GHSA-9xfc-j5mf-9w5p,no_fix_found,https://github.com/resteasy/resteasy,7cc46c65b11de69b87ef8850dc68cca3de8cd7c6,morefixes
+GHSA-c244-p6m5-vqj6,ambiguous,https://github.com/apache/shiro,3b9638b957495004599aeaf24ba8949e309f26e8,ghsa osv
+GHSA-c27h-mcmw-48hv,no_fix_found,https://github.com/spring-attic/spring-security-oauth,21d14d9ec490f341fea34f6acafbbb9c6c784c24,sap
+GHSA-c32g-2mgr-cfq7,no_fix_found,https://github.com/itext/itext-java,6c7d50c4edaaa16de30dcdb4990350a3262609c9,morefixes
+GHSA-c32g-2mgr-cfq7,no_fix_found,https://github.com/itext/itext-java,88c9cb7ec7befa096d83206419506ec5c7664912,morefixes
+GHSA-c32m-27pj-4xcj,ambiguous,https://github.com/xwiki/xwiki-platform,0a705e8e253cb871b804e25c53b2bde879c886bd,ghsa osv
+GHSA-c32m-27pj-4xcj,ambiguous,https://github.com/xwiki/xwiki-platform,3d451e957fe2b14459e9ac64172b4a0e4c46971c,ghsa osv
+GHSA-c32m-27pj-4xcj,ambiguous,https://github.com/xwiki/xwiki-platform,abdcefc0db27035b67329add836fd683e0cf92b8,ghsa osv
+GHSA-c32m-27pj-4xcj,ambiguous,https://github.com/xwiki/xwiki-platform,cc74dc802efe0e2d3fa2ba3355dbadc51c5fd8c7,ghsa osv
+GHSA-c3jm-9vj7-5v66,no_fix_found,https://github.com/jenkinsci/script-security-plugin,858015c25c7bc7ab59c666307093b0e16b90048c,ghsa osv
+GHSA-c4rh-4376-gff4,no_fix_found,https://github.com/aws/aws-iot-device-sdk-java-v2,67950ad2a02f2f9355c310b69dc9226b017f32f2,ghsa morefixes osv
+GHSA-c4rh-4376-gff4,no_fix_found,https://github.com/aws/aws-iot-device-sdk-js-v2,53a36e3ac203291494120604d416b6de59177cac,ghsa osv
+GHSA-c4rh-4376-gff4,no_fix_found,https://github.com/aws/aws-iot-device-sdk-js-v2,7863a40ae225727fd4566b4cbea98c9506addd90,morefixes
+GHSA-c4rh-4376-gff4,no_fix_found,https://github.com/aws/aws-iot-device-sdk-python-v2,0450ce68add7e3d05c6d781ecdac953c299c053a,ghsa osv
+GHSA-c4rh-4376-gff4,no_fix_found,https://github.com/awslabs/aws-c-io,029587f2ddeee2425c0a018d67a073abf044f14b,morefixes
+GHSA-c4rh-4376-gff4,no_fix_found,https://github.com/awslabs/aws-c-io,8583ba74fed011ce936f79628c1c18887637515a,morefixes
+GHSA-c4rh-4376-gff4,no_fix_found,https://github.com/awslabs/aws-c-io,c9cb77747d3fd2809cf3d9c43be7d5decc17e4b3,morefixes
+GHSA-c4rh-4376-gff4,no_fix_found,https://github.com/awslabs/aws-c-io,da95b34ef3f247c5b8dbe266251f09e15e9b7f0c,morefixes
+GHSA-c6p7-vhw7-rc9w,no_fix_found,https://github.com/opennetworkinglab/onos,f7c7f6f229978fe4e78045069a4485504cc108c4,ghsa morefixes osv
+GHSA-c6xw-hg9q-3c9f,ambiguous,https://github.com/opennms/opennms,51ac08882dd633ea7aca1bc730f996befce789d1,morefixes
+GHSA-c8j6-gqq8-4prj,ambiguous,https://github.com/alkacon/opencms-core,b20c293aac133e110a053f1e6665a9ae82cfdeb3,ghsa osv
+GHSA-c8m9-mh38-97p9,skipped_withdrawn,https://github.com/jpmml/jpmml-model,494f821ee55e6b1f2949c78781c1d0fa8517867e,osv
+GHSA-c8xf-m4ff-jcxj,review_failed,https://github.com/bcgit/bc-java,413b42f4d770456508585c830cfcde95f9b0e93b,ghsa morefixes osv reposvul sap
+GHSA-c8xf-m4ff-jcxj,review_failed,https://github.com/bcgit/bc-java,8a73f08931450c17c749af067b6a8185abdfd2c0,ghsa morefixes osv reposvul
+GHSA-c9h6-xhg9-xxrv,ambiguous,https://github.com/apache/qpid-broker-j,94de25eb9fb8be6e6deba38a72afcf7b14ce1d0b,sap
+GHSA-c9h6-xhg9-xxrv,ambiguous,https://github.com/apache/qpid-broker-j,a1fbde2bac77c9305a4347876c6a27409361ec77,sap
+GHSA-c9h6-xhg9-xxrv,ambiguous,https://github.com/apache/qpid-broker-j,adb2a34306d67559ee81db155826dc67a02cc85e,sap
+GHSA-cc4w-3cff-j8fw,skipped_withdrawn,https://github.com/eclipse-cdt/cdt,c7169b3186d2fef20f97467c3e2ad78e2943ed1b,osv
+GHSA-cc4w-3cff-j8fw,skipped_withdrawn,https://github.com/eclipse-jdt/eclipse.jdt.core,38dd2a878f45cdb3d8d52090f1d6d1b532fd4c4d,osv
+GHSA-cc4w-3cff-j8fw,skipped_withdrawn,https://github.com/eclipse-jdt/eclipse.jdt.ui,13675b1f8a74f47de4da89ed0ded6af7c21dfbec,osv
+GHSA-cc4w-3cff-j8fw,skipped_withdrawn,https://github.com/eclipse-platform/eclipse.platform.swt,bf71db5ddcb967c0863dad4745367b54f49e06ba,osv
+GHSA-cc4w-3cff-j8fw,skipped_withdrawn,https://github.com/eclipse-platform/eclipse.platform.ui,f243cf0a28785b89b7c50bf4e1cce48a917d89bd,osv
+GHSA-cc84-q3v3-mhgf,ambiguous,https://github.com/xwiki/xwiki-platform,e3c47745195fb445b054537be86f5c01ee69558b,ghsa osv
+GHSA-ccr8-4xr7-cgj3,not_code_fix,https://github.com/jenkinsci/script-security-plugin,79d1e9207c5c359ca779b92f0a290e18c5e2387b,ghsa morefixes osv
+GHSA-cfgp-2977-2fmm,no_fix_found,https://github.com/grpc/grpc,29d8beee0ac2555773b2a2dda5601c74a95d6c10,ghsa osv
+GHSA-cfgp-2977-2fmm,no_fix_found,https://github.com/grpc/grpc,40c0898d97b67b4ff4f1b0704c9ed35f3535dde5,morefixes
+GHSA-cfgp-2977-2fmm,no_fix_found,https://github.com/grpc/grpc,65a2a895afaf1d2072447b9baf246374b182a946,ghsa osv
+GHSA-chp4-rv79-68j3,ambiguous,https://github.com/apache/ignite,340569b8f4e14a4cb61a9407ed2d9aa4a20bdf49,sap
+GHSA-chr6-386q-4m3v,skipped_withdrawn,https://github.com/jenkinsci/folder-auth-plugin,085df580c22902820ebba77b1201fabff098efc4,osv
+GHSA-cmwm-45mj-mpg3,no_fix_found,https://github.com/scifio/scifio,fcb0dbca0ec72b22fe0c9ddc8abc9cb188a0ff31,cvefixes ghsa morefixes osv reposvul
+GHSA-cmx4-p4v5-hmr5,ambiguous,https://github.com/apache/xmlgraphics-batik,bc6078ca949039e2076cd08b4cb169c84c1179b1,ghsa morefixes osv sap
+GHSA-crqg-jrpj-fc84,ambiguous,https://github.com/apache/johnzon,34ad9a6b296ae7b4667c3cf0037998e451499ea4,ghsa morefixes osv
+GHSA-crxp-chh4-9ghp,ambiguous,https://github.com/samrocketman/jervis,c3981ff71de7b0f767dfe7b37a2372cb2a51974a,ghsa osv
+GHSA-f263-c949-w85g,ambiguous,https://github.com/googleapis/google-oauth-java-client,13433cd7dd06267fc261f0b1d4764f8e3432c824,cvefixes ghsa morefixes osv sap
+GHSA-f36p-42jv-8rh2,not_code_fix,https://github.com/wireapp/lithium,8b9b406d608fe482ec0e7adf8705834bca92d7df,ghsa osv
+GHSA-f38p-mq64-h784,no_fix_found,https://github.com/apache/qpid-jms-amqp-0-x,7e6843e2e1967bfdba477a683353dbf6287d6291,sap
+GHSA-f755-xp6r-8q84,ambiguous,https://github.com/apache/camel,01ead5e8473a2b2fca4902c0236978805b990c31,ghsa osv
+GHSA-f755-xp6r-8q84,ambiguous,https://github.com/apache/camel,17f8fcb22569f4c459b9e53c1485bfc764dc0015,ghsa osv
+GHSA-f755-xp6r-8q84,ambiguous,https://github.com/apache/camel,6cb29c0bbd7d1c46f057eac46c4afa62c9f5e00f,ghsa osv
+GHSA-f755-xp6r-8q84,ambiguous,https://github.com/apache/camel,75d7991b89265a2e8e62c7207165deb88c3a6ef3,ghsa osv
+GHSA-f755-xp6r-8q84,ambiguous,https://github.com/apache/camel,81449eb6ef3edf856c84117ce708beb2ada8f650,ghsa osv
+GHSA-f755-xp6r-8q84,ambiguous,https://github.com/apache/camel,844bbf8c894c5e2bfa023579db80dcd3354c0e1b,ghsa osv
+GHSA-f7f6-xrwc-9c57,not_code_fix,https://github.com/jenkinsci/jenkins,ea981a029cb985b71f3a0dc0f9ce3b3e3e6c001b,ghsa morefixes osv
+GHSA-fg2q-v428-2gph,not_code_fix,https://github.com/eclipse-vorto/vorto,f15b81fb76b214fe40be164dfb730434ef49ec35,sap
+GHSA-fgq9-fc3q-vqmw,skipped_withdrawn,https://github.com/joker-xiaoyan/xxe-saxreader,1e516c88a648e331596f739dc41dfc719ddd3d9e,morefixes
+GHSA-fgq9-fc3q-vqmw,skipped_withdrawn,https://github.com/joker-xiaoyan/xxe-saxreader,8c0d24f9800c36c8ad36457c1df1e4aaff24c7b9,morefixes
+GHSA-fgq9-fc3q-vqmw,skipped_withdrawn,https://github.com/joker-xiaoyan/xxe-saxreader,b02a5b7252d7aaadc9541dfc853600d7d1759aad,morefixes
+GHSA-fhfh-6cjg-57rg,no_fix_found,https://github.com/jenkinsci/snowsoftware-commander-plugin,4fb4e68e8e7be3168721a06ad08b263252c276f1,ghsa morefixes osv
+GHSA-fhmf-xf2q-4m8p,no_fix_found,https://github.com/jenkinsci/fortify-on-demand-uploader-plugin,006c2336d578010be707ac029fe6b8cb3497bbc9,ghsa morefixes osv
+GHSA-fhmf-xf2q-4m8p,no_fix_found,https://github.com/jenkinsci/fortify-on-demand-uploader-plugin,28932f7c5ff18f87d4b3a480225fb0827591776b,ghsa osv
+GHSA-fhrq-3gmx-p879,no_fix_found,https://github.com/openidentityplatform/openam,2f5e9bf4c28a4c9e97ded6ebd75e4e1ec241c894,ghsa osv
+GHSA-fjhw-8222-g2hg,ambiguous,https://github.com/jolokia/jolokia,2d9b168cfbbf5a6d16fa6e8a5b34503e3dc42364,cvefixes ghsa morefixes osv sap
+GHSA-fm68-j7ww-h9xf,ambiguous,https://github.com/xwiki/xwiki-platform,46b542854978e9caa687a5c2b8817b8b17877d94,cvefixes ghsa morefixes osv reposvul
+GHSA-fm68-j7ww-h9xf,ambiguous,https://github.com/xwiki/xwiki-platform,79418dd92ca11941b46987ef881bf50424898ff4,cvefixes ghsa morefixes osv reposvul
+GHSA-fm68-j7ww-h9xf,ambiguous,https://github.com/xwiki/xwiki-platform,b0cdfd893912baaa053d106a92e39fa1858843c7,cvefixes ghsa morefixes osv reposvul
+GHSA-fp5r-v3w9-4333,not_code_fix,https://github.com/apache/logging-log4j2,c77b3cb39312b83b053d23a2158b99ac7de44dd3,morefixes
+GHSA-fph9-f5r6-vhqf,ambiguous,https://github.com/eclipse-milo/milo,4534381760d7d9f0bf00cbf6a8449bb0d13c6ce5,cvefixes ghsa morefixes osv reposvul
+GHSA-fq9f-9wv9-rfmg,not_code_fix,https://github.com/jenkinsci/jenkins,fe77d1c3dbf91ddf2a9f8e5ed882611455ab00d0,ghsa morefixes osv
+GHSA-fv4q-wm8c-wjg4,no_fix_found,https://github.com/keycloak/keycloak,9c2525ec1afb6737dd012d3c744a4098b787b3f7,reposvul
+GHSA-fvfh-8mj3-23xj,no_fix_found,https://github.com/jenkinsci/jenkins,be195b0e19343bff6d966029d8eea99b2c039c32,ghsa osv
+GHSA-fwqr-3pvp-pjwq,no_fix_found,https://github.com/jenkinsci/jenkins,a814154695e23dc37542af7d40cacc129cf70722,cvefixes ghsa morefixes osv reposvul
+GHSA-fxp8-7h5w-h235,no_fix_found,https://github.com/alkacon/apollo-template,e79434ea858a879fd9bc630830d293afb3fc2518,reposvul
+GHSA-g78x-7vwx-9f58,no_fix_found,https://github.com/keycloak/keycloak,1d7ab8d5fb1403902f5152820a8fc734d38b08d2,ghsa osv
+GHSA-g78x-7vwx-9f58,no_fix_found,https://github.com/keycloak/keycloak,c5c83d6604d4c73139f38fce3ed7b7c4c38c09f2,ghsa osv
+GHSA-g7cf-wg27-qw87,no_fix_found,https://github.com/jenkinsci/jenkins,582128b9ac179a788d43c1478be8a5224dc19710,cvefixes ghsa morefixes osv reposvul
+GHSA-g9hh-vvx3-v37v,no_fix_found,https://github.com/nahsra/antisamy,99b1143bd2219c7645a8d68ca856a51e67f7bbfa,morefixes
+GHSA-jqwh-jrpg-5j3h,no_fix_found,https://github.com/jenkinsci/favorite-plugin,e51869213ba4f197724f4278a771c635a95e5f47,morefixes
+GHSA-m8wh-mqgf-rr8g,no_fix_found,https://github.com/kubernetes-client/java,80d3d3838c3bf5405c3b0070951584646ed3ce7a,reposvul
+GHSA-mf9q-87xx-jgvv,resolve_error,https://github.com/liferay/liferay-portal,d4a5b8fc9f88468168603ff8a1f9b81fa5b7c43e,ghsa osv
+GHSA-mj68-2xr5-28xh,resolve_error,https://github.com/liferay/liferay-portal,4218ecd902dbd860d3f9ee233b0ffa4c822a49ee,ghsa osv
+GHSA-mm62-gwj5-j285,resolve_error,https://github.com/liferay/liferay-portal,bf036898c413b6733918f4bfeba59896f1abb34a,ghsa osv
+GHSA-mm62-gwj5-j285,resolve_error,https://github.com/liferay/liferay-portal,ff4efcb59b6b9acf548d37787b8d4b3d1126fff8,ghsa osv
+GHSA-pw9q-pq7c-rfqw,resolve_error,https://github.com/apache/camel,1e776238202edb9d98972cff558e12b53e499647,ghsa osv
+GHSA-pw9q-pq7c-rfqw,resolve_error,https://github.com/apache/camel,88c43e3af36013585b5483c671950f30e5833a5f,ghsa osv
+GHSA-q448-6c3m-cxmj,not_code_fix,https://github.com/jeecgboot/jeecgboot,dbba190980fe44ab5377703dc1a9487806ee2a91,ghsa morefixes osv
+GHSA-rggc-gf6w-9q73,no_fix_found,https://github.com/liferay/liferay-portal,ff6c9fb24587a0c7bf3c48356a38b3f492670ea0,ghsa osv
+GHSA-rhcw-wjcm-9h6g,no_fix_found,https://github.com/undertow-io/undertow,98a9ab7f2d7fe7a7254eaf17d47816c452169c90,ghsa osv
+GHSA-rhcw-wjcm-9h6g,no_fix_found,https://github.com/undertow-io/undertow,fdac349cbcd1da41fe8b9d4e7ebbab6879990c2a,morefixes

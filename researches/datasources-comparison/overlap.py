@@ -38,13 +38,13 @@ def relation(local, sha):
     return "unresolved"
 
 
-def main(paths):
+def main(paths, directory=Path("workspace/runs/comparison"), expected_fixed=963):
     fixes = defaultdict(list)
     aliases = defaultdict(set)
     status = {}
     candidates = defaultdict(set)
     combined = defaultdict(set)
-    for row in map(json.loads, Path("workspace/runs/comparison/baseline.jsonl").open()):
+    for row in map(json.loads, (directory / "baseline.jsonl").open()):
         aid = row["advisory_id"]
         status[aid] = row["status"]
         for alias in row["aliases"]:
@@ -52,8 +52,8 @@ def main(paths):
         if row["status"] == "fixed":
             fixes[aid, normalize(row["repo"])].append(row)
     fixed_ids = {aid for aid, _ in fixes}
-    assert len(fixed_ids) == 963
-    output = Path("workspace/runs/comparison/overlap.csv")
+    assert len(fixed_ids) == expected_fixed
+    output = directory / "overlap.csv"
     with output.open("w", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(["source", "advisory_id", "repo", "commit", "relation"])

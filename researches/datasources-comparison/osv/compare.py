@@ -1,3 +1,4 @@
+import os
 import csv, json, sys, zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -14,7 +15,7 @@ with zipfile.ZipFile(archive) as z:
 assert len(fresh) == len(names)
 local = {v['id']: v for p in Path('workspace/dataset/Maven').glob('*/osv.json') for v in [json.loads(p.read_text())]}
 base = defaultdict(list)
-for line in Path('workspace/runs/comparison/baseline.jsonl').open():
+for line in Path(os.environ.get('COMPARISON_BASELINE', 'workspace/runs/comparison/baseline.jsonl')).open():
     row = json.loads(line); base[row['advisory_id']].append(row)
 
 def evidence(v):

@@ -1,0 +1,9 @@
+method,population,external_endpoints,sample,both,reference_only,message_only,neither,endpoint_without_signal
+commit_ref,2647,2350,120,49,59,3,9,0
+log_grep,950,39,50,0,0,43,7,0
+tag_log,1007,27,52,0,0,3,49,1
+pr,179,38,18,0,0,12,6,0
+tag_diff,618,14,36,0,0,0,36,0
+svn,26,0,11,0,0,1,10,0
+compare,3,0,3,0,0,0,3,0
+vhash,10,0,10,0,0,5,5,0

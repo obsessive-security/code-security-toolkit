@@ -1,3 +1,4 @@
+import os
 import collections, csv, json, re, sys, tarfile
 from pathlib import Path
 import yaml
@@ -9,7 +10,7 @@ def norm(url):
 def links(d):
     return [(f['id'], norm(c['repository']), str(c['id']).lower()) for f in (d.get('fixes') or []) for c in f.get('commits', [])]
 assert links(yaml.safe_load('fixes: [{id: a, commits: [{id: abc, repository: https://github.com/X/Y}]}, {id: b, commits: [{id: def, repository: https://github.com/X/Y}]}]')) == [('a','https://github.com/x/y','abc'),('b','https://github.com/x/y','def')]
-base=[json.loads(s) for s in open('workspace/runs/comparison/baseline.jsonl')]; adv={}; aliases=collections.defaultdict(set)
+base=[json.loads(s) for s in open(os.environ.get('COMPARISON_BASELINE', 'workspace/runs/comparison/baseline.jsonl'))]; adv={}; aliases=collections.defaultdict(set)
 for r in base:
     adv.setdefault(r['advisory_id'],[]).append(r)
     for a in [r['advisory_id'],*r['aliases']]: aliases[a.upper()].add(r['advisory_id'])
@@ -36,7 +37,7 @@ for vid,(path,ls) in source.items():
             rows.append([aid,vid,repo,sha,'fix_group:'+str(group),f'https://github.com/SAP/project-kb/blob/{REV}/statements/{vid}/statement.yaml',outcome])
         for repo,sha in sorted(local-ext): rows.append([aid,vid,repo,sha,'local_fix','', 'local_only_or_unknown_history'])
 for name, rs in [('matches.csv',rows),('review.csv',[r for r in rows if r[-1]!='exact'])]:
-    with open(root/name,'w',newline='') as f:
+    with open(Path(os.environ.get('COMPARISON_OUTPUT',str(root)))/name,'w',newline='') as f:
         w=csv.writer(f); w.writerow(['advisory_id','source_id','repo','commit','evidence_type','url','outcome']); w.writerows(sorted(rs))
 counts=collections.Counter(next(iter(v))['status'] for v in adv.values()); langs=collections.Counter(l for v in adv.values() if v[0]['status']=='fixed' for l in set().union(*(set(r['languages']) for r in v)))
 print(json.dumps({'baseline_advisories':len(adv),'baseline_status':counts,'fixed_languages':langs,'fixed_with_cve':sum(any(a.startswith('CVE-') for a in v[0]['aliases']) for v in adv.values() if v[0]['status']=='fixed'),'statements':len(source),'rejected':rejected,'fix_groups':sum(len(set(g for g,_,_ in ls)) for _,ls in source.values()),'source_commit_rows':sum(len(ls) for _,ls in source.values()),'source_distinct_triples':len({(vid,repo,sha) for vid,(_,ls) in source.items() for _,repo,sha in ls}),'note_urls':refs,'common_pairs':len(common),'common_unique_local':len({a for a,_,_,_ in common}),'ambiguous_pairs':sum(n>1 for _,_,_,n in common),'categories':categories,'common_by_status':collections.Counter(adv[a][0]['status'] for a,_,_,_ in common),'row_outcomes':collections.Counter(r[-1] for r in rows)},indent=2))

@@ -1,0 +1,3103 @@
+advisory_id,cohort,best_match,no_link_audit,inclusive_morefixes_match,fixes,selection_methods
+GHSA-222w-xmc5-jhp3,original,endpoint,,False,1,commit_ref
+GHSA-223m-4rfp-646h,original,absent,review,False,2,log_grep
+GHSA-223m-pgcq-f3xg,original,endpoint,,False,1,commit_ref
+GHSA-2259-h742-5vr4,original,endpoint,,False,1,commit_ref
+GHSA-2268-98wh-qfhf,original,endpoint,,False,1,commit_ref
+GHSA-227g-7cvv-6ff3,original,endpoint,,False,1,commit_ref
+GHSA-22c3-whjv-hrfm,original,absent,lower_score,True,1,log_grep
+GHSA-22c6-3h88-26m3,original,absent,review,False,1,tag_log
+GHSA-22j4-qc48-j8f8,original,endpoint,,False,1,pr
+GHSA-22jp-w3cg-gvmm,original,endpoint,,False,1,commit_ref
+GHSA-22q5-9phm-744v,original,endpoint,,False,3,commit_ref log_grep
+GHSA-22rj-q66g-2jg3,original,endpoint,,False,1,commit_ref
+GHSA-22rm-wp4x-v5cx,original,endpoint,,False,2,commit_ref
+GHSA-22v7-w6c5-v4rr,original,endpoint,,False,1,commit_ref
+GHSA-22vx-2x23-98w6,original,absent,review,False,2,tag_diff
+GHSA-22wc-7wmm-v4cc,original,endpoint,,False,1,commit_ref
+GHSA-22wj-vf5f-wrvj,original,endpoint,,False,1,commit_ref
+GHSA-22xp-7rcx-xp34,original,endpoint,,False,1,commit_ref
+GHSA-2326-hx7g-3m9r,original,endpoint,,False,1,commit_ref
+GHSA-2363-cqg2-863c,original,interior,,False,1,pr
+GHSA-236h-r3w7-c85c,original,absent,review,False,1,tag_log
+GHSA-237q-6hjp-pchq,original,endpoint,,False,1,commit_ref
+GHSA-239w-4f3w-cfcv,original,absent,review,False,1,tag_log
+GHSA-23c2-w636-5rhm,original,absent,lower_score,True,1,log_grep
+GHSA-23cr-5hr4-rgwv,original,endpoint,,False,2,commit_ref
+GHSA-23gj-368h-92pq,original,absent,lower_score,True,1,log_grep
+GHSA-23h5-8ph6-7rfc,original,endpoint,,False,1,commit_ref
+GHSA-23h9-m55m-c5jp,original,endpoint,,False,1,commit_ref
+GHSA-23hv-mwm6-g8jf,original,endpoint,,False,3,commit_ref
+GHSA-23qf-3jf9-h3q9,original,endpoint,,False,3,commit_ref log_grep
+GHSA-23rr-6phq-5p65,original,absent,lower_score,True,1,log_grep
+GHSA-23vv-v25h-qwqw,original,absent,review,False,2,log_grep
+GHSA-23w4-rpc6-wpcc,original,endpoint,,False,1,commit_ref
+GHSA-23wx-cgxq-vpwx,original,unresolved,,False,1,tag_log
+GHSA-23x4-m842-fmwf,original,endpoint,,False,1,pr
+GHSA-23x8-j7hm-5xwf,original,absent,review,False,1,tag_log
+GHSA-23xf-5535-62v5,original,absent,lower_score,True,1,tag_log
+GHSA-23xr-9xxr-vg3c,original,absent,review,False,1,log_grep
+GHSA-244g-8368-6wr9,original,absent,review,False,1,tag_diff
+GHSA-244r-fcj3-ghjq,original,absent,review,False,5,log_grep
+GHSA-2457-2263-mm9f,original,unresolved,,False,1,log_grep
+GHSA-2466-4485-4pxj,original,endpoint,,False,1,commit_ref
+GHSA-2467-h365-j7hm,original,unresolved,,False,2,commit_ref
+GHSA-2474-2566-3qxp,original,endpoint,,False,1,commit_ref
+GHSA-24j9-x2wg-9qv6,original,endpoint,,False,3,commit_ref
+GHSA-24jc-w55j-5p83,original,endpoint,,False,1,commit_ref
+GHSA-24r8-fm9r-cpj2,original,unresolved,,False,1,log_grep
+GHSA-24rp-q3w6-vc56,original,endpoint,,False,6,commit_ref log_grep tag_log
+GHSA-24w5-w6fw-qqx7,original,endpoint,,False,1,commit_ref
+GHSA-24wf-7vf2-pv59,original,endpoint,,False,1,commit_ref
+GHSA-24ww-mc5x-xc43,original,endpoint,,False,1,commit_ref
+GHSA-254q-rp36-v2m8,original,absent,lower_score,True,10,tag_diff
+GHSA-2587-w93g-63m2,original,endpoint,,False,1,commit_ref
+GHSA-2588-cx6w-6vm6,original,absent,lower_score,True,1,log_grep
+GHSA-25c5-58xw-hw5q,original,absent,review,False,2,tag_log
+GHSA-25g4-p347-x748,original,absent,review,False,1,tag_log
+GHSA-25gv-mvm7-5h3h,original,endpoint,,False,1,commit_ref
+GHSA-25gw-4pcc-45cf,original,endpoint,,False,1,commit_ref
+GHSA-25pc-85qf-6j69,original,absent,review,False,1,tag_diff
+GHSA-25qh-j22f-pwp8,original,endpoint,,False,2,commit_ref tag_log
+GHSA-25w4-hfqg-4r52,original,endpoint,,False,4,commit_ref
+GHSA-25xc-jwfq-39jw,original,endpoint,,False,2,pr tag_log
+GHSA-25xr-qj8w-c4vf,original,endpoint,,False,3,commit_ref
+GHSA-262f-77q5-rqv6,original,absent,lower_score,True,1,log_grep
+GHSA-262p-fj3f-xh7v,original,endpoint,,False,1,commit_ref
+GHSA-2632-h32j-6rg9,original,absent,lower_score,True,2,tag_diff tag_log
+GHSA-264w-xrr7-6qqg,original,absent,review,False,1,tag_log
+GHSA-268v-2qq7-84pf,original,endpoint,,False,1,commit_ref
+GHSA-269g-pwp5-87pp,original,endpoint,,False,1,commit_ref
+GHSA-269m-c36j-r834,original,absent,review,False,1,tag_log
+GHSA-269q-hmxg-m83q,original,endpoint,,False,1,commit_ref
+GHSA-26f8-x7cc-wqpc,original,absent,review,False,1,tag_diff
+GHSA-26gg-9gv2-v27j,original,absent,review,False,2,tag_log
+GHSA-26gr-cvq3-qxgf,original,endpoint,,False,1,commit_ref
+GHSA-26hw-262c-g9gc,original,absent,lower_score,True,1,tag_log
+GHSA-26j3-4m55-j6r7,original,absent,lower_score,True,1,log_grep
+GHSA-26p8-xrj2-mv53,original,endpoint,,False,1,commit_ref
+GHSA-26qx-4m49-6cfr,original,endpoint,,False,1,commit_ref
+GHSA-26v6-w6fw-rh94,original,endpoint,,False,2,commit_ref
+GHSA-26vp-8gxg-v4pg,original,endpoint,,False,2,commit_ref log_grep
+GHSA-26vr-8j45-3r4w,original,absent,lower_score,True,2,tag_log
+GHSA-272m-gcwp-mpwg,original,endpoint,,False,2,commit_ref log_grep
+GHSA-273c-fjw8-v2w8,original,absent,review,False,1,tag_log
+GHSA-279f-qwgh-h5mp,original,endpoint,,False,2,commit_ref log_grep
+GHSA-279p-pc38-xx4p,original,endpoint,,False,1,commit_ref
+GHSA-27gc-wj6x-9w55,original,absent,selected_reference,False,3,pr tag_diff
+GHSA-27gp-8389-hm4w,original,absent,review,False,2,log_grep
+GHSA-27h3-crw2-q36w,original,endpoint,,False,1,commit_ref
+GHSA-27hp-xhwr-wr2m,original,absent,review,False,3,log_grep
+GHSA-27j2-h3m2-8237,original,endpoint,,False,1,commit_ref
+GHSA-27j5-2h6r-c9q2,original,endpoint,,False,2,pr
+GHSA-27pr-r7hm-c2rc,original,absent,lower_score,True,2,log_grep
+GHSA-27vm-5vpj-rp5g,original,endpoint,,False,3,commit_ref
+GHSA-27xj-rqx5-2255,original,endpoint,,False,2,commit_ref log_grep
+GHSA-27xw-p8v6-9jjr,original,endpoint,,False,2,commit_ref tag_log
+GHSA-2827-2mxx-j8pv,original,endpoint,,False,1,commit_ref
+GHSA-2856-xf2f-6vrf,original,endpoint,,False,1,commit_ref
+GHSA-2858-8cfx-69m9,original,endpoint,,False,3,commit_ref
+GHSA-285m-vhfq-xx4h,original,absent,review,False,2,tag_diff
+GHSA-2868-ff44-43qv,original,absent,review,False,1,tag_diff
+GHSA-287c-fxr7-3w6c,original,absent,review,False,1,tag_log
+GHSA-2887-f3v6-6rjf,original,absent,review,False,1,tag_log
+GHSA-288c-cq4h-88gq,original,endpoint,,False,4,commit_ref log_grep tag_diff
+GHSA-28cq-6rmx-pjq4,original,absent,selected_reference,False,2,svn
+GHSA-28f5-38xr-jh2w,original,endpoint,,False,1,commit_ref
+GHSA-28gg-8qqj-fhh5,original,endpoint,,False,1,commit_ref
+GHSA-28jg-cgg7-j4wc,original,endpoint,,False,1,commit_ref
+GHSA-28p3-mchr-9frj,original,endpoint,,False,1,commit_ref
+GHSA-28w4-h56g-grg7,original,endpoint,,False,1,commit_ref
+GHSA-28wg-8gv4-mpjf,original,absent,review,False,1,tag_log
+GHSA-292x-hjr8-226f,original,endpoint,,False,1,commit_ref
+GHSA-2935-2wfm-hhpv,original,absent,selected_reference,False,3,commit_ref log_grep
+GHSA-293q-567p-wmwq,original,absent,review,False,1,tag_log
+GHSA-2959-fj73-hm8p,original,endpoint,,False,2,commit_ref log_grep
+GHSA-298j-9q4w-6rm4,original,endpoint,,False,1,commit_ref
+GHSA-298r-5c48-7q2r,original,endpoint,,False,3,commit_ref log_grep
+GHSA-29f8-q7mf-7cqj,original,absent,review,False,1,tag_diff
+GHSA-29ph-fjf3-c5cm,original,absent,lower_score,True,1,tag_diff
+GHSA-29q4-gxjq-rx5c,original,endpoint,,False,1,commit_ref
+GHSA-29q6-p2cg-4v23,original,endpoint,,False,3,commit_ref log_grep
+GHSA-29qj-rvv6-qrmv,original,unresolved,,False,4,log_grep
+GHSA-29rc-vq7f-x335,original,endpoint,,False,1,commit_ref
+GHSA-29vj-9mgp-mwp2,original,endpoint,,False,3,commit_ref
+GHSA-29xr-v42j-r956,original,endpoint,,False,1,commit_ref
+GHSA-29xx-fhff-36m7,original,absent,review,False,4,tag_log
+GHSA-2c2h-2855-mf97,original,endpoint,,False,4,commit_ref log_grep
+GHSA-2c3p-9j5f-33g3,original,absent,review,False,2,tag_diff
+GHSA-2c4w-2px5-9x3x,original,endpoint,,False,1,commit_ref
+GHSA-2c59-37c4-qrx5,original,absent,selected_reference,False,2,pr tag_log
+GHSA-2c5c-chwr-9hqw,original,absent,review,False,1,tag_log
+GHSA-2c5c-fhr8-pwh9,original,absent,lower_score,True,1,log_grep
+GHSA-2c6q-rgvj-66rx,original,absent,review,False,1,log_grep
+GHSA-2c79-h2h5-g3fw,original,endpoint,,False,2,commit_ref log_grep
+GHSA-2c7x-4vwq-c58v,original,interior,,False,1,tag_diff
+GHSA-2c85-rfcc-g74j,original,absent,review,False,1,tag_log
+GHSA-2c9m-w27f-53rm,original,endpoint,,False,4,commit_ref
+GHSA-2c9q-qwrc-f486,original,endpoint,,False,2,commit_ref log_grep
+GHSA-2cc5-23r7-vc4v,original,unresolved,,False,1,tag_log
+GHSA-2ccp-vqmv-4r4x,original,endpoint,,False,2,commit_ref
+GHSA-2cfc-865j-gm4w,original,endpoint,,False,1,commit_ref
+GHSA-2chv-87wj-pjv2,original,endpoint,,False,1,commit_ref
+GHSA-2cm5-f78c-h2c8,original,absent,review,False,1,tag_diff
+GHSA-2cpx-6pqp-wf35,original,endpoint,,False,1,commit_ref
+GHSA-2cqq-rpvq-g5qj,original,endpoint,,False,1,commit_ref
+GHSA-2cv6-4f2r-jq2c,original,absent,review,False,1,tag_log
+GHSA-2cww-fgmg-4jqc,original,endpoint,,False,1,commit_ref
+GHSA-2cxf-6567-7pp6,original,endpoint,,False,1,tag_diff
+GHSA-2cxg-448h-4wxj,original,endpoint,,False,2,commit_ref log_grep
+GHSA-2f4c-8rp6-fh6q,original,absent,review,False,1,log_grep
+GHSA-2f54-v4hm-fx73,original,endpoint,,False,9,commit_ref tag_log
+GHSA-2f55-g35j-5jmf,original,absent,selected_reference,False,1,commit_ref
+GHSA-2f89-66v2-9p53,original,absent,lower_score,True,2,log_grep
+GHSA-2fm6-mv57-p2qh,original,endpoint,,False,1,commit_ref
+GHSA-2fr7-cc7p-p45q,original,endpoint,,False,1,commit_ref
+GHSA-2fvj-hgj9-j2gr,original,endpoint,,False,2,commit_ref
+GHSA-2fw5-rvf2-jq56,original,unresolved,,False,8,tag_log
+GHSA-2fx6-r6qx-3c7h,original,absent,review,False,1,tag_diff
+GHSA-2fxf-qj94-3f83,original,absent,lower_score,True,1,tag_log
+GHSA-2g22-wg49-fgv5,original,endpoint,,False,1,commit_ref
+GHSA-2g32-2j8w-2qgf,original,absent,review,False,1,tag_log
+GHSA-2g56-7jv7-wxxq,original,unresolved,,False,1,log_grep
+GHSA-2g5c-228j-p52x,original,endpoint,,False,3,commit_ref log_grep
+GHSA-2g95-6x5q-xjwj,original,absent,selected_reference,False,2,commit_ref
+GHSA-2g99-c67p-56hm,original,endpoint,,False,3,commit_ref tag_log
+GHSA-2g9q-chq2-w8qw,original,absent,review,False,1,tag_diff
+GHSA-2ggw-8gmc-r2gq,original,endpoint,,False,1,commit_ref
+GHSA-2gh6-wc3m-g37f,original,endpoint,,False,1,commit_ref
+GHSA-2gj2-vj98-j2qq,original,endpoint,,False,3,commit_ref log_grep
+GHSA-2grh-gr37-2283,original,endpoint,,False,3,commit_ref log_grep
+GHSA-2gw6-73wc-x88f,original,absent,lower_score,True,1,tag_log
+GHSA-2gx6-qrpp-c4p3,original,endpoint,,False,1,commit_ref
+GHSA-2h3j-m7gr-25xj,original,endpoint,,False,1,commit_ref
+GHSA-2h4w-p9fh-9rmv,original,endpoint,,False,2,commit_ref log_grep
+GHSA-2h63-qp69-fwvw,original,endpoint,,False,1,commit_ref
+GHSA-2h95-4xw9-m68j,original,endpoint,,False,1,commit_ref
+GHSA-2hcp-gjrf-7fhc,original,endpoint,,False,1,commit_ref
+GHSA-2hfh-9h53-qc24,original,absent,review,False,1,tag_log
+GHSA-2hfj-jv6q-762v,original,endpoint,,False,1,commit_ref
+GHSA-2hhc-f86x-x74f,original,endpoint,,False,1,commit_ref
+GHSA-2hjr-fg6c-v2h6,original,interior,,False,1,compare
+GHSA-2hjr-vmf3-xwvp,original,absent,review,False,2,tag_log
+GHSA-2hm7-r8f3-423h,original,endpoint,,False,1,commit_ref
+GHSA-2hmj-97jw-28jh,original,endpoint,,False,2,commit_ref log_grep
+GHSA-2hpg-vwqj-6h6w,original,absent,review,False,1,tag_diff
+GHSA-2hvc-5c6v-f533,original,absent,review,False,3,tag_log
+GHSA-2hw2-62cp-p9p7,original,endpoint,,False,3,commit_ref
+GHSA-2j2x-hx4g-2gf4,original,endpoint,,False,1,commit_ref
+GHSA-2j39-qcjm-428w,original,endpoint,,False,3,commit_ref log_grep
+GHSA-2j4h-cjgh-659v,original,endpoint,,False,1,commit_ref
+GHSA-2j4q-9fff-236j,original,endpoint,,False,1,commit_ref
+GHSA-2j5w-cwc3-8hxw,original,absent,review,False,1,tag_log
+GHSA-2j6v-xpf3-xvrv,original,endpoint,,False,1,commit_ref
+GHSA-2j95-gqxf-v3vg,original,absent,review,False,1,tag_log
+GHSA-2j97-4jmq-c4xf,original,absent,review,False,1,tag_log
+GHSA-2j9m-25xv-mp6r,original,endpoint,,False,1,commit_ref
+GHSA-2jc4-r94c-rp7h,original,endpoint,,False,1,commit_ref
+GHSA-2jhm-qp48-hv5j,original,endpoint,,False,3,commit_ref log_grep
+GHSA-2jp3-2923-9h52,original,absent,review,False,2,tag_log
+GHSA-2jpx-h8j2-g8m4,original,endpoint,,False,1,commit_ref
+GHSA-2jrg-rf5x-568g,original,endpoint,,False,1,commit_ref
+GHSA-2jwh-9rmr-j4xf,original,endpoint,,False,1,commit_ref
+GHSA-2jx8-v4hv-gx3h,original,unresolved,,False,2,tag_log
+GHSA-2jxx-2x93-2q2f,original,absent,review,False,1,tag_log
+GHSA-2m4q-2c6r-hmc3,original,absent,review,False,1,tag_log
+GHSA-2m53-83f3-562j,original,endpoint,,False,1,commit_ref
+GHSA-2m67-wjpj-xhg9,original,endpoint,,False,2,commit_ref tag_log
+GHSA-2m74-x26c-g7xc,original,endpoint,,False,1,commit_ref
+GHSA-2m7g-9q74-9m3q,original,endpoint,,False,1,commit_ref
+GHSA-2m8h-fgr8-2q9w,original,endpoint,,False,3,commit_ref
+GHSA-2m9w-9xh2-wxc3,original,absent,lower_score,True,4,tag_log vhash
+GHSA-2mc4-j865-9q4r,original,absent,selected_reference,False,1,commit_ref
+GHSA-2mfg-cc43-9pcj,original,absent,selected_reference,False,5,commit_ref
+GHSA-2mgj-mwvf-mpg5,original,absent,lower_score,True,1,tag_log
+GHSA-2mh5-3cw6-hrrq,original,absent,review,False,2,tag_log
+GHSA-2mh8-gx2m-mr75,original,absent,review,False,2,tag_diff
+GHSA-2mh9-wpgv-7xr8,original,interior,,False,1,tag_diff
+GHSA-2mpf-m756-hxjm,original,endpoint,,False,1,commit_ref
+GHSA-2mq8-99q7-55wx,original,endpoint,,False,2,commit_ref tag_log
+GHSA-2mx7-xvfg-fg53,original,absent,review,False,2,tag_diff
+GHSA-2mxr-89gf-rc4v,original,endpoint,,False,1,commit_ref
+GHSA-2p3x-qw9c-25hh,original,absent,lower_score,True,1,tag_diff
+GHSA-2p5w-cvg5-gc5c,original,interior,,False,1,commit_ref
+GHSA-2p76-gc46-5fvc,original,absent,selected_reference,False,4,pr tag_diff tag_log
+GHSA-2p7x-jcr3-7p2c,original,absent,selected_reference,True,3,svn tag_log
+GHSA-2p82-5wwr-43cw,original,absent,review,False,2,tag_log
+GHSA-2pj2-gchf-wmw7,original,endpoint,,False,1,log_grep
+GHSA-2pp9-r4rv-6p6j,original,endpoint,,False,1,commit_ref
+GHSA-2pqj-h3vj-pqgw,original,endpoint,,False,1,commit_ref
+GHSA-2pwh-52h7-7j84,original,absent,review,False,1,tag_diff
+GHSA-2pwh-9q9q-5r9c,original,endpoint,,False,1,commit_ref
+GHSA-2q39-w2hw-2pjm,original,absent,selected_reference,False,2,pr tag_log
+GHSA-2q4p-f6gf-mqr5,original,endpoint,,False,2,commit_ref log_grep
+GHSA-2q65-xxg6-3qh5,original,absent,review,False,1,tag_log
+GHSA-2q7c-5gjm-7q23,original,absent,review,False,1,tag_log
+GHSA-2q8v-439j-6p77,original,endpoint,,False,1,commit_ref
+GHSA-2q8x-2p7f-574v,original,absent,review,False,1,tag_log
+GHSA-2qc8-r663-v864,original,endpoint,,False,1,commit_ref
+GHSA-2qh6-hhvv-m2ww,original,endpoint,,False,1,commit_ref
+GHSA-2qj4-mmr9-4v2f,original,endpoint,,False,2,commit_ref pr
+GHSA-2qp4-g3q3-f92w,original,absent,review,False,1,tag_diff
+GHSA-2qp9-wg27-9pcv,original,endpoint,,False,1,commit_ref
+GHSA-2qph-v9p2-q2gv,original,absent,review,False,1,tag_diff
+GHSA-2qq7-fch2-phqf,original,endpoint,,False,1,commit_ref
+GHSA-2qwm-9mg5-jwq8,original,endpoint,,False,1,commit_ref
+GHSA-2r2c-cx56-8933,original,endpoint,,False,3,commit_ref
+GHSA-2r2v-q399-qq93,original,absent,review,False,1,tag_log
+GHSA-2r4x-667f-mpfh,original,endpoint,,False,1,commit_ref
+GHSA-2r87-74cx-2p7c,original,unresolved,,False,3,log_grep
+GHSA-2r9r-8fcg-m38g,original,interior,,False,1,commit_ref
+GHSA-2rgg-r783-mrx4,original,endpoint,,False,1,commit_ref
+GHSA-2rgp-f66f-4499,original,endpoint,,False,1,commit_ref
+GHSA-2rjv-cv85-xhgm,original,absent,review,False,1,tag_log
+GHSA-2rmj-mq67-h97g,original,endpoint,,False,3,commit_ref
+GHSA-2rmm-87v7-34rj,original,absent,lower_score,True,1,tag_diff
+GHSA-2rq5-68hm-h4j8,original,endpoint,,False,2,commit_ref tag_log
+GHSA-2rvf-329f-p99g,original,endpoint,,False,4,commit_ref
+GHSA-2rvh-q539-q33v,original,endpoint,,False,2,commit_ref log_grep
+GHSA-2rvv-w9r2-rg7m,original,endpoint,,False,4,commit_ref
+GHSA-2rwm-xv5j-777p,original,endpoint,,False,2,commit_ref log_grep
+GHSA-2v4m-fw6c-g78f,original,absent,selected_reference,False,2,commit_ref
+GHSA-2v6r-jf2g-j5q5,original,absent,review,False,1,log_grep
+GHSA-2v9w-34q6-wpqx,original,endpoint,,False,2,commit_ref
+GHSA-2vg8-q4c2-5cw3,original,endpoint,,False,1,commit_ref
+GHSA-2vgm-wxr3-6w2j,original,absent,review,False,1,tag_log
+GHSA-2vp8-jv5v-6qh6,original,absent,review,False,1,tag_diff
+GHSA-2vqf-x7g4-7c2g,original,endpoint,,False,3,commit_ref
+GHSA-2vvr-5757-qp87,original,endpoint,,False,1,commit_ref
+GHSA-2vxm-vp4c-fjfw,original,absent,review,False,2,tag_diff
+GHSA-2w2h-gwwj-fh3q,original,endpoint,,False,1,commit_ref
+GHSA-2w2m-ccf8-57cq,original,endpoint,,False,1,commit_ref
+GHSA-2w4h-f44w-968f,original,absent,review,False,1,tag_log
+GHSA-2w4p-2hf7-gh8x,original,endpoint,,False,1,commit_ref
+GHSA-2w4x-rxp7-grg7,original,endpoint,,False,1,commit_ref
+GHSA-2w73-fqqj-c92p,original,endpoint,,False,2,tag_log
+GHSA-2w7w-2j92-44hx,original,endpoint,,False,2,commit_ref tag_log
+GHSA-2wf5-4mf7-vmh3,original,endpoint,,False,2,commit_ref log_grep
+GHSA-2wqp-jmcc-mc77,original,endpoint,,False,3,pr tag_log
+GHSA-2wrp-6fg6-hmc5,original,absent,review,False,3,tag_log
+GHSA-2wvv-phhw-qvmc,original,endpoint,,False,3,commit_ref log_grep
+GHSA-2wwh-qgh8-w9xw,original,endpoint,,False,1,commit_ref
+GHSA-2www-j5fx-7287,original,absent,selected_reference,False,2,commit_ref
+GHSA-2x37-89hj-2j95,original,endpoint,,False,3,commit_ref
+GHSA-2x3g-rr4w-4qrp,original,endpoint,,False,1,commit_ref
+GHSA-2x49-wj38-78q9,original,endpoint,,False,1,commit_ref
+GHSA-2x52-8f29-7cjr,original,endpoint,,False,1,commit_ref
+GHSA-2x6r-7427-95cm,original,endpoint,,False,4,commit_ref
+GHSA-2x83-r56g-cv47,original,endpoint,,False,2,commit_ref svn
+GHSA-2x9c-vp3g-hvv2,original,endpoint,,False,1,commit_ref
+GHSA-2xcm-h7vv-g8m9,original,absent,review,False,1,log_grep
+GHSA-2xcr-p767-f3rv,original,absent,review,False,2,tag_log
+GHSA-2xpp-75vr-22vq,original,interior,,False,1,commit_ref
+GHSA-2xv8-gjwh-fv8p,original,absent,review,False,2,tag_log
+GHSA-2xvx-rw9p-xgfc,original,endpoint,,False,1,commit_ref
+GHSA-2xxh-f8r3-hvvr,original,endpoint,,False,1,commit_ref
+GHSA-322x-jv5h-cvjh,original,endpoint,,False,1,commit_ref
+GHSA-3244-j874-rhc2,original,absent,review,False,3,tag_log
+GHSA-324h-2v7h-q3xx,original,unresolved,,False,1,tag_log
+GHSA-3264-3fm9-fg44,original,unresolved,,False,1,tag_log
+GHSA-3269-jqp5-v8c9,original,interior,,False,2,tag_diff tag_log
+GHSA-3295-h9qx-r82x,original,absent,review,False,2,tag_log
+GHSA-3297-944x-j7x7,original,endpoint,,False,1,commit_ref
+GHSA-329j-jfvr-rhr6,original,endpoint,,False,1,commit_ref
+GHSA-32fq-m2q5-h83g,original,endpoint,,False,4,commit_ref log_grep
+GHSA-32h4-44jj-c5vx,original,endpoint,,False,3,commit_ref log_grep
+GHSA-32hf-8jw3-v4qq,original,endpoint,,False,1,commit_ref
+GHSA-32mf-57h2-64x9,original,endpoint,,False,3,commit_ref log_grep
+GHSA-32vj-v39g-jh23,original,absent,review,False,2,tag_diff
+GHSA-32xf-jwmv-9hf3,original,absent,selected_reference,False,3,commit_ref
+GHSA-32xp-m6vg-gwpj,original,absent,review,False,1,log_grep
+GHSA-3336-h95j-hvvf,original,endpoint,,False,3,commit_ref tag_diff
+GHSA-334p-wv2m-w3vp,original,endpoint,,False,1,commit_ref
+GHSA-3357-829x-m9pr,original,endpoint,,False,3,commit_ref tag_log
+GHSA-335g-xcjh-ghc2,original,absent,review,False,1,tag_log
+GHSA-335q-cpqh-m68h,original,absent,selected_reference,False,2,commit_ref log_grep
+GHSA-337f-xr2x-6fcf,original,endpoint,,False,1,tag_log
+GHSA-337m-mw94-2v6g,original,absent,selected_reference,False,1,pr
+GHSA-338v-3958-8v8r,original,endpoint,,False,4,commit_ref tag_diff
+GHSA-3393-hvrj-w7v3,original,endpoint,,False,3,tag_log
+GHSA-339q-62wm-c39w,original,endpoint,,False,1,commit_ref
+GHSA-33cv-52c3-g6g9,original,absent,selected_reference,False,2,commit_ref
+GHSA-33g6-495w-v8j2,original,endpoint,,False,1,commit_ref
+GHSA-33gp-gmg3-hfpq,original,endpoint,,False,4,commit_ref
+GHSA-33hj-rcmx-86mv,original,endpoint,,False,3,commit_ref log_grep tag_log
+GHSA-33j3-g875-37rp,original,endpoint,,False,5,commit_ref log_grep pr
+GHSA-33j4-8vcr-f79v,original,endpoint,,False,2,commit_ref log_grep
+GHSA-33j8-j763-4fv5,original,absent,review,False,2,tag_log
+GHSA-342c-f869-5m44,original,endpoint,,False,1,commit_ref
+GHSA-343h-94h5-c4wr,original,endpoint,,False,1,commit_ref
+GHSA-3448-vfvv-xp9g,original,endpoint,,False,1,commit_ref
+GHSA-344f-f5vg-2jfj,original,endpoint,,False,4,commit_ref tag_log
+GHSA-345p-pw5q-g98v,original,absent,lower_score,True,1,tag_diff
+GHSA-34fj-r5gq-7395,original,endpoint,,False,3,commit_ref
+GHSA-34j5-c4cv-mmg5,original,absent,review,False,1,tag_log
+GHSA-34pm-923j-7wf8,original,endpoint,,False,1,commit_ref
+GHSA-34q3-p352-c7q8,original,interior,,False,1,commit_ref
+GHSA-34wx-x2w9-vqm3,original,endpoint,,False,3,commit_ref log_grep
+GHSA-352v-hhmh-2w8h,original,endpoint,,False,1,commit_ref
+GHSA-3533-rvpc-6x56,original,absent,review,False,3,tag_log
+GHSA-353m-jh2m-72v4,original,endpoint,,False,1,commit_ref
+GHSA-355h-qmc2-wpwf,original,absent,review,False,2,tag_log
+GHSA-358m-fq53-hp87,original,endpoint,,False,1,commit_ref
+GHSA-35fg-hjcr-j65f,original,endpoint,,False,3,commit_ref log_grep
+GHSA-35fr-h7jr-hh86,original,absent,selected_reference,False,1,commit_ref
+GHSA-35gf-xjgf-96c5,original,absent,lower_score,True,1,tag_log
+GHSA-35gq-cvrm-xf94,original,endpoint,,False,1,commit_ref
+GHSA-35j5-m29r-xfq5,original,endpoint,,False,2,commit_ref log_grep
+GHSA-35rx-7pc8-6963,original,endpoint,,False,1,commit_ref
+GHSA-35xx-9xrg-gwhf,original,absent,review,False,1,tag_diff
+GHSA-362p-56c9-q273,original,absent,review,False,1,tag_log
+GHSA-3653-68v6-rq57,original,absent,selected_reference,False,1,commit_ref
+GHSA-3677-xxcr-wjqv,original,endpoint,,False,1,commit_ref
+GHSA-367v-5ppj-2hrx,original,absent,review,False,1,log_grep
+GHSA-36fg-whr2-g999,original,endpoint,,False,1,commit_ref
+GHSA-36fm-j33w-c25f,original,endpoint,,False,2,commit_ref log_grep
+GHSA-36gf-vpj2-j42w,original,absent,review,False,2,tag_diff
+GHSA-36hq-v2fc-rpqp,original,absent,review,False,1,log_grep
+GHSA-36mm-w85j-3q2j,original,endpoint,,False,2,commit_ref
+GHSA-36p3-wjmg-h94x,original,endpoint,,False,2,commit_ref
+GHSA-36wv-v2qp-v4g4,original,endpoint,,False,4,commit_ref tag_log
+GHSA-36xr-4x2f-cfj9,original,absent,selected_reference,False,4,pr
+GHSA-372f-jc47-7gr5,original,endpoint,,False,1,commit_ref
+GHSA-372h-p48h-xw8q,original,absent,review,False,2,tag_diff
+GHSA-3738-p9x3-mv9r,original,absent,review,False,3,log_grep
+GHSA-373j-mhpf-84wg,original,endpoint,,False,1,commit_ref
+GHSA-373r-9mg8-3jc4,original,absent,review,False,1,tag_log
+GHSA-378f-8q54-3fqx,original,absent,review,False,1,tag_log
+GHSA-378p-hrq3-x4p3,original,endpoint,,False,1,commit_ref
+GHSA-37g7-8vjj-pjpj,original,unresolved,,False,2,pr tag_log
+GHSA-37gf-gmxv-74wv,original,endpoint,,False,3,commit_ref log_grep
+GHSA-37gx-jqx9-fwmg,original,absent,selected_reference,False,1,pr
+GHSA-37m3-qp37-x3c6,original,absent,review,False,2,log_grep
+GHSA-37m4-hqxv-w26g,original,endpoint,,False,3,commit_ref
+GHSA-37mm-jp7f-64jp,original,endpoint,,False,4,commit_ref
+GHSA-37pw-qw47-4jxm,original,absent,review,False,4,tag_diff
+GHSA-37vq-hr2f-g7h7,original,endpoint,,False,1,tag_log
+GHSA-37vr-vmg4-jwpw,original,endpoint,,False,2,commit_ref log_grep
+GHSA-37w2-q6vh-45v6,original,absent,review,False,1,tag_log
+GHSA-37wm-28rm-56vw,original,absent,lower_score,True,1,tag_log
+GHSA-383p-xqxx-rrmp,original,absent,review,False,1,tag_log
+GHSA-384c-gg34-g96h,original,absent,review,False,1,tag_diff
+GHSA-3857-xm38-jmq2,original,absent,review,False,5,tag_log
+GHSA-3858-58w9-wpcg,original,absent,review,False,1,tag_diff
+GHSA-386j-6m86-78f9,original,endpoint,,False,1,commit_ref
+GHSA-387m-935m-c4vw,original,endpoint,,False,3,commit_ref
+GHSA-387v-84cv-9qmc,original,endpoint,,False,4,commit_ref
+GHSA-3892-qqv6-h2qm,original,absent,review,False,1,tag_log
+GHSA-389x-839f-4rhx,original,endpoint,,False,1,commit_ref
+GHSA-38ch-x695-m794,original,absent,review,False,1,tag_log
+GHSA-38f8-5428-x5cv,original,absent,review,False,2,tag_log
+GHSA-38hf-xjmx-jrh8,original,endpoint,,False,1,pr
+GHSA-38hw-368m-7jmg,original,endpoint,,False,1,commit_ref
+GHSA-38j3-6fm8-pfgc,original,endpoint,,False,1,commit_ref
+GHSA-38jc-2rwx-qgxr,original,absent,review,False,1,log_grep
+GHSA-38m2-vr6g-8c94,original,absent,review,False,1,tag_log
+GHSA-38pm-74xc-phcw,original,absent,review,False,1,tag_diff
+GHSA-38qw-j787-v8c2,original,endpoint,,False,1,commit_ref
+GHSA-38x2-fp9m-87mx,original,endpoint,,False,3,commit_ref tag_diff
+GHSA-38xm-xhvj-q2qf,original,endpoint,,False,1,commit_ref
+GHSA-3936-3gx6-49c4,original,absent,review,False,1,tag_log
+GHSA-393r-r9mq-g9jv,original,absent,review,False,1,tag_log
+GHSA-3944-787c-f852,original,absent,review,False,1,tag_diff
+GHSA-395w-qhqr-9fr6,original,absent,review,False,1,tag_log
+GHSA-3989-4c6x-725f,original,endpoint,,False,4,commit_ref log_grep
+GHSA-39hr-239p-fhqc,original,endpoint,,False,1,commit_ref
+GHSA-39r3-h8q6-2phq,original,endpoint,,False,1,commit_ref
+GHSA-3c5c-xrq4-qhr8,original,endpoint,,False,1,commit_ref
+GHSA-3c6g-pvg8-gqw2,original,endpoint,,False,1,commit_ref
+GHSA-3c7p-vv5r-cmr5,original,unresolved,,False,1,tag_log
+GHSA-3ccq-5vw3-2p6x,original,absent,review,False,1,tag_log
+GHSA-3ccq-gccx-pm7j,original,absent,review,False,1,tag_log
+GHSA-3chg-m5w7-qfv5,original,endpoint,,False,2,commit_ref
+GHSA-3cjf-fwcq-xh22,original,absent,review,False,3,tag_diff tag_log
+GHSA-3cpq-rw36-cppv,original,endpoint,,False,1,commit_ref
+GHSA-3cqm-mf7h-prrj,original,endpoint,,False,1,commit_ref
+GHSA-3f3p-qhfv-7p8h,original,endpoint,,False,1,commit_ref
+GHSA-3f3w-gmqf-4hj3,original,absent,review,False,1,tag_log
+GHSA-3f57-w2rp-72fc,original,endpoint,,False,3,commit_ref log_grep
+GHSA-3f7h-mf4q-vrm4,original,absent,selected_reference,True,1,pr
+GHSA-3f8c-8h8v-p54h,original,endpoint,,False,1,commit_ref
+GHSA-3fhx-3vvg-2j84,original,endpoint,,False,2,commit_ref pr
+GHSA-3fjv-8r82-6xm9,original,endpoint,,False,1,commit_ref
+GHSA-3fm2-hx3h-xm4v,original,absent,review,False,1,log_grep
+GHSA-3fp2-6mwq-4q3j,original,endpoint,,False,1,commit_ref
+GHSA-3fpx-g9h3-hh8x,original,absent,review,False,1,tag_log
+GHSA-3fqm-frhg-7c85,original,endpoint,,False,2,commit_ref
+GHSA-3fqw-j7x8-g75j,original,absent,lower_score,True,1,log_grep
+GHSA-3fxc-fh79-w9fr,original,absent,selected_reference,False,2,commit_ref
+GHSA-3g44-3m7x-cgg2,original,endpoint,,False,2,commit_ref
+GHSA-3g4c-hjhr-73rj,original,interior,,False,1,commit_ref
+GHSA-3g5w-6pw7-6hrp,original,absent,selected_reference,False,1,pr
+GHSA-3g6g-gq4r-xjm9,original,absent,selected_reference,False,1,pr
+GHSA-3g76-f9xq-8vp6,original,absent,selected_reference,False,2,pr tag_log
+GHSA-3g8j-jj54-3vjg,original,endpoint,,False,1,commit_ref
+GHSA-3g8r-4pfx-jmfh,original,absent,review,False,2,log_grep tag_log
+GHSA-3g9q-cmgv-g4p6,original,endpoint,,False,1,commit_ref
+GHSA-3gg9-f3vh-866f,original,unresolved,,False,1,tag_log
+GHSA-3gh6-v5v9-6v9j,original,unresolved,,False,1,pr
+GHSA-3gm7-v7vw-866c,original,endpoint,,False,3,commit_ref log_grep tag_log
+GHSA-3gmf-p6r4-q8m6,original,endpoint,,False,2,commit_ref tag_log
+GHSA-3gp5-92h5-h855,original,absent,review,False,1,tag_log
+GHSA-3gv6-g396-9v4r,original,endpoint,,False,3,commit_ref
+GHSA-3gv7-3h64-78cm,original,endpoint,,False,4,commit_ref tag_diff
+GHSA-3gx9-37ww-9qw6,original,absent,lower_score,True,2,tag_diff tag_log
+GHSA-3h29-52vh-pqgr,original,endpoint,,False,2,commit_ref
+GHSA-3h2h-xqr2-2jp7,original,absent,review,False,1,tag_diff
+GHSA-3h2q-m63q-9cf6,original,absent,review,False,1,tag_diff
+GHSA-3h68-wvv6-8r5h,original,endpoint,,False,7,log_grep tag_log
+GHSA-3h6f-g5f3-gc4w,original,absent,review,False,1,tag_log
+GHSA-3h6w-xcw3-9xjj,original,interior,,False,1,commit_ref
+GHSA-3hg2-rh4r-8qf6,original,endpoint,,False,2,commit_ref log_grep
+GHSA-3hjg-cghv-22ww,original,endpoint,,False,4,commit_ref tag_log
+GHSA-3hrc-f439-727g,original,endpoint,,False,3,commit_ref
+GHSA-3hvc-xwjp-xr8m,original,endpoint,,False,1,commit_ref
+GHSA-3hw2-h67c-wq66,original,absent,lower_score,True,2,tag_log
+GHSA-3hw6-gc8h-9243,original,endpoint,,False,1,commit_ref
+GHSA-3hwc-rqwp-v36q,original,endpoint,,False,3,commit_ref tag_diff
+GHSA-3j2f-58rq-g6p7,original,interior,,False,1,commit_ref
+GHSA-3j3v-7f8f-v2xp,original,absent,lower_score,True,1,tag_log
+GHSA-3j6g-hxx5-3q26,original,endpoint,,False,3,tag_log
+GHSA-3j86-pj9g-jchr,original,endpoint,,False,1,commit_ref
+GHSA-3j9c-cp7m-8w8g,original,endpoint,,False,1,commit_ref
+GHSA-3jh5-rr2q-xfv7,original,absent,selected_reference,False,2,pr tag_log
+GHSA-3jh7-wm29-q568,original,absent,selected_reference,False,2,commit_ref
+GHSA-3jm4-c6qf-jrh3,original,endpoint,,False,2,commit_ref log_grep
+GHSA-3jmw-c69h-426c,original,endpoint,,False,2,commit_ref log_grep
+GHSA-3jq8-jg75-rqv6,original,endpoint,,False,1,commit_ref
+GHSA-3jrv-jgp8-45v3,original,endpoint,,False,2,commit_ref log_grep
+GHSA-3jw2-5hjg-hc2c,original,absent,review,False,1,log_grep
+GHSA-3jx9-mgwx-4q83,original,absent,review,False,1,tag_diff
+GHSA-3jxw-cv35-2mmv,original,endpoint,,False,2,pr tag_log
+GHSA-3m3r-82gc-53mj,original,unresolved,,False,1,commit_ref
+GHSA-3m86-c9x3-vwm9,original,endpoint,,False,2,commit_ref
+GHSA-3mc7-4q67-w48m,original,endpoint,,False,1,commit_ref
+GHSA-3mcp-9wr4-cjqf,original,endpoint,,False,2,commit_ref
+GHSA-3mgp-fx93-9xv5,original,endpoint,,False,1,commit_ref
+GHSA-3mjp-p938-4329,original,endpoint,,False,4,commit_ref
+GHSA-3mm4-w7v6-4rhv,original,endpoint,,False,1,commit_ref
+GHSA-3mqv-8gxg-pfm4,original,endpoint,,False,1,commit_ref
+GHSA-3mwj-7vmq-w43p,original,endpoint,,False,1,commit_ref
+GHSA-3p24-9x7v-7789,original,endpoint,,False,1,commit_ref
+GHSA-3p2h-wqq4-wf4h,original,endpoint,,False,3,commit_ref
+GHSA-3p5r-7cw3-2m67,original,absent,selected_reference,False,1,svn
+GHSA-3p62-6fjh-3p5h,original,endpoint,,False,1,commit_ref
+GHSA-3p86-9955-h393,added,endpoint,,False,2,commit_ref tag_log
+GHSA-3p86-xgrq-m6p6,original,endpoint,,False,2,commit_ref
+GHSA-3p8m-j85q-pgmj,original,endpoint,,False,2,commit_ref tag_log
+GHSA-3p8r-p4q5-mc44,added,endpoint,,False,1,commit_ref
+GHSA-3p8v-w8mr-m3x8,added,endpoint,,False,1,commit_ref
+GHSA-3p9p-59qf-mqwh,added,unresolved,,False,1,pr
+GHSA-3pg4-qwc8-426r,added,endpoint,,False,2,commit_ref log_grep
+GHSA-3pjj-qpw6-5fcm,added,absent,review,False,1,tag_log
+GHSA-3pjv-r7w4-2cf5,added,endpoint,,False,4,commit_ref tag_diff tag_log
+GHSA-3pjw-73gf-8qr5,added,endpoint,,False,2,commit_ref
+GHSA-3pp3-77j6-8ph6,added,endpoint,,False,1,commit_ref
+GHSA-3pph-2595-cgfh,added,endpoint,,False,3,commit_ref
+GHSA-3ppr-72x5-x67q,added,endpoint,,False,1,commit_ref
+GHSA-3pqg-4rqg-pg9g,original,endpoint,,False,1,commit_ref
+GHSA-3pr8-rf62-g893,original,endpoint,,False,1,commit_ref
+GHSA-3pv3-jj4h-p528,original,endpoint,,False,1,commit_ref
+GHSA-3pxv-7cmr-fjr4,original,absent,selected_reference,False,1,pr
+GHSA-3q6p-r6rr-266x,original,absent,review,False,1,tag_log
+GHSA-3q84-vrvx-rfvf,original,absent,review,False,2,log_grep tag_log
+GHSA-3qh2-mccc-q5m6,original,endpoint,,False,1,commit_ref
+GHSA-3qh5-qqj2-c78f,original,endpoint,,False,1,commit_ref
+GHSA-3qp6-m7hp-jrwf,original,absent,review,False,1,tag_log
+GHSA-3qp7-7mw8-wx86,original,absent,review,False,2,tag_log
+GHSA-3qq5-wcrx-4h8r,original,endpoint,,False,1,commit_ref
+GHSA-3qwq-q9vm-5j42,original,endpoint,,False,1,commit_ref
+GHSA-3qxr-q72q-hmwp,original,endpoint,,False,1,commit_ref
+GHSA-3r28-rgp9-qgv4,original,endpoint,,False,1,tag_log
+GHSA-3r48-3m8r-4r9w,original,endpoint,,False,1,commit_ref
+GHSA-3r7j-8mqh-6qhx,original,absent,lower_score,True,1,tag_diff
+GHSA-3rfq-4wpf-qqw3,original,absent,review,False,3,tag_log
+GHSA-3rhm-67j6-42jq,original,endpoint,,False,1,commit_ref
+GHSA-3rj3-qp2j-4fj2,original,endpoint,,False,1,commit_ref
+GHSA-3rmv-2pg5-xvqj,original,endpoint,,False,2,commit_ref
+GHSA-3rqh-hch3-jhpc,original,endpoint,,False,2,commit_ref
+GHSA-3rrx-364r-6wf6,original,endpoint,,False,1,commit_ref
+GHSA-3rwx-3vwh-mwxc,original,absent,review,False,1,tag_log
+GHSA-3rx2-x6mx-grj3,original,absent,review,False,1,tag_log
+GHSA-3v44-382q-55f4,original,absent,review,False,2,tag_log
+GHSA-3v63-f83x-37x4,original,endpoint,,False,2,commit_ref log_grep
+GHSA-3v67-545x-ffc3,original,endpoint,,False,1,commit_ref
+GHSA-3v9f-4vff-rx42,original,endpoint,,False,1,commit_ref
+GHSA-3vcp-r62v-xpvg,original,absent,review,False,1,tag_diff
+GHSA-3vcr-579j-4x48,original,absent,review,False,1,log_grep
+GHSA-3vcx-w94h-68vg,original,absent,lower_score,True,1,tag_log
+GHSA-3vhr-f5xr-8vpx,original,endpoint,,False,1,commit_ref
+GHSA-3vqj-43w4-2q58,original,unresolved,,False,1,log_grep
+GHSA-3vrc-rrpw-r5pw,original,endpoint,,False,1,commit_ref
+GHSA-3vvc-v8c2-43r7,original,interior,,False,1,tag_log
+GHSA-3vvh-8c65-32j4,original,absent,review,False,1,tag_diff
+GHSA-3vwm-fc87-mq6h,original,absent,lower_score,True,1,tag_diff
+GHSA-3vww-jrmm-9vff,original,endpoint,,False,1,commit_ref
+GHSA-3vx3-xf6q-r5xp,original,endpoint,,False,4,commit_ref
+GHSA-3w37-5p3p-jv92,original,absent,lower_score,True,2,tag_log
+GHSA-3w4v-rvc4-2xpw,original,endpoint,,False,1,commit_ref
+GHSA-3w73-fmf3-hg5c,original,absent,review,False,1,tag_log
+GHSA-3w85-5p9g-h334,original,endpoint,,False,1,commit_ref
+GHSA-3w8q-xq97-5j7x,original,endpoint,,False,1,commit_ref
+GHSA-3w98-rrpr-fprr,original,interior,,False,1,pr
+GHSA-3w9f-2pph-j5vc,original,endpoint,,False,1,commit_ref
+GHSA-3wc8-659g-r88q,original,endpoint,,False,3,commit_ref tag_log
+GHSA-3wfh-36rx-9537,original,endpoint,,False,1,commit_ref
+GHSA-3wfj-vh84-732p,original,endpoint,,False,2,commit_ref
+GHSA-3wgg-3j4j-3f69,original,absent,review,False,1,log_grep
+GHSA-3whx-qrj5-hh2h,original,unresolved,,False,3,pr tag_diff
+GHSA-3wmv-7php-rhg5,original,endpoint,,False,1,commit_ref
+GHSA-3wp9-xfwm-rjjf,original,endpoint,,False,2,commit_ref
+GHSA-3wqf-4x89-9g79,original,endpoint,,False,2,commit_ref
+GHSA-3wrr-7qpf-2prh,original,endpoint,,False,1,log_grep
+GHSA-3x7h-5hfr-hvjm,original,endpoint,,False,1,commit_ref
+GHSA-3x82-qq72-g4p3,original,endpoint,,False,4,commit_ref
+GHSA-3x83-whxw-pvmg,original,endpoint,,False,1,commit_ref
+GHSA-3x8x-79m2-3w2w,original,endpoint,,False,1,commit_ref
+GHSA-3xf8-g8gr-g7rh,original,endpoint,,False,3,commit_ref log_grep
+GHSA-3xf9-pgc2-mr9c,original,absent,review,False,1,tag_log
+GHSA-3xgr-h5hq-7299,original,endpoint,,False,1,commit_ref
+GHSA-3xh5-8hvq-rc8x,original,absent,lower_score,True,1,tag_diff
+GHSA-3xhv-rg28-9w64,original,absent,selected_reference,False,2,commit_ref
+GHSA-3xjq-8j89-xrw9,original,endpoint,,False,1,commit_ref
+GHSA-3xpj-jgv5-q4vv,original,endpoint,,False,1,commit_ref
+GHSA-3xq2-w6j4-c99r,original,absent,review,False,3,tag_log
+GHSA-3xrr-7m6p-p7xh,original,endpoint,,False,1,commit_ref
+GHSA-3xvw-cfcr-v3h7,original,endpoint,,False,4,commit_ref
+GHSA-4262-wr7p-gpcj,original,unresolved,,False,2,log_grep
+GHSA-4265-ccf5-phj5,original,absent,review,False,5,tag_log
+GHSA-4284-x26r-4hhc,original,absent,lower_score,True,1,tag_log
+GHSA-428j-q447-47rw,original,endpoint,,False,1,commit_ref
+GHSA-429q-mrc4-38fr,original,endpoint,,False,3,commit_ref log_grep
+GHSA-42f2-f9vc-6365,original,absent,selected_reference,False,2,commit_ref
+GHSA-42fc-7w97-8vrc,original,endpoint,,False,1,commit_ref
+GHSA-42g3-3jwm-63rx,original,absent,review,False,1,tag_log
+GHSA-42j3-498q-m6vp,original,unresolved,,False,2,tag_log
+GHSA-42j4-733x-5vcf,original,endpoint,,False,1,pr
+GHSA-42m6-7xff-9v9m,original,interior,,False,2,tag_diff
+GHSA-42mm-x828-56c7,original,endpoint,,False,1,commit_ref
+GHSA-42q5-xw42-xf9g,original,endpoint,,False,3,commit_ref
+GHSA-42vg-q6mw-cfh5,original,absent,lower_score,True,1,log_grep
+GHSA-42wg-hm62-jcwg,original,endpoint,,False,3,commit_ref tag_log
+GHSA-42wx-65g4-5cxv,original,endpoint,,False,1,commit_ref
+GHSA-4352-jxwg-88rm,original,absent,review,False,1,tag_log
+GHSA-435g-r2m8-gjvm,original,endpoint,,False,1,pr
+GHSA-436g-2f92-cvhh,original,endpoint,,False,1,commit_ref
+GHSA-439x-6767-44cv,original,endpoint,,False,3,commit_ref
+GHSA-43ff-rr26-8hx4,original,endpoint,,False,2,commit_ref tag_log
+GHSA-43fp-vwwg-qgv6,original,endpoint,,False,1,commit_ref
+GHSA-43gc-mjxg-gvrq,original,absent,lower_score,True,1,tag_diff
+GHSA-43j2-r4v3-m8jp,original,endpoint,,False,1,commit_ref
+GHSA-43mq-6xmg-29vm,original,endpoint,,False,2,commit_ref
+GHSA-43q7-q5vp-3g68,original,endpoint,,False,2,commit_ref tag_log
+GHSA-43v2-6grp-9pp9,original,endpoint,,False,2,commit_ref log_grep
+GHSA-43w5-mmxv-cpvh,original,endpoint,,False,3,commit_ref tag_log
+GHSA-43x2-g84q-fmqx,original,absent,selected_reference,False,1,commit_ref
+GHSA-43xg-8wmj-cw8h,original,endpoint,,False,2,commit_ref log_grep
+GHSA-443w-3rq3-5m5h,original,absent,review,False,1,tag_diff
+GHSA-4446-656p-f54g,original,endpoint,,False,1,commit_ref
+GHSA-4456-w38r-m53x,original,absent,lower_score,True,1,tag_diff
+GHSA-445c-vh5m-36rj,original,absent,selected_reference,False,1,pr
+GHSA-4466-8jm4-448p,original,endpoint,,False,1,commit_ref
+GHSA-4487-x383-qpph,original,unresolved,,False,2,commit_ref
+GHSA-449q-v4j2-5h8p,original,absent,review,False,1,tag_log
+GHSA-449w-c77c-vmf6,original,endpoint,,False,1,commit_ref
+GHSA-44cm-p9q7-rr3p,original,endpoint,,False,1,commit_ref
+GHSA-44cw-p2hm-gpf6,original,endpoint,,False,1,commit_ref
+GHSA-44f4-gvwj-6qg3,original,endpoint,,False,2,commit_ref tag_log
+GHSA-44hv-jjx7-qfjg,original,endpoint,,False,2,commit_ref
+GHSA-44jg-jgjx-3xg5,original,absent,review,False,1,tag_log
+GHSA-44qp-qhfv-c7f6,original,endpoint,,False,3,tag_diff
+GHSA-44w7-gh9c-4qvr,original,endpoint,,False,1,commit_ref
+GHSA-455j-8hg5-8576,original,endpoint,,False,1,commit_ref
+GHSA-4585-28v2-8h46,original,endpoint,,False,1,commit_ref
+GHSA-45fr-w365-f7pm,original,absent,lower_score,True,1,tag_log
+GHSA-45h5-r968-5xr7,original,absent,review,False,1,tag_diff
+GHSA-45hx-wfhj-473x,original,unresolved,,False,1,tag_diff
+GHSA-45p5-v273-3qqr,original,absent,review,False,2,tag_log
+GHSA-45q3-82m4-75jr,original,absent,review,False,2,tag_log
+GHSA-45r8-3495-x6rm,original,endpoint,,False,1,pr
+GHSA-45rg-g72w-r393,original,interior,,False,2,tag_diff
+GHSA-45v7-65q8-x294,original,absent,lower_score,True,2,tag_diff tag_log
+GHSA-45vg-2v73-vm62,original,endpoint,,False,1,commit_ref
+GHSA-45w3-2hvv-pfxq,added,endpoint,,False,4,commit_ref log_grep
+GHSA-45x9-q6vj-cqgq,original,absent,review,False,1,tag_log
+GHSA-45xm-v8gq-7jqx,original,endpoint,,False,1,commit_ref
+GHSA-4625-q52w-39cx,original,endpoint,,False,2,commit_ref log_grep
+GHSA-463m-2hr2-q2j7,added,endpoint,,False,3,commit_ref
+GHSA-463r-5m89-4xfr,original,endpoint,,False,2,commit_ref
+GHSA-463w-hxfv-g9f6,added,absent,review,False,1,tag_log
+GHSA-4644-hg35-55m9,added,absent,lower_score,True,2,tag_log
+GHSA-464c-974j-9xm6,added,endpoint,,False,1,commit_ref
+GHSA-4653-rmch-3g2g,added,endpoint,,False,1,commit_ref
+GHSA-4655-wh7v-3vmg,added,endpoint,,False,3,commit_ref log_grep
+GHSA-468x-frcm-ghx6,added,absent,review,False,1,tag_diff
+GHSA-4697-3g92-gh78,added,absent,review,False,1,tag_log
+GHSA-46c8-635v-68r2,added,absent,review,False,2,tag_diff
+GHSA-46f2-x6h2-x9hx,added,endpoint,,False,2,commit_ref log_grep
+GHSA-46j3-r4pj-4835,added,endpoint,,False,4,commit_ref tag_log
+GHSA-46jf-c9vx-hh79,added,endpoint,,False,3,commit_ref
+GHSA-46p2-fwqg-3h6m,added,endpoint,,False,1,commit_ref
+GHSA-46q4-43ph-c6fr,added,endpoint,,False,1,commit_ref
+GHSA-474f-cmx5-gm69,added,absent,review,False,5,tag_diff
+GHSA-475f-74wp-pqv5,added,endpoint,,False,2,commit_ref
+GHSA-475g-vj6c-xf96,added,endpoint,,False,5,commit_ref
+GHSA-4773-3jfm-qmx3,added,absent,review,False,4,tag_diff
+GHSA-477q-x55m-j38g,added,endpoint,,False,1,commit_ref
+GHSA-477r-v22q-r42f,added,absent,lower_score,True,1,tag_diff
+GHSA-477x-w7m6-c6ph,original,interior,,False,1,commit_ref
+GHSA-478x-m3mx-7j3f,added,endpoint,,False,2,commit_ref log_grep
+GHSA-47g3-mf24-6559,added,endpoint,,False,3,commit_ref
+GHSA-47mp-rq2x-wjf2,added,endpoint,,False,2,commit_ref
+GHSA-47qp-8v9g-39hp,added,endpoint,,False,2,commit_ref
+GHSA-47qp-hqvx-6r3f,original,endpoint,,False,3,commit_ref
+GHSA-47qw-ccjm-9c2c,added,endpoint,,False,1,commit_ref
+GHSA-47r2-phr8-m8cp,added,absent,review,False,2,tag_log
+GHSA-47vx-fqr5-j2gw,added,absent,review,False,1,tag_log
+GHSA-47w3-66wq-cpxg,added,endpoint,,False,1,commit_ref
+GHSA-47wc-p5cp-w7pw,added,endpoint,,False,1,commit_ref
+GHSA-482h-9v2m-w23f,added,absent,selected_reference,False,2,commit_ref
+GHSA-484q-784p-8m5h,added,endpoint,,False,1,commit_ref
+GHSA-488m-w9fp-5mm2,added,endpoint,,False,1,commit_ref
+GHSA-4899-mpch-38p3,original,absent,selected_reference,False,1,commit_ref
+GHSA-48hr-jg4p-w4p4,added,absent,lower_score,True,1,log_grep
+GHSA-48pq-x3vw-4pqf,added,absent,review,False,1,tag_log
+GHSA-48qw-824m-86pr,added,absent,selected_reference,False,1,commit_ref
+GHSA-48rh-qgjr-xfj6,added,endpoint,,False,1,commit_ref
+GHSA-48rw-j489-928m,added,endpoint,,False,2,commit_ref tag_log
+GHSA-4926-qpxg-6r3w,added,absent,review,False,2,tag_log
+GHSA-493p-pfq6-5258,added,endpoint,,False,1,commit_ref
+GHSA-49gm-5685-8fxv,added,endpoint,,False,1,commit_ref
+GHSA-49h4-g8p5-jgq6,added,absent,review,False,1,tag_diff
+GHSA-49hx-9mm2-7675,added,absent,review,False,1,log_grep
+GHSA-49j7-qghp-5wj8,added,endpoint,,False,1,commit_ref
+GHSA-49r2-73m6-pp8f,added,endpoint,,False,3,pr tag_log
+GHSA-49vv-25qx-mg44,added,absent,review,False,1,tag_log
+GHSA-49wf-927p-jpvj,original,absent,review,False,2,log_grep
+GHSA-4c2w-wcw4-8jv9,added,endpoint,,False,1,commit_ref
+GHSA-4c32-xmgj-2g98,added,absent,selected_reference,False,2,svn
+GHSA-4c37-7m5h-c8m9,added,endpoint,,False,2,commit_ref tag_log
+GHSA-4c39-fwgj-4vq7,original,absent,review,False,1,tag_log
+GHSA-4c3q-r84r-q6pp,added,absent,lower_score,True,1,log_grep
+GHSA-4c43-cwvx-9crh,added,absent,selected_reference,False,2,svn tag_diff
+GHSA-4c6x-gfc8-c26r,added,absent,review,False,1,tag_diff
+GHSA-4c72-mrhf-23cg,added,endpoint,,False,2,commit_ref tag_log
+GHSA-4c87-9xq5-5c35,added,endpoint,,False,1,commit_ref
+GHSA-4cch-wxpw-8p28,added,endpoint,,False,1,commit_ref
+GHSA-4cf2-cxp3-rjr7,added,endpoint,,False,1,commit_ref
+GHSA-4cf5-xmhp-3xj7,added,absent,review,False,1,tag_log
+GHSA-4cmq-88f8-53r5,added,endpoint,,False,1,commit_ref
+GHSA-4cx2-fc23-5wg6,added,endpoint,,False,2,commit_ref
+GHSA-4f48-qpch-4ppx,original,absent,review,False,1,tag_diff
+GHSA-4f4c-rhjv-4wgv,added,endpoint,,False,1,commit_ref
+GHSA-4f4r-wgv2-jjvg,original,absent,review,False,3,tag_log
+GHSA-4f53-xh3v-g8x4,added,endpoint,,False,2,commit_ref tag_log
+GHSA-4f6x-g5vh-8jm5,added,endpoint,,False,1,commit_ref
+GHSA-4f7h-9j2x-cmr4,added,endpoint,,False,2,commit_ref
+GHSA-4f8g-fq6x-jqrr,added,endpoint,,False,3,commit_ref log_grep
+GHSA-4f8m-7h83-9f6m,added,interior,,False,2,commit_ref log_grep
+GHSA-4fcw-pq4r-f4q7,added,endpoint,,False,1,commit_ref
+GHSA-4ffq-6g62-j4v4,added,absent,review,False,1,log_grep
+GHSA-4fgq-gq9g-3rw7,added,absent,review,False,1,tag_diff
+GHSA-4fh8-pm7g-pmxq,added,absent,review,False,2,tag_diff tag_log
+GHSA-4fjc-fwj2-7xfg,added,absent,review,False,1,tag_log
+GHSA-4fpj-g9jf-9rgg,added,endpoint,,False,1,commit_ref
+GHSA-4fq3-mr56-cg6r,added,endpoint,,False,2,commit_ref
+GHSA-4frg-rpx6-96qh,added,absent,review,False,1,tag_diff
+GHSA-4fwr-mh5q-hchh,added,endpoint,,False,4,commit_ref
+GHSA-4fxw-g29w-r8mx,added,endpoint,,False,3,commit_ref log_grep
+GHSA-4g29-r7vj-2rpv,original,endpoint,,False,1,commit_ref
+GHSA-4g38-hrm4-rg94,added,endpoint,,False,2,commit_ref log_grep
+GHSA-4g3j-c4wg-6j7x,added,absent,review,False,1,tag_log
+GHSA-4g42-gqrg-4633,added,endpoint,,False,2,commit_ref tag_log
+GHSA-4g5f-w3mh-w99m,added,endpoint,,False,1,commit_ref
+GHSA-4g8c-wm8x-jfhw,added,endpoint,,False,1,commit_ref
+GHSA-4g9c-3x4p-mfpp,added,absent,review,False,1,tag_log
+GHSA-4g9r-vxhx-9pgx,added,absent,review,False,1,tag_diff
+GHSA-4gc7-5j7h-4qph,added,endpoint,,False,1,commit_ref
+GHSA-4gf2-xv97-63m2,added,endpoint,,False,1,commit_ref
+GHSA-4gfc-72gw-v385,added,endpoint,,False,1,commit_ref
+GHSA-4gfx-p2j4-w2vh,added,endpoint,,False,2,commit_ref log_grep
+GHSA-4gg5-vx3j-xwc7,added,unresolved,,False,4,tag_log
+GHSA-4gh2-m88h-8cj8,added,absent,review,False,1,tag_diff
+GHSA-4gq5-ch57-c2mg,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-4gr7-qw2q-jxh6,added,endpoint,,False,2,commit_ref
+GHSA-4grc-q4fj-45p8,added,endpoint,,False,1,pr
+GHSA-4grm-h2qv-h6w6,added,endpoint,,False,1,commit_ref
+GHSA-4gv3-mc9p-5wqc,added,endpoint,,False,4,commit_ref log_grep
+GHSA-4gwv-fpmg-cmv2,added,absent,review,False,1,tag_log
+GHSA-4h47-h3cr-23wh,added,endpoint,,False,1,commit_ref
+GHSA-4h4f-v54q-7pq8,added,endpoint,,False,3,commit_ref
+GHSA-4h5h-p23f-hjqf,added,interior,,False,1,pr
+GHSA-4h8f-2wvx-gg5w,added,absent,review,False,1,tag_log
+GHSA-4hfh-6x8g-gwpp,original,endpoint,,False,2,commit_ref
+GHSA-4hfp-m9gv-m753,added,endpoint,,False,1,commit_ref
+GHSA-4hhg-8ghq-vwq6,added,endpoint,,False,2,commit_ref log_grep
+GHSA-4hhq-j3xw-wj89,added,endpoint,,False,1,commit_ref
+GHSA-4hjj-9gp7-4frg,added,absent,review,False,1,tag_log
+GHSA-4hm4-94g6-f23f,added,absent,lower_score,True,1,tag_log
+GHSA-4hr2-xf7w-jf76,added,unresolved,,False,1,tag_log
+GHSA-4hrm-m67v-5cxr,added,absent,review,False,1,tag_diff
+GHSA-4hx9-48xh-5mxr,added,endpoint,,False,2,commit_ref
+GHSA-4hxr-28mv-q729,added,absent,review,False,1,tag_diff
+GHSA-4hxv-95rc-jqg7,original,endpoint,,False,1,pr
+GHSA-4j2x-v3mr-467m,added,endpoint,,False,1,commit_ref
+GHSA-4j38-rw27-97gx,added,absent,review,False,1,log_grep
+GHSA-4j3c-42xv-3f84,added,endpoint,,False,1,commit_ref
+GHSA-4j42-6xfx-h754,added,endpoint,,False,1,commit_ref
+GHSA-4jf5-jggp-g56j,added,interior,,False,1,pr
+GHSA-4jfq-4fqc-5j9c,added,endpoint,,False,1,commit_ref
+GHSA-4jhm-5f7g-75fp,added,endpoint,,False,1,commit_ref
+GHSA-4jjj-cm7q-v6hr,original,endpoint,,False,1,commit_ref
+GHSA-4jq2-8v3c-97w8,added,endpoint,,False,3,commit_ref
+GHSA-4jq9-2xhw-jpx7,added,interior,,False,1,commit_ref
+GHSA-4jrv-ppp4-jm57,added,endpoint,,False,1,pr
+GHSA-4jrw-64vr-7g8m,original,endpoint,,False,3,commit_ref
+GHSA-4jx2-hvqw-93j9,added,interior,,False,1,pr
+GHSA-4m38-gqh8-x266,added,endpoint,,False,1,commit_ref
+GHSA-4m42-8qfq-h3q9,added,absent,lower_score,True,1,tag_log
+GHSA-4m5p-5w5w-3jcf,added,endpoint,,False,4,commit_ref log_grep
+GHSA-4m6j-23p2-8c54,added,endpoint,,False,1,commit_ref
+GHSA-4m7p-55jm-3vwv,added,endpoint,,False,3,commit_ref log_grep
+GHSA-4m8c-h7fr-gq5c,added,endpoint,,False,5,commit_ref tag_log
+GHSA-4m9p-7xg6-f4mm,added,absent,review,False,1,tag_log
+GHSA-4m9r-5gqp-7j82,added,unresolved,,False,4,commit_ref
+GHSA-4mgg-fqfq-64hg,original,absent,review,False,2,tag_diff
+GHSA-4mh8-9wq6-rjxg,added,endpoint,,False,1,commit_ref
+GHSA-4mmh-5vw7-rgvj,added,endpoint,,False,1,commit_ref
+GHSA-4mp9-239f-g9hg,added,absent,review,False,2,log_grep tag_diff
+GHSA-4mpj-488r-vh6m,added,absent,lower_score,True,2,tag_diff tag_log
+GHSA-4mq5-mj59-qq9c,added,endpoint,,False,1,commit_ref
+GHSA-4mv7-cq75-3qjm,added,absent,review,False,1,tag_diff
+GHSA-4p24-vmcr-4gqj,added,unresolved,,False,3,pr tag_log
+GHSA-4p5m-gvpf-f3x5,added,endpoint,,False,3,commit_ref log_grep
+GHSA-4p5r-2m5c-hvcc,added,endpoint,,False,1,commit_ref
+GHSA-4p5r-3jmm-652q,added,endpoint,,False,1,commit_ref
+GHSA-4p6w-m9wc-c9c9,added,endpoint,,False,1,tag_diff
+GHSA-4p8f-2fwv-6xcw,added,endpoint,,False,1,commit_ref
+GHSA-4pc7-vqv5-5r3v,added,endpoint,,False,1,commit_ref
+GHSA-4ph4-q9r5-6wm6,added,interior,,False,1,tag_diff
+GHSA-4pjx-86pg-x4j5,added,endpoint,,False,1,commit_ref
+GHSA-4pm3-f52j-8ggh,added,endpoint,,False,3,commit_ref log_grep tag_diff
+GHSA-4prh-gqw8-rgh5,added,unresolved,,False,1,tag_diff
+GHSA-4prj-vw9j-v6pr,added,endpoint,,False,2,commit_ref
+GHSA-4pv3-63jw-4jw2,added,endpoint,,False,5,commit_ref log_grep
+GHSA-4pvw-g9fx-594r,added,endpoint,,False,1,commit_ref
+GHSA-4pw5-r58h-fv24,added,endpoint,,False,2,commit_ref log_grep
+GHSA-4q23-g7mf-xp98,added,interior,,False,1,commit_ref
+GHSA-4q2v-9p7v-3v22,added,unresolved,,False,2,tag_diff
+GHSA-4q2v-j639-cp7p,added,endpoint,,False,1,commit_ref
+GHSA-4q47-ph87-fq4f,added,absent,review,False,1,tag_diff
+GHSA-4q93-v92x-p89f,added,endpoint,,False,3,commit_ref
+GHSA-4q98-wr72-h35w,added,absent,review,False,1,tag_diff
+GHSA-4qgj-9mvg-3929,added,absent,review,False,1,tag_log
+GHSA-4qhr-g3c6-fcfx,added,endpoint,,False,2,commit_ref
+GHSA-4qq9-rrq6-48ff,added,endpoint,,False,1,commit_ref
+GHSA-4qrj-99r6-jfrh,added,endpoint,,False,1,commit_ref
+GHSA-4r39-f4rh-j6q8,added,endpoint,,False,1,commit_ref
+GHSA-4r7g-7cpj-5jr7,added,absent,lower_score,True,2,log_grep
+GHSA-4r8w-73jc-3m7q,added,absent,review,False,2,tag_log
+GHSA-4r9r-4425-74p7,added,absent,review,False,1,tag_log
+GHSA-4rj6-9pjh-882r,added,endpoint,,False,1,commit_ref
+GHSA-4rjf-mxfm-98h5,added,absent,selected_reference,False,2,commit_ref
+GHSA-4rm3-4mq4-mfwr,added,endpoint,,False,1,commit_ref
+GHSA-4v26-c537-jvxc,added,endpoint,,False,4,commit_ref
+GHSA-4v2w-2wqp-mc85,added,absent,selected_reference,False,1,commit_ref
+GHSA-4v38-964c-xjmw,added,endpoint,,False,2,commit_ref log_grep
+GHSA-4v3g-g84w-hv7r,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-4v53-57pg-c464,added,endpoint,,False,1,commit_ref
+GHSA-4v6p-cxf9-98rf,added,endpoint,,False,1,commit_ref
+GHSA-4v8g-86x5-3vrc,added,absent,review,False,3,tag_log
+GHSA-4vc8-pg5c-vg4x,added,endpoint,,False,1,commit_ref
+GHSA-4vf2-cm23-rf4c,added,endpoint,,False,1,commit_ref
+GHSA-4vhf-2hv7-8mrx,added,endpoint,,False,2,commit_ref
+GHSA-4vhj-98r6-424h,added,endpoint,,False,1,commit_ref
+GHSA-4vjp-327p-w4qv,added,endpoint,,False,1,commit_ref
+GHSA-4vpr-xfrp-cj64,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-4vqp-pcm3-73xp,added,absent,lower_score,True,1,tag_log
+GHSA-4vrc-j85c-598c,added,absent,review,False,1,tag_log
+GHSA-4vv4-crw4-8pcw,added,absent,review,False,3,tag_diff
+GHSA-4vww-mc66-62m6,added,endpoint,,False,4,commit_ref
+GHSA-4w3q-qpfq-v992,added,endpoint,,False,1,commit_ref
+GHSA-4w4p-xwrr-9crh,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-4w54-wwc9-x62c,added,endpoint,,False,2,commit_ref tag_log
+GHSA-4w82-r329-3q67,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-4wc6-hqv9-qc97,added,endpoint,,False,4,commit_ref log_grep
+GHSA-4wj7-rh5h-5qmr,added,endpoint,,False,1,commit_ref
+GHSA-4wjq-69rc-8wcp,added,endpoint,,False,6,commit_ref log_grep
+GHSA-4wm8-c2vv-xrpq,original,endpoint,,False,2,commit_ref tag_log
+GHSA-4wp7-92pw-q264,added,endpoint,,False,2,commit_ref
+GHSA-4wr9-2xc6-jmg5,added,endpoint,,False,2,commit_ref log_grep
+GHSA-4wrc-f8pq-fpqp,added,unresolved,,False,1,tag_diff
+GHSA-4wrg-8wpc-h923,added,absent,review,False,1,tag_log
+GHSA-4wrr-9h5r-m92w,added,endpoint,,False,2,commit_ref
+GHSA-4wx5-c723-xvwv,added,endpoint,,False,1,commit_ref
+GHSA-4wxw-42wx-2wfx,added,endpoint,,False,2,commit_ref
+GHSA-4x25-f45x-grv5,original,absent,lower_score,True,1,log_grep
+GHSA-4x29-79gh-6v8q,added,endpoint,,False,3,commit_ref
+GHSA-4x37-hw65-52w8,added,absent,review,False,3,log_grep
+GHSA-4x49-w62v-76q7,added,endpoint,,False,3,commit_ref tag_log
+GHSA-4x5h-xmv4-99wx,added,absent,review,False,1,tag_log
+GHSA-4x5r-6v26-7j4v,added,absent,review,False,3,log_grep
+GHSA-4x63-3p7q-xmh7,added,absent,lower_score,True,1,tag_log
+GHSA-4x9r-j582-cgr8,added,absent,review,False,1,tag_diff
+GHSA-4xm7-5q79-3fch,added,endpoint,,False,2,commit_ref log_grep
+GHSA-4xmf-344q-m4cc,added,endpoint,,False,1,commit_ref
+GHSA-4xr4-4c65-hj7f,added,absent,lower_score,True,4,tag_diff
+GHSA-4xwx-hvv7-7prj,added,unresolved,,False,3,tag_log
+GHSA-523c-xh4g-mh5m,added,absent,review,False,4,tag_diff
+GHSA-524g-x36v-9wm6,added,absent,selected_reference,False,2,commit_ref
+GHSA-5264-m964-7pg9,added,endpoint,,False,1,commit_ref
+GHSA-5293-3fgp-cr3x,added,absent,lower_score,True,1,tag_diff
+GHSA-52c6-99qm-3hqr,added,endpoint,,False,1,commit_ref
+GHSA-52cf-226f-rhr6,original,absent,lower_score,True,1,tag_log
+GHSA-52gq-7j6c-xw6x,added,endpoint,,False,1,commit_ref
+GHSA-52mh-p2m2-w625,added,interior,,False,1,commit_ref
+GHSA-52rf-25hq-5m33,added,absent,review,False,2,log_grep
+GHSA-52vf-hvv3-98h7,added,endpoint,,False,3,commit_ref log_grep
+GHSA-52vv-3vf7-f7wh,added,absent,lower_score,True,1,tag_log
+GHSA-52wv-cgfg-4j6x,added,endpoint,,False,1,commit_ref
+GHSA-532x-j9r7-8f73,added,endpoint,,False,1,commit_ref
+GHSA-5339-9974-hqj9,added,absent,lower_score,True,1,log_grep
+GHSA-535v-4x9q-446c,added,absent,selected_reference,False,3,commit_ref tag_diff
+GHSA-5368-6h4h-gr29,added,absent,review,False,2,tag_diff
+GHSA-53c4-cmhf-gp7w,added,endpoint,,False,1,commit_ref
+GHSA-53gx-j3p6-2rw9,added,endpoint,,False,4,commit_ref log_grep tag_log
+GHSA-53hp-jpwq-2jgq,added,endpoint,,False,3,commit_ref
+GHSA-53jm-3hc9-fqqc,added,endpoint,,False,1,commit_ref
+GHSA-53jp-gmwc-jwf6,added,endpoint,,False,1,commit_ref
+GHSA-53jx-vvf9-4x38,added,endpoint,,False,2,commit_ref tag_log
+GHSA-53mw-69qx-q4fc,added,absent,review,False,1,tag_log
+GHSA-53ph-2r2x-vqw8,added,endpoint,,False,3,commit_ref log_grep
+GHSA-53w6-v7cv-fc9h,added,absent,review,False,2,tag_log
+GHSA-53wf-vqf9-cgf2,added,unresolved,,False,1,log_grep
+GHSA-53wx-pr6q-m3j5,added,absent,review,False,1,tag_log
+GHSA-53x6-4x5p-rrvv,added,endpoint,,False,1,commit_ref
+GHSA-5429-pjww-7675,added,absent,review,False,1,tag_diff
+GHSA-542g-m3fx-q86f,added,absent,review,False,2,tag_log
+GHSA-543w-gq76-pw7g,added,endpoint,,False,1,commit_ref
+GHSA-544x-2jx9-4pfg,added,endpoint,,False,3,commit_ref log_grep
+GHSA-5458-7hh9-v7p4,added,endpoint,,False,1,commit_ref
+GHSA-5469-c5p2-xv5g,added,absent,review,False,1,tag_log
+GHSA-5476-xc4j-rqcv,added,interior,,False,1,commit_ref
+GHSA-548x-j6x6-hcv4,added,endpoint,,False,1,commit_ref
+GHSA-5499-qjvh-6j7w,original,unresolved,,False,3,tag_diff tag_log
+GHSA-549f-4rpc-3rw9,added,endpoint,,False,2,commit_ref
+GHSA-54f3-c6hg-865h,added,endpoint,,False,1,commit_ref
+GHSA-54f6-9mx9-86f7,added,endpoint,,False,1,commit_ref
+GHSA-54fx-gm74-q676,added,endpoint,,False,2,commit_ref log_grep
+GHSA-54g4-5cf6-hjp3,added,absent,metadata_unverified,True,4,log_grep
+GHSA-54mg-vgrp-mwx9,added,endpoint,,False,2,commit_ref tag_log
+GHSA-54w6-vxfh-fw7f,added,absent,review,False,4,tag_diff tag_log
+GHSA-5545-r4hg-rj4m,added,endpoint,,False,2,commit_ref tag_log
+GHSA-5557-j87h-cvf4,added,absent,review,False,1,log_grep
+GHSA-5565-3c98-g6jc,added,endpoint,,False,2,commit_ref
+GHSA-5568-6qcg-g7fx,added,absent,review,False,1,tag_log
+GHSA-558v-64gr-wgg4,added,absent,review,False,2,log_grep tag_log
+GHSA-558x-2xjg-6232,original,endpoint,,False,2,commit_ref tag_log
+GHSA-558x-h7rg-997v,added,endpoint,,False,2,commit_ref log_grep
+GHSA-55g7-9cwv-5qfv,added,endpoint,,False,1,commit_ref
+GHSA-55j7-f5wf-43m4,added,endpoint,,False,4,commit_ref
+GHSA-55q6-r3hm-7ff4,added,endpoint,,False,1,commit_ref
+GHSA-55vq-xpjf-r2xc,added,endpoint,,False,1,commit_ref
+GHSA-55wp-3pq4-w8p9,added,endpoint,,False,2,commit_ref log_grep
+GHSA-55xh-53m6-936r,original,absent,review,False,2,log_grep
+GHSA-562r-vg33-8x8h,original,endpoint,,False,4,commit_ref tag_diff tag_log
+GHSA-563q-j3cm-6jxm,added,absent,review,False,2,tag_log
+GHSA-563x-q5rq-57qp,added,endpoint,,False,3,commit_ref
+GHSA-5644-3vgq-2ph5,added,interior,,False,1,commit_ref
+GHSA-564r-hj7v-mcr5,added,endpoint,,False,5,commit_ref tag_diff
+GHSA-565h-44m8-4c2v,added,endpoint,,False,1,commit_ref
+GHSA-565r-pf5q-45v6,added,endpoint,,False,2,commit_ref log_grep
+GHSA-5667-3wch-7q7w,added,endpoint,,False,2,commit_ref
+GHSA-566h-v38h-3xp3,added,endpoint,,False,3,commit_ref
+GHSA-5679-7qrc-5m7j,added,absent,review,False,1,log_grep
+GHSA-567x-m4wm-87v8,added,absent,lower_score,True,1,tag_diff
+GHSA-568q-9fw5-28wf,added,endpoint,,False,1,commit_ref
+GHSA-56f8-g68r-j699,added,endpoint,,False,1,commit_ref
+GHSA-56gj-927p-mfph,original,absent,review,False,1,tag_log
+GHSA-56h3-78gp-v83r,added,endpoint,,False,1,tag_log
+GHSA-56jp-w6vw-j3jw,added,endpoint,,False,3,commit_ref tag_log
+GHSA-56jv-4ww3-65mw,added,absent,review,False,2,tag_diff
+GHSA-56p8-3fh9-4cvq,added,absent,lower_score,True,1,tag_diff
+GHSA-56qj-wp5r-mvhj,added,endpoint,,False,1,commit_ref
+GHSA-56r3-f536-5gf7,added,endpoint,,False,2,commit_ref
+GHSA-56r7-h6mw-rcfv,original,endpoint,,False,2,commit_ref
+GHSA-56v8-86gj-66jp,added,absent,review,False,2,tag_diff tag_log
+GHSA-574f-3g2m-x479,added,endpoint,,False,3,commit_ref tag_log
+GHSA-5786-3qjg-mr88,added,endpoint,,False,1,commit_ref
+GHSA-579q-h82j-r5v2,added,absent,review,False,1,tag_log
+GHSA-579v-mp3v-rrw5,added,endpoint,,False,1,commit_ref
+GHSA-57f2-52wj-7vj6,added,absent,review,False,1,log_grep
+GHSA-57j2-w4cx-62h2,added,endpoint,,False,3,commit_ref
+GHSA-57m2-h3fw-rxhw,added,unresolved,,False,2,tag_log
+GHSA-57q2-6cp4-9mq3,added,endpoint,,False,3,commit_ref log_grep
+GHSA-57q5-x8jf-g7h8,added,absent,selected_reference,False,4,commit_ref log_grep
+GHSA-57qj-79gh-69w8,added,absent,review,False,1,tag_log
+GHSA-57rv-r2g8-2cj3,added,absent,review,False,2,tag_log
+GHSA-57ww-2cvr-wv38,added,absent,review,False,1,tag_log
+GHSA-582q-v28r-7cxr,added,absent,selected_reference,False,2,commit_ref
+GHSA-583g-g682-crxf,added,endpoint,,False,1,commit_ref
+GHSA-583r-f84w-33g7,added,endpoint,,False,3,commit_ref
+GHSA-5843-p793-ghmm,added,absent,review,False,2,tag_diff
+GHSA-584m-7r4m-8j6v,added,endpoint,,False,3,commit_ref log_grep
+GHSA-5852-phmh-8fhr,added,absent,review,False,2,tag_log
+GHSA-58cq-8wm2-6m87,added,endpoint,,False,1,commit_ref
+GHSA-58jx-f5rf-qgqf,added,unresolved,,False,3,tag_diff
+GHSA-58p8-9g59-q2hr,added,absent,selected_reference,False,3,commit_ref tag_log
+GHSA-58pp-9c76-5625,added,endpoint,,False,2,commit_ref log_grep
+GHSA-58pr-hprx-7hg6,added,endpoint,,False,1,commit_ref
+GHSA-58rq-69jp-xc23,added,absent,review,False,1,log_grep
+GHSA-58xm-mxjf-254g,added,endpoint,,False,2,commit_ref log_grep
+GHSA-5949-rw7g-wx7w,added,endpoint,,False,2,commit_ref
+GHSA-594w-2fwp-jwrc,added,absent,review,False,3,log_grep
+GHSA-598q-jw82-5w66,original,endpoint,,False,1,commit_ref
+GHSA-5993-wwpg-m92c,added,endpoint,,False,1,commit_ref
+GHSA-599f-7c49-w659,added,endpoint,,False,1,commit_ref
+GHSA-599v-w48h-rjrm,added,absent,review,False,2,log_grep
+GHSA-59c9-pxq8-9c73,added,endpoint,,False,2,commit_ref
+GHSA-59fm-6x3q-q3q5,added,absent,review,False,1,tag_log
+GHSA-59g4-hpg3-3gcp,added,endpoint,,False,2,commit_ref log_grep
+GHSA-59g9-7gfx-c72p,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-59h8-h34r-q9cv,added,endpoint,,False,1,commit_ref
+GHSA-59hw-j9g6-mfg3,added,absent,review,False,1,tag_diff
+GHSA-59j4-wjwp-mw9m,original,endpoint,,False,2,tag_diff tag_log
+GHSA-59jw-jqf4-3wq3,added,absent,lower_score,True,1,tag_diff
+GHSA-59w6-r9hm-439h,added,endpoint,,False,4,commit_ref log_grep
+GHSA-5c2c-cvg6-ghjm,added,endpoint,,False,1,commit_ref
+GHSA-5c4f-pxmx-xcm4,added,absent,review,False,1,tag_log
+GHSA-5c4v-vh95-c67c,added,endpoint,,False,1,commit_ref
+GHSA-5c5p-jxvx-x7j2,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-5c66-6h6g-6q6m,added,endpoint,,False,2,commit_ref
+GHSA-5c66-v29h-xjh8,added,absent,review,False,2,tag_log
+GHSA-5c6c-w4c4-vgvx,added,absent,review,False,1,tag_diff
+GHSA-5cc8-pgp5-7mpm,original,absent,review,False,1,tag_log
+GHSA-5cf4-jqwp-584g,added,absent,review,False,3,tag_diff tag_log
+GHSA-5cf8-vrr8-8hjm,added,endpoint,,False,3,commit_ref log_grep
+GHSA-5cg5-7vw6-jw4r,added,absent,review,False,1,tag_log
+GHSA-5cw4-ggx9-36vg,added,absent,review,False,1,tag_diff
+GHSA-5cxw-8v65-76vf,added,endpoint,,False,2,commit_ref log_grep
+GHSA-5f29-2333-h9c7,added,unresolved,,False,1,tag_log
+GHSA-5f42-97gr-vfhq,added,endpoint,,False,9,commit_ref pr
+GHSA-5f9v-mv5g-jh5q,added,endpoint,,False,4,pr tag_log
+GHSA-5fc3-pqf2-57cx,added,endpoint,,False,2,commit_ref tag_log
+GHSA-5fhf-r6vm-6wj7,added,absent,selected_reference,False,2,commit_ref
+GHSA-5fq9-x9f4-x2r2,added,absent,lower_score,True,1,tag_log
+GHSA-5frh-wx6v-8m2r,added,absent,lower_score,True,1,log_grep
+GHSA-5fvg-h778-jjjx,original,absent,lower_score,True,2,log_grep tag_diff
+GHSA-5fvg-qwcp-r325,added,absent,metadata_unverified,False,1,tag_log
+GHSA-5fvx-2jj3-6mff,added,absent,review,False,1,tag_log
+GHSA-5fx5-cff6-f3fp,added,endpoint,,False,1,commit_ref
+GHSA-5g2c-j6v9-vf94,added,endpoint,,False,1,commit_ref
+GHSA-5g68-f6xg-vf2r,added,endpoint,,False,3,commit_ref
+GHSA-5g75-477j-2c2f,added,absent,selected_reference,False,1,commit_ref
+GHSA-5gg7-5wv8-4gcj,added,endpoint,,False,3,commit_ref
+GHSA-5ggr-mpgw-3mgx,added,endpoint,,False,1,commit_ref
+GHSA-5gh9-g62h-f35m,added,absent,review,False,1,tag_diff
+GHSA-5ghv-wxh9-7356,added,absent,lower_score,True,1,tag_log
+GHSA-5gj6-62g7-vmgf,added,endpoint,,False,4,commit_ref tag_log
+GHSA-5gjq-5339-x5cv,added,endpoint,,False,1,commit_ref
+GHSA-5gmf-8gh2-hhfp,added,absent,review,False,1,tag_diff
+GHSA-5gvm-hrw5-h6xf,added,absent,review,False,2,tag_log
+GHSA-5gvw-p9qm-jgwh,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-5gw5-jccf-6hxw,original,absent,review,False,3,log_grep
+GHSA-5gwq-4275-q4qc,added,endpoint,,False,1,commit_ref
+GHSA-5h29-qq92-wj7f,added,absent,selected_reference,False,2,commit_ref
+GHSA-5h9g-8xcv-qjq9,added,unresolved,,False,1,tag_diff
+GHSA-5h9j-q6j2-253f,added,interior,,False,1,tag_diff
+GHSA-5hcj-rwm6-xmw4,added,unresolved,,False,1,tag_log
+GHSA-5hfp-964w-5vgm,added,endpoint,,False,1,commit_ref
+GHSA-5hfv-mg5x-mv32,added,absent,review,False,3,tag_log vhash
+GHSA-5hh2-f4h9-446g,added,absent,review,False,1,log_grep
+GHSA-5hh8-q8hv-fr38,added,endpoint,,False,2,commit_ref
+GHSA-5hhf-xmfx-4vvr,added,endpoint,,False,1,commit_ref
+GHSA-5hmf-8wx5-4qq3,added,endpoint,,False,2,commit_ref tag_log
+GHSA-5hr6-vc97-qxxh,added,absent,review,False,1,tag_log
+GHSA-5hv6-mh8q-q9v8,added,absent,review,False,2,log_grep
+GHSA-5hw2-327v-vvr6,added,endpoint,,False,1,commit_ref
+GHSA-5hx7-j24v-rffj,added,absent,selected_reference,False,2,commit_ref
+GHSA-5j33-cvvr-w245,added,endpoint,,False,3,commit_ref
+GHSA-5j46-5hwq-gwh7,added,absent,lower_score,True,2,log_grep
+GHSA-5j5r-6mv9-m255,added,absent,review,False,1,log_grep
+GHSA-5j7g-cf6r-g2h7,added,endpoint,,False,3,commit_ref log_grep
+GHSA-5j9f-5wmp-7f8h,added,endpoint,,False,1,commit_ref
+GHSA-5jfq-x6xp-7rw2,original,absent,review,False,1,tag_log
+GHSA-5jg4-p78r-p5j3,added,endpoint,,False,3,commit_ref
+GHSA-5jh9-2h63-pw4q,original,absent,review,False,1,tag_log
+GHSA-5jmj-h7xm-6q6v,added,endpoint,,False,4,commit_ref log_grep tag_diff
+GHSA-5jpg-2rj5-964c,added,absent,review,False,2,log_grep
+GHSA-5jpm-x58v-624v,added,endpoint,,False,1,commit_ref
+GHSA-5jqp-rc23-6528,added,absent,selected_reference,False,2,commit_ref
+GHSA-5jxp-f5rr-g6jc,added,absent,review,False,1,log_grep
+GHSA-5m3j-pxh7-455p,added,endpoint,,False,3,commit_ref
+GHSA-5m48-vr54-vmh3,added,endpoint,,False,1,commit_ref
+GHSA-5m4m-73w9-8433,added,absent,review,False,2,tag_log
+GHSA-5m4q-x28v-q6wp,added,endpoint,,False,2,commit_ref log_grep
+GHSA-5m5f-qg8r-p9qf,added,endpoint,,False,1,commit_ref
+GHSA-5m62-pw8w-7w9f,added,endpoint,,False,3,commit_ref
+GHSA-5m8f-v3gw-h94w,added,endpoint,,False,4,commit_ref log_grep
+GHSA-5m9f-rphj-c435,original,endpoint,,False,2,commit_ref pr
+GHSA-5mc7-m686-p6jg,original,absent,lower_score,True,1,tag_log
+GHSA-5mcr-gq6c-3hq2,added,endpoint,,False,1,commit_ref
+GHSA-5mf7-26mw-3rqr,original,absent,review,False,1,tag_diff
+GHSA-5mf8-v43w-mfxp,added,endpoint,,False,2,commit_ref log_grep
+GHSA-5mg8-w23w-74h3,added,endpoint,,False,1,commit_ref
+GHSA-5mh9-r3rr-9597,added,unresolved,,False,3,tag_diff
+GHSA-5mp4-32rr-v3x5,added,endpoint,,False,2,commit_ref tag_log
+GHSA-5mp6-jrq3-r938,added,endpoint,,False,3,commit_ref
+GHSA-5mpf-hw8f-86w9,added,endpoint,,False,1,commit_ref
+GHSA-5mpw-4546-2wcr,added,absent,review,False,1,tag_diff
+GHSA-5mwr-jg3r-jv66,added,endpoint,,False,1,commit_ref
+GHSA-5p34-5m6p-p58g,added,endpoint,,False,2,commit_ref log_grep
+GHSA-5p52-j8pw-j7x5,added,endpoint,,False,1,commit_ref
+GHSA-5p59-v5wm-77v4,added,endpoint,,False,1,commit_ref
+GHSA-5p82-2q3r-wj3m,added,endpoint,,False,1,commit_ref
+GHSA-5pcf-vxm3-frph,added,absent,lower_score,True,1,tag_diff
+GHSA-5pg8-f89x-wjcx,added,endpoint,,False,1,commit_ref
+GHSA-5pgj-r7c6-7c7w,added,endpoint,,False,1,commit_ref
+GHSA-5phj-qv74-pv4w,added,endpoint,,False,1,commit_ref
+GHSA-5phw-3jrp-3vj8,added,absent,lower_score,True,1,tag_log
+GHSA-5pmp-7wc9-v7vw,added,absent,review,False,1,log_grep
+GHSA-5ppx-rgw2-xg23,added,endpoint,,False,1,commit_ref
+GHSA-5pq9-5mpr-jj85,added,endpoint,,False,1,commit_ref
+GHSA-5pv7-hx9m-8jh3,added,endpoint,,False,1,commit_ref
+GHSA-5pvg-856g-cp85,added,absent,review,False,2,tag_log
+GHSA-5q63-jvc9-qphv,added,endpoint,,False,1,commit_ref
+GHSA-5q66-v53q-pm35,added,absent,review,False,1,tag_log
+GHSA-5q75-cxcq-wr26,added,absent,review,False,1,tag_log
+GHSA-5q7j-8hpc-4848,added,absent,review,False,1,log_grep
+GHSA-5q8m-mqmx-pxp9,added,endpoint,,False,2,commit_ref
+GHSA-5q95-hrpc-m3w3,added,endpoint,,False,2,commit_ref
+GHSA-5q99-f34m-67gc,added,endpoint,,False,3,commit_ref
+GHSA-5qcv-4rpc-jp93,added,endpoint,,False,5,commit_ref pr
+GHSA-5qff-7944-vq4f,added,absent,review,False,1,tag_log
+GHSA-5qfv-rr79-chx5,added,unresolved,,False,1,tag_log
+GHSA-5qpv-27q3-6484,original,endpoint,,False,1,commit_ref
+GHSA-5qwq-g2hx-r6f7,added,absent,lower_score,True,1,tag_diff
+GHSA-5qx5-vg5w-5mx3,added,absent,review,False,1,tag_log
+GHSA-5r2g-vphf-m5xc,added,absent,review,False,2,tag_diff
+GHSA-5r33-mgjf-6656,added,absent,lower_score,True,1,log_grep
+GHSA-5r5c-7rm4-mp4r,added,absent,review,False,1,log_grep
+GHSA-5r5r-6hpj-8gg9,added,endpoint,,False,1,commit_ref
+GHSA-5r6p-p9r6-r326,added,endpoint,,False,1,commit_ref
+GHSA-5r74-pgmq-92mm,added,endpoint,,False,1,commit_ref
+GHSA-5r7w-pjx8-99qg,added,endpoint,,False,2,commit_ref log_grep
+GHSA-5r8j-qmcm-7g7q,added,absent,lower_score,True,2,tag_log
+GHSA-5r8q-9fwv-2gpr,added,endpoint,,False,1,commit_ref
+GHSA-5rc6-9qfp-8vwg,added,endpoint,,False,3,commit_ref
+GHSA-5rfx-cp42-p624,original,absent,review,False,2,tag_log
+GHSA-5rqc-86vf-g8r2,added,endpoint,,False,1,commit_ref
+GHSA-5rxp-2rhr-qwqv,added,endpoint,,False,3,commit_ref
+GHSA-5v29-34h8-v68r,added,endpoint,,False,6,commit_ref pr
+GHSA-5v2j-w677-j4mp,added,absent,review,False,1,tag_log
+GHSA-5v34-g2px-j4fw,added,endpoint,,False,2,tag_diff tag_log
+GHSA-5v3h-fjv2-54fg,added,endpoint,,False,3,commit_ref
+GHSA-5v3x-f56f-2xm8,added,endpoint,,False,4,commit_ref
+GHSA-5v69-92vw-fmjh,original,absent,review,False,5,tag_diff
+GHSA-5v8f-xx9m-wj44,original,endpoint,,False,3,commit_ref
+GHSA-5v8v-gwmw-qw97,added,endpoint,,False,2,commit_ref tag_log
+GHSA-5v8v-xvjv-57x7,added,endpoint,,False,3,commit_ref
+GHSA-5vcm-3xc3-w7x3,added,endpoint,,False,4,commit_ref log_grep
+GHSA-5vjc-qx43-r747,added,endpoint,,False,1,commit_ref
+GHSA-5vpf-xvv7-c8vh,added,absent,review,False,2,tag_log
+GHSA-5vvx-3h34-f3gj,added,endpoint,,False,1,commit_ref
+GHSA-5w3j-gwgh-4rfv,added,endpoint,,False,1,commit_ref
+GHSA-5w52-96jj-fv59,added,absent,selected_reference,False,1,pr
+GHSA-5w86-c3rq-vjj7,added,absent,review,False,2,tag_log
+GHSA-5wc4-w63v-97c3,added,endpoint,,False,1,commit_ref
+GHSA-5wfc-hjrc-gq87,added,endpoint,,False,3,commit_ref pr
+GHSA-5wfp-8643-c58x,added,absent,selected_reference,False,3,svn tag_diff tag_log
+GHSA-5whc-4q84-fj73,added,absent,review,False,2,tag_log
+GHSA-5whj-523x-6j68,added,absent,review,False,3,log_grep
+GHSA-5wm5-8q42-rhxg,added,endpoint,,False,1,commit_ref
+GHSA-5wqf-h3r3-gxvh,added,endpoint,,False,3,commit_ref
+GHSA-5ww9-j83m-q7qx,added,endpoint,,False,4,commit_ref tag_log
+GHSA-5wxc-3jfw-w94p,added,endpoint,,False,1,commit_ref
+GHSA-5x25-c2rf-f2jx,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-5x3r-wrvg-rp6q,added,absent,review,False,2,tag_log
+GHSA-5x3v-2gxr-59m2,added,endpoint,,False,1,commit_ref
+GHSA-5x89-75r7-8rjh,added,absent,review,False,1,tag_log
+GHSA-5x9h-93gp-chpj,added,absent,review,False,1,tag_diff
+GHSA-5xf9-3v63-ww6f,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-5xh7-6v3x-vrhj,added,endpoint,,False,1,commit_ref
+GHSA-5xm3-48v5-6h7v,added,endpoint,,False,1,commit_ref
+GHSA-5xm9-rf63-wj7h,added,absent,lower_score,True,2,tag_diff tag_log
+GHSA-5xm9-x7x4-4j5x,added,endpoint,,False,3,commit_ref
+GHSA-5xmf-9vgr-53mj,added,endpoint,,False,1,commit_ref
+GHSA-5xp2-7qfc-fwgc,added,endpoint,,False,1,commit_ref
+GHSA-5xqm-hc45-f2g2,added,absent,review,False,1,tag_diff
+GHSA-5xqr-grq4-qwgx,added,endpoint,,False,1,commit_ref
+GHSA-5xrh-qmmq-w6ch,added,absent,review,False,2,tag_log
+GHSA-5xvc-rwv8-86p7,added,endpoint,,False,2,commit_ref log_grep
+GHSA-5xwg-cfvj-gff5,added,interior,,False,1,commit_ref
+GHSA-622w-995c-3c3h,added,endpoint,,False,1,commit_ref
+GHSA-6278-2q4m-cmf3,added,endpoint,,False,5,commit_ref log_grep tag_log
+GHSA-6296-mvgp-27hp,added,endpoint,,False,1,commit_ref
+GHSA-62fp-j75q-mqhc,added,endpoint,,False,1,commit_ref
+GHSA-62gc-8jr5-x9pm,added,endpoint,,False,1,commit_ref
+GHSA-62jv-j4w7-5hh8,added,absent,review,False,2,log_grep
+GHSA-62pr-qqf7-hh89,added,endpoint,,False,3,commit_ref log_grep
+GHSA-62wf-24c4-8r76,original,endpoint,,False,3,commit_ref tag_log
+GHSA-62ww-4p3p-7fhj,added,unresolved,,False,2,tag_diff tag_log
+GHSA-633w-w2pf-x84r,added,absent,review,False,1,tag_diff
+GHSA-637h-ch24-xp9m,added,endpoint,,False,1,commit_ref
+GHSA-63c8-m9m2-cvr3,added,absent,review,False,2,tag_log
+GHSA-63cj-3r94-234v,added,absent,review,False,1,tag_diff
+GHSA-63cq-ppq8-cw6g,added,endpoint,,False,2,commit_ref tag_log
+GHSA-63jg-5wv6-7ghv,added,endpoint,,False,1,commit_ref
+GHSA-63mw-hp3h-gc77,added,endpoint,,False,1,commit_ref
+GHSA-63qc-p2x4-9fgf,added,endpoint,,False,1,commit_ref
+GHSA-63v5-26vq-m4vm,added,absent,review,False,3,log_grep
+GHSA-63vw-rprv-4f8j,added,absent,review,False,1,log_grep
+GHSA-644j-jcc4-crx7,added,unresolved,,False,1,log_grep
+GHSA-6456-xjm5-g3pg,added,endpoint,,False,1,commit_ref
+GHSA-645p-88qh-w398,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-6473-gqrj-4p65,added,absent,lower_score,True,3,tag_log vhash
+GHSA-64c5-r2h5-c2fg,original,absent,review,False,1,log_grep
+GHSA-64gv-3pqv-299h,added,unresolved,,False,3,tag_diff tag_log
+GHSA-64gv-6cq2-45jr,added,endpoint,,False,3,commit_ref
+GHSA-64hc-4jx3-62jp,added,endpoint,,False,1,commit_ref
+GHSA-64hm-gfwq-jppw,added,absent,review,False,1,tag_log
+GHSA-64mc-2m9p-23c8,added,absent,review,False,1,tag_log
+GHSA-64mj-3p92-589v,added,endpoint,,False,3,commit_ref log_grep
+GHSA-64r9-x74q-wxmh,added,endpoint,,False,2,commit_ref log_grep
+GHSA-64w3-5q9m-68xf,added,endpoint,,False,3,commit_ref
+GHSA-64x2-gq24-75pv,added,endpoint,,False,2,commit_ref
+GHSA-64xx-cq4q-mf44,original,absent,review,False,1,tag_log
+GHSA-6523-jf4r-c962,added,absent,review,False,1,tag_log
+GHSA-6533-fhr2-f38h,added,endpoint,,False,1,commit_ref
+GHSA-653p-vg55-5652,added,endpoint,,False,12,commit_ref
+GHSA-658f-xhv4-p978,added,endpoint,,False,1,commit_ref
+GHSA-659m-px2c-25wj,added,endpoint,,False,2,commit_ref tag_log
+GHSA-659w-93r5-9j6m,added,endpoint,,False,3,commit_ref tag_log
+GHSA-65h2-wf7m-q2v8,added,endpoint,,False,2,log_grep
+GHSA-65hj-9ppw-77xc,added,endpoint,,False,1,commit_ref
+GHSA-65mr-5frw-93xf,added,endpoint,,False,4,commit_ref
+GHSA-65r4-943x-97jj,added,endpoint,,False,1,commit_ref
+GHSA-65r6-w7vr-c75r,added,absent,review,False,1,log_grep
+GHSA-65vg-64g8-mwjr,added,absent,review,False,1,tag_log
+GHSA-65wh-g8x8-gm2h,added,endpoint,,False,1,commit_ref
+GHSA-6623-c6mr-6737,added,endpoint,,False,1,commit_ref
+GHSA-6628-q6j9-w8vg,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-663w-2xp3-5739,added,endpoint,,False,2,commit_ref log_grep
+GHSA-667q-vj58-rj88,added,endpoint,,False,1,commit_ref
+GHSA-668q-qrv7-99fm,added,endpoint,,False,2,commit_ref log_grep
+GHSA-66gw-ch5v-74v8,added,endpoint,,False,2,commit_ref tag_log
+GHSA-66hv-fhcm-7xm7,added,endpoint,,False,2,commit_ref
+GHSA-66j8-c83m-gj5f,added,endpoint,,False,2,commit_ref log_grep
+GHSA-66pq-hqv5-228g,added,endpoint,,False,2,commit_ref
+GHSA-66q9-f7ff-mmx6,added,endpoint,,False,3,commit_ref
+GHSA-66r6-rvv9-9x6m,added,absent,review,False,1,log_grep
+GHSA-66rc-vg9f-48m7,original,absent,review,False,1,log_grep
+GHSA-66x6-8jgv-qpfh,added,endpoint,,False,1,commit_ref
+GHSA-6726-2rx3-cgwh,added,absent,review,False,1,tag_diff
+GHSA-6729-95v3-pjc2,added,interior,,False,1,commit_ref
+GHSA-6733-7rp7-vf3m,added,absent,review,False,1,tag_log
+GHSA-673j-qm5f-xpv8,added,endpoint,,False,1,commit_ref
+GHSA-6755-jgp4-8q7h,added,endpoint,,False,1,commit_ref
+GHSA-6768-mcjc-8223,added,absent,lower_score,True,3,tag_diff tag_log
+GHSA-676x-f7gg-47vc,added,absent,review,False,2,tag_log
+GHSA-678x-xfp4-r92r,added,endpoint,,False,3,commit_ref log_grep
+GHSA-67f6-c8mx-4q2m,added,absent,selected_reference,True,1,pr
+GHSA-67fj-6w6m-w5j8,added,absent,lower_score,True,1,tag_log
+GHSA-67jp-27jj-6x85,added,endpoint,,False,1,commit_ref
+GHSA-67mf-3cr5-8w23,added,endpoint,,False,2,commit_ref tag_log
+GHSA-67q3-gwww-pm4g,added,absent,review,False,1,tag_diff
+GHSA-67rj-pjg6-pq59,added,endpoint,,False,1,commit_ref
+GHSA-67v4-38h7-9jjp,added,absent,review,False,2,log_grep
+GHSA-682g-c99v-9r2g,added,endpoint,,False,1,commit_ref
+GHSA-682j-2p53-xp5f,added,endpoint,,False,1,commit_ref
+GHSA-6837-qgrc-x5p6,added,endpoint,,False,2,commit_ref log_grep
+GHSA-683w-6h9j-57wq,added,endpoint,,False,1,commit_ref
+GHSA-683x-4444-jxh8,added,endpoint,,False,1,commit_ref
+GHSA-685j-36qx-3vp2,added,endpoint,,False,1,commit_ref
+GHSA-6874-289g-f7h7,added,unresolved,,False,2,tag_diff
+GHSA-687x-269m-7cv9,added,absent,lower_score,True,1,tag_log
+GHSA-68cf-j696-wvv9,added,absent,review,False,2,tag_log
+GHSA-68g5-8q7f-m384,added,endpoint,,False,2,commit_ref
+GHSA-68j8-fp38-p48q,added,endpoint,,False,1,commit_ref
+GHSA-68mj-5wr7-6fgg,added,endpoint,,False,2,commit_ref
+GHSA-68pr-6fjc-wmgm,added,endpoint,,False,2,commit_ref log_grep
+GHSA-68qx-whxm-h4c4,added,endpoint,,False,1,commit_ref
+GHSA-68r2-fwcg-qpm8,added,endpoint,,False,1,commit_ref
+GHSA-68r5-9hpg-7qw9,added,endpoint,,False,1,commit_ref
+GHSA-6923-546p-6rrc,original,absent,review,False,1,log_grep
+GHSA-692v-783f-mg8x,original,endpoint,,False,2,commit_ref
+GHSA-694g-j8pj-cjj5,added,absent,review,False,1,tag_log
+GHSA-694p-xrhg-x3wm,added,endpoint,,False,2,commit_ref
+GHSA-6954-h5c8-m29f,added,endpoint,,False,1,commit_ref
+GHSA-695c-x5gc-94gj,added,endpoint,,False,3,commit_ref
+GHSA-6967-9vvv-4cmm,added,endpoint,,False,1,commit_ref
+GHSA-697v-pxg3-j262,added,endpoint,,False,1,commit_ref
+GHSA-6987-xccv-fhjp,added,endpoint,,False,1,commit_ref
+GHSA-698c-2x4j-g9gq,added,endpoint,,False,2,commit_ref
+GHSA-69cc-cv78-qc8g,added,endpoint,,False,3,commit_ref
+GHSA-69cj-g7mw-mh72,added,endpoint,,False,1,commit_ref
+GHSA-69fp-7c8p-crjr,added,endpoint,,False,1,commit_ref
+GHSA-69j4-qvqr-hpw3,added,absent,selected_reference,False,1,commit_ref
+GHSA-69r9-qgr7-g2wj,original,endpoint,,False,3,commit_ref
+GHSA-69rw-45wj-g4v6,original,absent,review,False,3,tag_log
+GHSA-69vw-3pcm-84rw,added,endpoint,,False,3,commit_ref log_grep
+GHSA-69wp-3pm3-hxgg,added,endpoint,,False,1,commit_ref
+GHSA-6c25-cxcc-pmc4,added,absent,review,False,1,log_grep
+GHSA-6c37-7w4p-jg9v,added,absent,selected_reference,False,1,pr
+GHSA-6c3j-c64m-qhgq,added,endpoint,,False,4,commit_ref
+GHSA-6c5p-fc94-w7q4,added,absent,selected_reference,False,2,commit_ref
+GHSA-6c7r-6p5m-cp82,added,endpoint,,False,4,commit_ref log_grep
+GHSA-6c8c-f2w2-jvjr,added,endpoint,,False,1,commit_ref
+GHSA-6c99-87fr-6q7r,added,endpoint,,False,1,commit_ref
+GHSA-6cpj-3g83-q2j4,added,endpoint,,False,3,commit_ref log_grep
+GHSA-6cqp-g7gg-8hr5,added,absent,review,False,2,log_grep tag_log
+GHSA-6cr3-cm5h-8q96,added,endpoint,,False,1,commit_ref
+GHSA-6cr4-7c7p-p3xv,added,absent,selected_reference,False,2,svn
+GHSA-6cvm-v6qj-hjq9,added,endpoint,,False,1,commit_ref
+GHSA-6cw8-7j6c-hccp,added,endpoint,,False,2,commit_ref log_grep
+GHSA-6cx8-rjf8-pr8g,added,endpoint,,False,1,commit_ref
+GHSA-6f9g-cxwr-q5jr,added,endpoint,,False,3,commit_ref log_grep
+GHSA-6fg4-36v7-xv32,added,endpoint,,False,1,commit_ref
+GHSA-6fh3-xhwg-7hfh,added,absent,review,False,1,log_grep
+GHSA-6fhj-vr9j-g45r,added,endpoint,,False,1,commit_ref
+GHSA-6fmv-xxpf-w3cw,added,endpoint,,False,2,commit_ref tag_log
+GHSA-6fpp-rgj9-8rwc,added,endpoint,,False,3,commit_ref compare tag_diff
+GHSA-6fr3-286q-q3cr,added,endpoint,,False,3,commit_ref log_grep
+GHSA-6fv3-w7j6-5xfc,added,endpoint,,False,1,commit_ref
+GHSA-6fvx-r7hx-3vh6,added,endpoint,,False,1,commit_ref
+GHSA-6fxm-66hq-fc96,added,endpoint,,False,1,commit_ref
+GHSA-6fxv-38xc-h866,added,endpoint,,False,2,commit_ref log_grep
+GHSA-6g23-24mc-hx6x,added,absent,review,False,2,tag_diff
+GHSA-6g26-7cx5-mrrg,added,endpoint,,False,2,commit_ref log_grep
+GHSA-6g2w-257v-3c9f,added,endpoint,,False,6,commit_ref log_grep tag_diff
+GHSA-6g32-pxv4-2wfj,added,interior,,False,2,pr
+GHSA-6g33-82gc-3pw5,added,absent,lower_score,True,2,log_grep
+GHSA-6g3c-2mh5-7q6x,added,endpoint,,False,1,commit_ref
+GHSA-6g3j-p5g6-992f,added,absent,review,False,2,tag_log
+GHSA-6g4r-q7qg-6qx6,original,absent,lower_score,True,2,log_grep
+GHSA-6g57-h38c-q52g,added,endpoint,,False,1,commit_ref
+GHSA-6g88-99wj-8mgg,added,absent,selected_reference,False,11,commit_ref
+GHSA-6gch-63wp-4v5f,added,unresolved,,False,1,tag_diff
+GHSA-6gf2-pvqw-37ph,added,absent,review,False,2,tag_diff
+GHSA-6gf5-c898-7rxp,added,interior,,False,1,commit_ref
+GHSA-6ghj-frrj-jjj3,added,absent,review,False,2,tag_log
+GHSA-6gp4-2f92-j2w5,added,absent,review,False,2,log_grep
+GHSA-6gvj-8vc5-8v3j,added,unresolved,,False,2,log_grep
+GHSA-6gvq-jcmp-8959,added,endpoint,,False,4,commit_ref
+GHSA-6h3c-r723-7fx3,added,absent,review,False,1,tag_log
+GHSA-6h72-m3xw-fp3c,added,absent,review,False,1,tag_log
+GHSA-6h7w-fc84-x7p6,added,endpoint,,False,4,commit_ref log_grep
+GHSA-6h9h-5c4r-fqgf,added,absent,selected_reference,False,1,commit_ref
+GHSA-6hc9-cf8x-hf83,added,interior,,False,2,pr
+GHSA-6hcq-hmm3-jj3c,added,absent,review,False,2,tag_log
+GHSA-6hg6-v5c8-fphq,added,absent,selected_reference,False,1,pr
+GHSA-6hgm-866r-3cjv,added,absent,review,False,2,tag_diff tag_log
+GHSA-6hgr-2g6q-3rmc,added,endpoint,,False,1,commit_ref
+GHSA-6hj4-v2qp-cqr2,added,endpoint,,False,1,commit_ref
+GHSA-6hmm-77r2-h6hr,added,endpoint,,False,3,commit_ref log_grep
+GHSA-6hqr-c69m-r76q,added,endpoint,,False,1,commit_ref
+GHSA-6j27-3xfw-cj2w,added,absent,review,False,1,log_grep
+GHSA-6j2q-c73v-97c5,added,absent,review,False,3,tag_diff tag_log
+GHSA-6j88-6whg-x687,added,endpoint,,False,4,log_grep
+GHSA-6j8f-66vh-39mj,added,absent,review,False,1,tag_diff
+GHSA-6jfc-mc97-c7wg,added,interior,,False,3,commit_ref log_grep
+GHSA-6jj6-gm7p-fcvv,added,absent,selected_reference,False,1,pr
+GHSA-6jmf-mxwf-r3jc,added,absent,selected_reference,False,4,commit_ref
+GHSA-6jmm-mp6w-4rrg,added,endpoint,,False,1,commit_ref
+GHSA-6jq2-789q-fff2,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-6jqx-86gh-f27w,added,endpoint,,False,2,commit_ref
+GHSA-6jv7-28mv-qp9c,added,endpoint,,False,1,commit_ref
+GHSA-6jv9-x5w9-2ccm,added,absent,review,False,2,tag_log
+GHSA-6jvw-rpw4-gj4x,added,absent,review,False,1,tag_diff
+GHSA-6jwp-4wvj-6597,added,endpoint,,False,1,commit_ref
+GHSA-6m48-jxwx-76q7,added,absent,selected_reference,False,1,svn
+GHSA-6m4x-pp6q-5jmm,added,endpoint,,False,1,commit_ref
+GHSA-6m68-3w55-6mx4,added,absent,selected_reference,False,1,pr
+GHSA-6mcm-j9cj-3vc3,added,absent,lower_score,True,2,tag_diff tag_log
+GHSA-6mf5-36v9-3h2w,added,endpoint,,False,4,commit_ref log_grep
+GHSA-6mfm-98wv-32wm,added,endpoint,,False,1,commit_ref
+GHSA-6mgp-p75r-vhjm,added,unresolved,,False,1,tag_log
+GHSA-6mjp-2rm6-9g85,added,endpoint,,False,1,commit_ref
+GHSA-6mpp-cm3v-23vv,added,absent,lower_score,True,1,log_grep
+GHSA-6mqq-8r44-vmjc,added,absent,review,False,3,tag_log
+GHSA-6mv9-hcx5-7mhh,added,endpoint,,False,1,commit_ref
+GHSA-6mwh-fw4p-75fj,added,absent,review,False,1,tag_log
+GHSA-6p4f-wcwh-5vvm,added,absent,review,False,2,tag_diff
+GHSA-6p92-qfqf-qwx4,added,endpoint,,False,2,commit_ref log_grep
+GHSA-6pcc-3rfx-4gpm,original,endpoint,,False,2,commit_ref
+GHSA-6pfc-w86r-54q6,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-6pff-fmh2-4mmf,added,endpoint,,False,3,commit_ref
+GHSA-6phf-6h5g-97j2,added,interior,,False,1,tag_diff
+GHSA-6phf-73q6-gh87,added,endpoint,,False,1,commit_ref
+GHSA-6pqf-c99p-758v,added,endpoint,,False,2,commit_ref log_grep
+GHSA-6pwg-gg6j-5crm,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-6q3q-6v5j-h6vg,added,absent,selected_reference,False,2,log_grep pr
+GHSA-6q4g-84f3-mw74,added,endpoint,,False,2,commit_ref log_grep
+GHSA-6q67-5wvc-rmw9,added,absent,review,False,1,tag_diff
+GHSA-6q78-6xvr-26fg,added,endpoint,,False,5,commit_ref log_grep
+GHSA-6q8r-5pm6-v2q8,added,endpoint,,False,1,commit_ref
+GHSA-6q8v-2hvm-fx37,added,absent,lower_score,True,2,tag_log
+GHSA-6qc3-v8fv-fv9j,added,absent,metadata_unverified,False,1,tag_diff
+GHSA-6qc4-57v3-28rr,added,unresolved,,False,1,tag_log
+GHSA-6qcg-28jh-hm7r,added,endpoint,,False,1,commit_ref
+GHSA-6qj8-c27w-rp33,added,absent,lower_score,True,4,tag_diff
+GHSA-6qr6-x7jm-x2q6,added,absent,selected_reference,False,2,svn
+GHSA-6qvp-39mm-95v8,added,endpoint,,False,1,commit_ref
+GHSA-6qvw-249j-h44c,added,absent,selected_reference,False,1,commit_ref
+GHSA-6qw3-4796-5984,original,endpoint,,False,3,commit_ref
+GHSA-6qx9-rf9g-7jmr,added,endpoint,,False,2,commit_ref log_grep
+GHSA-6r3c-xf4w-jxjm,added,endpoint,,False,2,commit_ref tag_log
+GHSA-6r5v-hp32-fjqw,added,absent,review,False,2,log_grep tag_diff
+GHSA-6r5w-jjr5-qvgr,added,absent,selected_reference,False,1,pr
+GHSA-6r7r-jj8h-pq6v,added,endpoint,,False,1,commit_ref
+GHSA-6rh5-23hx-j452,added,unresolved,,False,1,tag_log
+GHSA-6rh6-x8ww-9h97,added,endpoint,,False,4,tag_log
+GHSA-6rmm-pg23-5f8q,added,endpoint,,False,1,commit_ref
+GHSA-6rpq-6vv2-5222,added,absent,review,False,2,tag_diff tag_log
+GHSA-6rq7-m52p-8pqg,added,absent,review,False,1,tag_log
+GHSA-6rxj-58jh-436r,added,endpoint,,False,4,commit_ref
+GHSA-6v25-8wq6-xq4j,added,endpoint,,False,1,commit_ref
+GHSA-6v52-mj5r-7j2m,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-6v53-7c9g-w56r,added,endpoint,,False,1,commit_ref
+GHSA-6v67-2wr5-gvf4,added,endpoint,,False,2,commit_ref tag_log
+GHSA-6v6h-rw43-97fh,added,absent,review,False,1,tag_log
+GHSA-6v73-fgf6-w5j7,added,endpoint,,False,2,tag_diff tag_log
+GHSA-6v7p-v754-j89v,added,absent,lower_score,True,1,log_grep
+GHSA-6v7w-535j-rq5m,added,endpoint,,False,4,commit_ref
+GHSA-6vgh-9r3c-2cxp,added,unresolved,,False,3,log_grep
+GHSA-6vqp-h455-42mr,added,unresolved,,False,2,log_grep
+GHSA-6vx3-hr43-cfrh,added,unresolved,,False,3,svn
+GHSA-6w2f-6wq3-rjvf,added,endpoint,,False,1,commit_ref
+GHSA-6w39-qhmq-g8cp,added,endpoint,,False,1,commit_ref
+GHSA-6w3h-vq7m-v3qf,added,endpoint,,False,1,commit_ref
+GHSA-6w3v-66mj-2qm6,added,endpoint,,False,1,commit_ref
+GHSA-6w3v-mcfh-m3q7,added,endpoint,,False,2,commit_ref log_grep
+GHSA-6w48-2g9j-v9q5,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-6w62-hx7r-mw68,added,absent,review,False,1,tag_log
+GHSA-6w89-c65w-jx2c,added,endpoint,,False,1,commit_ref
+GHSA-6w8h-26xx-cf8q,added,endpoint,,False,3,commit_ref log_grep
+GHSA-6wcq-4vx6-rx53,added,endpoint,,False,2,commit_ref
+GHSA-6wcw-r64p-qrrw,added,endpoint,,False,1,commit_ref
+GHSA-6wf9-jmg9-vxcc,added,absent,review,False,1,tag_log
+GHSA-6wh8-mr6f-6cx2,added,absent,lower_score,True,1,tag_log
+GHSA-6wqp-v4v6-c87c,added,endpoint,,False,3,commit_ref
+GHSA-6wwv-6mm3-pp76,added,absent,review,False,1,tag_log
+GHSA-6wxg-wh7f-rqpr,added,endpoint,,False,1,commit_ref
+GHSA-6x3v-rw2q-9gx7,added,unresolved,,False,2,pr tag_log
+GHSA-6x48-j4x4-cqw3,added,endpoint,,False,14,commit_ref tag_log
+GHSA-6x49-w35h-wqrj,added,absent,review,False,1,tag_diff
+GHSA-6x63-hrxg-2hjx,added,endpoint,,False,1,commit_ref
+GHSA-6x9x-8qw9-9pp6,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-6xf5-c3cx-67pv,added,endpoint,,False,1,commit_ref
+GHSA-6xhf-xx3j-75f5,added,absent,review,False,1,tag_log
+GHSA-6xhj-p29v-82j8,added,absent,review,False,1,tag_log
+GHSA-6xp6-fmc8-pmmr,added,endpoint,,False,1,log_grep
+GHSA-6xq8-pvg4-3mf3,added,endpoint,,False,1,log_grep
+GHSA-6xqj-wvgp-rqp8,added,endpoint,,False,1,commit_ref
+GHSA-6xw9-qq9h-cr68,added,absent,review,False,1,tag_log
+GHSA-6xxc-4jc4-7jv3,original,absent,review,False,6,tag_diff
+GHSA-6xxf-rwv4-mrjm,added,endpoint,,False,1,commit_ref
+GHSA-6xxr-648m-gch6,added,interior,,False,3,commit_ref log_grep
+GHSA-723p-9rcj-xv8j,added,endpoint,,False,1,commit_ref
+GHSA-7259-vf48-52q3,added,endpoint,,False,3,commit_ref
+GHSA-727h-hrw8-jg8q,added,unresolved,,False,1,log_grep
+GHSA-7286-pgfv-vxvh,added,endpoint,,False,3,tag_log
+GHSA-729q-fcgp-r5xh,added,endpoint,,False,3,commit_ref
+GHSA-72c8-3wwg-r59w,added,endpoint,,False,2,commit_ref log_grep
+GHSA-72fp-w44g-625q,added,unresolved,,False,1,tag_log
+GHSA-72hv-8253-57qq,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-72mv-wwvm-vgp5,added,absent,review,False,1,tag_log
+GHSA-72pg-x5f8-j25j,added,absent,review,False,2,tag_diff
+GHSA-72q2-gwwf-6hrv,added,absent,review,False,2,tag_log
+GHSA-72vp-xfrc-42xm,added,absent,review,False,2,tag_log
+GHSA-72w9-fcj5-3fcg,added,endpoint,,False,1,commit_ref
+GHSA-72ww-4rcw-mc62,added,absent,review,False,1,tag_diff
+GHSA-72x3-c7jc-q35x,original,endpoint,,False,1,commit_ref
+GHSA-732f-w585-gmpc,added,endpoint,,False,1,commit_ref
+GHSA-735f-pc8j-v9w8,added,endpoint,,False,3,commit_ref
+GHSA-737w-mh58-cxjp,added,unresolved,,False,1,tag_diff
+GHSA-7382-fv7p-v9v3,added,absent,selected_reference,True,2,svn
+GHSA-73f3-rqqf-2j54,added,absent,review,False,2,tag_log
+GHSA-73m2-qfq3-56cx,added,absent,selected_reference,False,2,pr tag_diff
+GHSA-73mf-m39p-wpm9,added,endpoint,,False,2,commit_ref
+GHSA-73rx-3f9r-x949,added,endpoint,,False,4,commit_ref
+GHSA-73v5-w6fg-2m44,original,absent,lower_score,True,1,log_grep
+GHSA-73x3-8mrg-5r93,added,absent,review,False,1,tag_diff
+GHSA-73xv-w5gp-frxh,added,interior,,False,1,commit_ref
+GHSA-742j-jcfr-23w3,added,endpoint,,False,1,commit_ref
+GHSA-744r-vv2g-2x6g,added,endpoint,,False,1,commit_ref
+GHSA-748j-wm96-4wh5,added,endpoint,,False,2,commit_ref
+GHSA-749j-2hp6-8cxm,added,endpoint,,False,1,commit_ref
+GHSA-74cf-pgh9-m5q2,added,absent,review,False,2,tag_diff tag_log
+GHSA-74cv-f58x-f9wf,added,absent,lower_score,True,1,tag_diff
+GHSA-74mc-g2xv-pch2,added,absent,review,False,2,tag_log
+GHSA-74pv-v9gh-h25p,added,endpoint,,False,2,commit_ref
+GHSA-74qp-233x-p5j8,original,endpoint,,False,2,commit_ref
+GHSA-74rh-c5rh-88vg,added,endpoint,,False,3,commit_ref tag_log
+GHSA-74xj-wh4w-vqxc,added,absent,selected_reference,False,1,commit_ref
+GHSA-755v-r4x4-qf7m,added,absent,review,False,1,tag_diff
+GHSA-7577-f8fp-5977,original,absent,lower_score,True,1,tag_log
+GHSA-757p-7hp5-pqmr,added,unresolved,,False,1,pr
+GHSA-758m-6g3q-g3hh,added,absent,review,False,1,tag_diff
+GHSA-758m-v56v-grj4,added,endpoint,,False,2,commit_ref
+GHSA-7592-93rm-6gpx,original,endpoint,,False,1,commit_ref
+GHSA-75fc-fv3p-xh82,added,endpoint,,False,1,commit_ref
+GHSA-75m3-f4hr-2vh9,original,absent,review,False,1,log_grep
+GHSA-75m5-hh4r-q9gx,added,endpoint,,False,3,commit_ref log_grep
+GHSA-75p6-52g3-rqc8,added,endpoint,,False,1,commit_ref
+GHSA-75vw-3m5v-fprh,added,endpoint,,False,1,commit_ref
+GHSA-75x7-w445-5gwr,added,endpoint,,False,1,commit_ref
+GHSA-75xc-qvxh-27f8,added,absent,review,False,2,tag_log
+GHSA-763g-fqq7-48wg,added,endpoint,,False,1,commit_ref
+GHSA-763j-q7wv-vf3m,added,endpoint,,False,2,commit_ref
+GHSA-7654-vfh6-rw6x,added,endpoint,,False,3,commit_ref log_grep
+GHSA-767j-jfh2-jvrc,added,endpoint,,False,3,tag_diff
+GHSA-769c-p92r-xgxj,added,absent,review,False,4,tag_diff
+GHSA-76f7-9v52-v2fw,added,endpoint,,False,1,commit_ref
+GHSA-76fg-mhrg-fmmg,added,unresolved,,False,1,log_grep
+GHSA-76h9-2vwh-w278,added,absent,review,False,3,tag_log
+GHSA-76mp-659p-rw65,added,endpoint,,False,1,commit_ref
+GHSA-76qj-9gwh-pvv3,added,endpoint,,False,2,commit_ref log_grep
+GHSA-76qp-h5mr-frr4,added,absent,review,False,1,tag_diff
+GHSA-76qr-mmh8-cp8f,added,endpoint,,False,1,tag_diff
+GHSA-76v2-48w6-crxr,added,endpoint,,False,1,commit_ref
+GHSA-76vf-mpmx-777j,added,absent,review,False,2,tag_log
+GHSA-76vr-72mv-mf3q,added,absent,selected_reference,True,1,svn
+GHSA-76w6-m7vv-7hhw,added,endpoint,,False,1,commit_ref
+GHSA-76x4-hr82-cg3m,added,absent,review,False,1,log_grep
+GHSA-7726-43hg-m23v,added,endpoint,,False,1,commit_ref
+GHSA-773f-f929-qgjj,added,absent,review,False,1,tag_diff
+GHSA-774g-r3fm-4v85,added,absent,lower_score,True,1,tag_log
+GHSA-7756-56hr-2vcp,original,absent,review,False,1,log_grep
+GHSA-776q-jw43-fhjx,added,endpoint,,False,1,commit_ref
+GHSA-778x-2mqv-w6xw,added,endpoint,,False,1,commit_ref
+GHSA-779h-3r69-4f5p,added,unresolved,,False,1,tag_diff
+GHSA-77cc-w3wm-6whp,added,endpoint,,False,1,commit_ref
+GHSA-77h8-5j3h-jcjf,added,absent,lower_score,True,1,tag_log
+GHSA-77hf-23pq-2g7c,original,endpoint,,False,1,tag_log
+GHSA-77hp-pfxw-4w63,original,endpoint,,False,3,log_grep
+GHSA-77pm-w3hx-f8mj,added,endpoint,,False,3,commit_ref tag_log
+GHSA-77rv-6vfw-x4gc,added,absent,selected_reference,True,4,commit_ref
+GHSA-77vc-rj32-2r33,added,endpoint,,False,1,commit_ref
+GHSA-77x4-55q7-4vmj,added,absent,review,False,1,tag_log
+GHSA-7822-rcf6-97fx,added,endpoint,,False,1,commit_ref
+GHSA-7845-crfj-phc4,added,absent,review,False,1,log_grep
+GHSA-784j-h234-m56x,added,endpoint,,False,1,commit_ref
+GHSA-784x-7w88-w564,added,endpoint,,False,1,commit_ref
+GHSA-788m-27g4-cf86,added,absent,selected_reference,False,1,pr
+GHSA-7895-gffq-w6jq,added,endpoint,,False,3,commit_ref
+GHSA-78cg-fc6c-w44w,added,absent,review,False,1,tag_log
+GHSA-78cj-2m29-q5r9,added,absent,review,False,2,tag_log
+GHSA-78f9-745f-278p,added,endpoint,,False,3,commit_ref pr
+GHSA-78fc-9688-w8xw,added,absent,review,False,2,tag_log
+GHSA-78vv-qj73-h9m5,added,absent,review,False,1,tag_diff
+GHSA-78wr-2p64-hpwj,added,absent,review,False,1,tag_log
+GHSA-792x-6vq6-j8r9,added,absent,review,False,2,tag_log
+GHSA-793w-q2h5-8h5j,added,endpoint,,False,1,commit_ref
+GHSA-794g-x443-36f7,added,endpoint,,False,5,commit_ref log_grep
+GHSA-7952-gx68-cjqr,added,endpoint,,False,1,commit_ref
+GHSA-7954-6m9q-gpvf,added,endpoint,,False,3,commit_ref log_grep
+GHSA-797x-p4mc-jwpm,added,endpoint,,False,2,commit_ref
+GHSA-798p-53r7-mgw9,added,absent,review,False,1,log_grep
+GHSA-79jr-8fhm-8wv3,added,absent,selected_reference,False,1,pr
+GHSA-79jv-5226-783f,added,endpoint,,False,2,commit_ref log_grep
+GHSA-79r5-rhrw-7pvh,added,endpoint,,False,1,commit_ref
+GHSA-79rg-7mv3-jrr5,added,absent,review,False,1,tag_diff
+GHSA-79rm-f26g-296p,added,endpoint,,False,1,commit_ref
+GHSA-79vv-vp32-gpp7,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-7c26-995w-6f47,added,endpoint,,False,1,commit_ref
+GHSA-7c2r-3jqf-c9rw,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-7c3f-cg9x-f3gr,added,endpoint,,False,1,commit_ref
+GHSA-7c3v-vc3x-x789,original,endpoint,,False,1,commit_ref
+GHSA-7c5v-895v-w4q5,added,endpoint,,False,2,commit_ref tag_log
+GHSA-7c8f-m389-4xjc,added,absent,lower_score,True,1,log_grep
+GHSA-7ccv-hhvc-62hg,added,absent,review,False,1,tag_diff
+GHSA-7chv-rrw6-w6fc,added,endpoint,,False,1,commit_ref
+GHSA-7cj3-x93g-gj76,added,absent,review,False,1,tag_diff
+GHSA-7cj4-gj8m-m2f7,added,unresolved,,False,1,tag_diff
+GHSA-7cj7-rcw6-p68v,added,endpoint,,False,2,commit_ref tag_log
+GHSA-7cjc-xppr-xj6x,original,absent,review,False,1,log_grep
+GHSA-7cjh-xx4r-qh3f,added,endpoint,,False,1,commit_ref
+GHSA-7cmj-v6x8-frvv,added,absent,selected_reference,False,2,commit_ref
+GHSA-7cmx-qjh8-7v3v,added,endpoint,,False,2,commit_ref
+GHSA-7crp-p2vc-69r7,added,endpoint,,False,1,commit_ref
+GHSA-7cwj-j333-x7f7,added,unresolved,,False,3,commit_ref log_grep
+GHSA-7cxr-h8wm-fg4c,added,absent,review,False,1,tag_diff
+GHSA-7f2f-pcv3-j2r7,added,absent,review,False,3,log_grep
+GHSA-7f6w-fhmr-j8hq,added,endpoint,,False,1,commit_ref
+GHSA-7f7g-vhff-mjqj,added,endpoint,,False,1,commit_ref
+GHSA-7f84-p6r5-jr6q,added,absent,review,False,3,tag_log
+GHSA-7f88-5hhx-67m2,added,endpoint,,False,5,commit_ref log_grep
+GHSA-7fch-4f2f-jcgm,added,absent,review,False,1,tag_diff
+GHSA-7ff8-qfwx-8gx5,added,endpoint,,False,1,commit_ref
+GHSA-7fhr-2694-rg79,added,interior,,False,1,tag_diff
+GHSA-7fjr-5hph-c2mh,added,endpoint,,False,2,commit_ref log_grep
+GHSA-7fm6-2qw4-g3x3,added,interior,,False,1,tag_diff
+GHSA-7fmw-85qm-h22p,added,endpoint,,False,1,commit_ref
+GHSA-7fpg-pp3m-h22f,added,endpoint,,False,1,commit_ref
+GHSA-7fpj-9hr8-28vh,added,absent,review,False,2,tag_log
+GHSA-7fqr-97j7-jgf4,added,endpoint,,False,3,commit_ref log_grep
+GHSA-7fvj-g3wp-29g8,original,absent,lower_score,True,1,log_grep
+GHSA-7fxc-486f-32q9,added,endpoint,,False,3,commit_ref
+GHSA-7g24-qg88-p43q,added,absent,selected_reference,False,1,commit_ref
+GHSA-7g45-4rm6-3mm3,added,endpoint,,False,1,commit_ref
+GHSA-7g54-vgp6-jj5w,added,endpoint,,False,2,commit_ref tag_log
+GHSA-7g59-hm8v-cwmc,added,absent,review,False,1,tag_diff
+GHSA-7g5f-wrx8-5ccf,added,endpoint,,False,3,commit_ref tag_log
+GHSA-7g5x-9c4v-4w5r,original,unresolved,,False,3,log_grep
+GHSA-7g64-f2hm-vjxp,added,endpoint,,False,2,commit_ref
+GHSA-7g94-hfqc-q993,original,absent,review,False,1,tag_diff
+GHSA-7g95-jmg9-h524,added,endpoint,,False,2,commit_ref log_grep
+GHSA-7g97-7r3c-5cc6,added,endpoint,,False,4,commit_ref log_grep
+GHSA-7ghm-rpc7-p7g5,added,endpoint,,False,2,commit_ref
+GHSA-7gj7-224w-vpr3,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-7gq2-vwq9-w8vw,added,endpoint,,False,1,commit_ref
+GHSA-7grg-jcf7-rpmx,original,endpoint,,False,2,commit_ref
+GHSA-7grw-6pjh-jpc9,added,unresolved,,False,1,tag_log
+GHSA-7hfm-57qf-j43q,added,endpoint,,False,1,tag_diff
+GHSA-7hhh-6rmp-j9qf,added,endpoint,,False,5,commit_ref tag_diff
+GHSA-7hmh-8gwv-mfvq,added,endpoint,,False,2,commit_ref
+GHSA-7hpq-3g6w-pvhf,added,endpoint,,False,1,commit_ref
+GHSA-7hv6-gv38-78wj,added,endpoint,,False,1,commit_ref
+GHSA-7hwc-46rm-65jh,added,interior,,False,2,commit_ref
+GHSA-7j3x-xm4j-jfj7,added,absent,review,False,2,log_grep tag_log
+GHSA-7j4h-8wpf-rqfh,added,absent,selected_reference,False,1,commit_ref
+GHSA-7j55-28qq-676g,added,endpoint,,False,1,commit_ref
+GHSA-7j59-v9qr-6fq9,added,absent,review,False,1,tag_log
+GHSA-7jc7-g598-2p64,added,endpoint,,False,1,commit_ref
+GHSA-7jcx-j6gv-m4hf,added,endpoint,,False,1,commit_ref
+GHSA-7jh8-ghwc-82cw,added,endpoint,,False,1,commit_ref
+GHSA-7jqf-v358-p8g7,added,endpoint,,False,3,commit_ref
+GHSA-7jrr-fwhw-762v,original,absent,review,False,1,log_grep
+GHSA-7jw3-5q4w-89qg,original,endpoint,,False,1,commit_ref
+GHSA-7jwc-q3fj-c9pq,added,endpoint,,False,3,commit_ref
+GHSA-7m27-3587-83xf,added,absent,review,False,1,tag_diff
+GHSA-7m2p-62gw-p8qq,added,absent,review,False,2,tag_log
+GHSA-7m5c-fgwf-mwph,added,absent,lower_score,True,3,tag_diff tag_log
+GHSA-7m65-hmvg-rxpc,added,endpoint,,False,1,commit_ref
+GHSA-7m7h-rgvp-3v4r,added,endpoint,,False,1,commit_ref
+GHSA-7m8v-w6f9-q2f9,original,endpoint,,False,1,commit_ref
+GHSA-7mcw-xmx3-7p8m,added,endpoint,,False,1,commit_ref
+GHSA-7mf5-79gv-66gh,added,endpoint,,False,1,commit_ref
+GHSA-7mfw-43c4-45mq,added,absent,review,False,1,tag_log
+GHSA-7mg2-6c6v-342r,added,endpoint,,False,2,commit_ref
+GHSA-7mg4-w3w5-x5pc,added,absent,selected_reference,False,1,pr
+GHSA-7mgx-gvjw-m3w3,original,endpoint,,False,4,commit_ref
+GHSA-7mhc-76hf-3jp9,added,endpoint,,False,1,pr
+GHSA-7mj5-hjjj-8rgw,added,endpoint,,False,2,commit_ref tag_log
+GHSA-7mqj-xgf8-p59v,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-7mqr-33rv-p3mp,added,absent,review,False,1,tag_log
+GHSA-7mvg-cx9c-r6jm,added,absent,lower_score,True,1,log_grep
+GHSA-7mvr-5x2g-wfc8,added,endpoint,,False,2,commit_ref
+GHSA-7mxq-h2r7-h449,added,endpoint,,False,1,commit_ref
+GHSA-7p3p-8qv8-m2vh,added,endpoint,,False,2,commit_ref
+GHSA-7p4p-v6hr-gp3m,added,absent,review,False,1,log_grep
+GHSA-7p63-w6x9-6gr7,added,endpoint,,False,1,commit_ref
+GHSA-7p8c-crfr-q93p,added,interior,,False,1,tag_diff
+GHSA-7pfc-cc9x-8p4m,added,endpoint,,False,1,commit_ref
+GHSA-7pgf-ppxw-8624,added,absent,selected_reference,False,1,pr
+GHSA-7ph3-grqh-pv9v,added,endpoint,,False,1,commit_ref
+GHSA-7ph6-5cmq-xgjq,added,endpoint,,False,1,commit_ref
+GHSA-7phw-cxx7-q9vq,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-7pm4-g2qj-j85x,added,endpoint,,False,1,commit_ref
+GHSA-7ppr-r889-mcf2,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-7pq2-fhx9-x464,added,absent,review,False,1,tag_diff
+GHSA-7pwc-h2j2-rjgj,original,endpoint,,False,1,commit_ref
+GHSA-7px3-6f6g-hxcj,added,absent,selected_reference,False,5,commit_ref
+GHSA-7pxh-q6jw-6xj8,added,absent,review,False,1,tag_log
+GHSA-7q33-gwcm-r6cj,added,endpoint,,False,1,commit_ref
+GHSA-7q4h-pj78-j7vg,added,endpoint,,False,3,commit_ref
+GHSA-7q56-mp4c-gggg,added,absent,review,False,2,tag_diff
+GHSA-7q5g-gph2-4rc6,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-7q8g-gpfp-v8gx,added,endpoint,,False,2,commit_ref log_grep
+GHSA-7q8p-9953-pxvr,added,endpoint,,False,1,commit_ref
+GHSA-7q9c-h23x-65fq,added,endpoint,,False,1,commit_ref
+GHSA-7q9r-vhg2-789w,added,absent,review,False,1,tag_log
+GHSA-7qcq-xp2f-56f6,added,absent,lower_score,True,2,tag_log
+GHSA-7qf3-c2q8-69m3,original,endpoint,,False,2,commit_ref log_grep
+GHSA-7qh7-rghh-698h,original,endpoint,,False,1,commit_ref
+GHSA-7qm4-p377-fr2r,added,endpoint,,False,3,commit_ref
+GHSA-7qmg-grcp-qf25,original,absent,review,False,2,log_grep
+GHSA-7qmg-qg53-mrp8,added,absent,review,False,1,tag_log
+GHSA-7qp2-rgxr-29q4,added,endpoint,,False,1,commit_ref
+GHSA-7qpc-4xx9-x5qw,added,absent,review,False,1,log_grep
+GHSA-7qq9-9g2w-56f9,original,endpoint,,False,1,commit_ref
+GHSA-7qw2-h9gj-hcvh,added,absent,review,False,1,vhash
+GHSA-7qw5-pqhc-xm4g,added,absent,review,False,2,log_grep
+GHSA-7qx4-pp76-vrqh,added,endpoint,,False,1,commit_ref
+GHSA-7r3w-wggm-pjwf,added,endpoint,,False,1,commit_ref
+GHSA-7r4h-2h23-6jq9,added,endpoint,,False,1,commit_ref
+GHSA-7r65-pjgv-h2h9,added,absent,review,False,1,tag_log
+GHSA-7r82-7xv7-xcpj,added,endpoint,,False,2,tag_log
+GHSA-7r83-w6r8-fh6w,added,endpoint,,False,1,commit_ref
+GHSA-7rcw-fwfh-2h2g,added,endpoint,,False,4,commit_ref log_grep
+GHSA-7rf3-mqpx-h7xg,added,endpoint,,False,1,tag_log
+GHSA-7rfg-6273-f5wp,added,endpoint,,False,4,commit_ref log_grep
+GHSA-7rjp-fgwj-47rw,added,endpoint,,False,1,commit_ref
+GHSA-7rjr-3q55-vv33,added,endpoint,,False,3,commit_ref tag_log
+GHSA-7rp6-w7mg-h8rw,added,absent,lower_score,True,1,tag_diff
+GHSA-7rpj-hg47-cx62,added,interior,,False,2,commit_ref pr
+GHSA-7rw2-3hhp-rc46,original,endpoint,,False,1,commit_ref
+GHSA-7rx6-4vwv-432g,added,endpoint,,False,2,commit_ref log_grep
+GHSA-7v35-qwwj-p98g,added,endpoint,,False,1,pr
+GHSA-7v39-jjj6-j4j4,added,absent,selected_reference,False,1,pr
+GHSA-7v55-q9x3-83cj,added,endpoint,,False,3,commit_ref
+GHSA-7v6m-28jr-rg84,added,endpoint,,False,4,commit_ref log_grep
+GHSA-7v6w-c3f4-9wpq,added,endpoint,,False,1,commit_ref
+GHSA-7v7g-9vx6-vcg2,added,endpoint,,False,1,commit_ref
+GHSA-7v7g-mh53-89hw,added,endpoint,,False,2,commit_ref log_grep
+GHSA-7v85-6hv2-rwgw,added,absent,lower_score,True,1,tag_diff
+GHSA-7v9p-34r2-q668,added,endpoint,,False,1,commit_ref
+GHSA-7vf4-x5m2-r6gr,added,absent,review,False,1,tag_log
+GHSA-7vgj-8mw4-hg8r,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-7vpq-g998-qpv7,added,endpoint,,False,6,commit_ref tag_log
+GHSA-7vpr-jm38-wr7w,added,endpoint,,False,4,commit_ref log_grep
+GHSA-7vr5-72w7-q6jc,added,absent,review,False,2,log_grep vhash
+GHSA-7vr7-cghh-ch63,added,endpoint,,False,3,commit_ref log_grep
+GHSA-7vvj-qqvj-h8mc,original,absent,review,False,2,tag_diff tag_log
+GHSA-7vx9-xjhr-rw6h,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-7w2w-fwpf-9m4h,added,endpoint,,False,4,commit_ref log_grep
+GHSA-7w4x-4h67-pgmv,added,absent,review,False,1,tag_diff
+GHSA-7w75-32cg-r6g2,added,endpoint,,False,4,commit_ref
+GHSA-7w85-pp86-p4pq,added,endpoint,,False,1,commit_ref
+GHSA-7w89-qqxx-c62r,original,absent,lower_score,True,1,tag_log
+GHSA-7w8v-5fcq-pvqw,added,endpoint,,False,1,pr
+GHSA-7wfc-x4f7-gg2x,added,absent,review,False,1,tag_log
+GHSA-7whh-79j3-7c55,added,endpoint,,False,1,commit_ref
+GHSA-7wq4-89xx-g62j,added,endpoint,,False,1,commit_ref
+GHSA-7wwv-79xw-rvvg,added,endpoint,,False,3,commit_ref tag_log
+GHSA-7wxc-7qrg-rg6w,added,absent,review,False,1,tag_log
+GHSA-7x76-57fr-m5r5,added,endpoint,,False,3,commit_ref log_grep
+GHSA-7x9j-7223-rg5m,original,absent,review,False,1,log_grep
+GHSA-7xf9-4jfc-wgm4,added,endpoint,,False,3,commit_ref log_grep
+GHSA-7xp8-7wqx-5hqx,original,endpoint,,False,1,commit_ref
+GHSA-7xpr-hc2w-34m9,added,endpoint,,False,2,commit_ref
+GHSA-7xr3-rgwh-pw22,added,endpoint,,False,2,commit_ref log_grep
+GHSA-7xrh-hqfc-g7qr,added,endpoint,,False,3,commit_ref log_grep
+GHSA-7xw4-g7mm-r4hh,added,endpoint,,False,1,commit_ref
+GHSA-8222-6fc8-mhvf,added,endpoint,,False,2,commit_ref
+GHSA-822f-jfpg-hg7h,added,endpoint,,False,1,commit_ref
+GHSA-822v-8w6h-5jxp,added,absent,review,False,1,tag_log
+GHSA-8259-2x72-2gvc,added,endpoint,,False,1,commit_ref
+GHSA-825g-mm5v-ggq4,added,endpoint,,False,2,commit_ref
+GHSA-8263-qv4g-vfxr,added,endpoint,,False,1,commit_ref
+GHSA-826f-32qm-vm3j,added,absent,review,False,2,log_grep
+GHSA-826p-4gcg-35vw,added,absent,review,False,4,tag_log
+GHSA-8297-v2rf-2p32,added,absent,review,False,1,tag_log
+GHSA-82cg-3hv7-74gc,added,absent,selected_reference,False,1,commit_ref
+GHSA-82fm-wpc2-5pmp,added,absent,review,False,1,tag_log
+GHSA-82j3-hf72-7x93,added,endpoint,,False,1,commit_ref
+GHSA-82q9-88m2-4v68,added,absent,review,False,1,tag_log
+GHSA-82v2-f875-73g9,added,endpoint,,False,1,commit_ref
+GHSA-834c-x29c-f42c,added,endpoint,,False,4,commit_ref log_grep
+GHSA-8355-xj3p-hv6q,added,endpoint,,False,1,commit_ref
+GHSA-8364-hfqj-pwm6,original,absent,review,False,2,tag_log
+GHSA-836g-5fr5-fgcr,added,absent,selected_reference,True,3,commit_ref
+GHSA-837x-xww6-7jqm,added,absent,review,False,1,tag_diff
+GHSA-838r-hvwh-24h8,added,absent,lower_score,True,1,tag_log
+GHSA-83c4-ffjp-mxp9,added,endpoint,,False,3,commit_ref log_grep
+GHSA-83f7-v6px-pp3h,added,absent,review,False,2,tag_diff
+GHSA-83m2-9g78-rrj4,added,absent,review,False,1,tag_diff
+GHSA-83m8-7hj8-ff5w,added,absent,selected_reference,False,1,pr
+GHSA-83q5-whqp-r8jr,added,endpoint,,False,3,commit_ref
+GHSA-83qj-6fr2-vhqg,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-83qx-288m-72w4,added,absent,review,False,1,tag_diff
+GHSA-83r3-c79w-f6wc,added,unresolved,,False,2,commit_ref tag_log
+GHSA-83r6-96m8-r52p,added,absent,review,False,2,tag_log
+GHSA-83w4-x5w9-hf4h,added,endpoint,,False,1,commit_ref
+GHSA-83x4-9cwr-5487,added,endpoint,,False,1,tag_log
+GHSA-83x9-vc3c-hghc,added,absent,review,False,1,tag_log
+GHSA-845h-985r-jrqh,added,endpoint,,False,4,commit_ref tag_log
+GHSA-8486-h39x-cx2f,added,absent,review,False,1,tag_log
+GHSA-8489-44mv-ggj8,added,endpoint,,False,3,commit_ref
+GHSA-84cm-vjwm-m979,added,endpoint,,False,4,commit_ref log_grep
+GHSA-84h6-jf8x-ff2j,added,endpoint,,False,1,commit_ref
+GHSA-84h7-rjj3-6jx4,added,endpoint,,False,2,commit_ref tag_log
+GHSA-84m3-f99p-cqx5,added,endpoint,,False,1,commit_ref
+GHSA-84p2-vf58-xhxv,added,endpoint,,False,1,commit_ref
+GHSA-84p4-7mxc-7phj,added,endpoint,,False,1,commit_ref
+GHSA-84pp-qr92-95c9,added,endpoint,,False,1,commit_ref
+GHSA-84wg-rgp8-2hg4,added,absent,review,False,1,tag_log
+GHSA-8525-52vg-jv6v,original,absent,review,False,1,tag_diff
+GHSA-8536-jvj9-v78f,added,absent,selected_reference,False,2,commit_ref
+GHSA-8572-5jrg-mx52,added,absent,lower_score,True,1,tag_diff
+GHSA-857v-xvh8-7hjc,added,endpoint,,False,2,commit_ref
+GHSA-8596-2jgr-ppj7,added,absent,review,False,1,tag_log
+GHSA-859x-p6jp-rc2w,added,endpoint,,False,3,commit_ref log_grep
+GHSA-85cw-hj65-qqv9,added,endpoint,,False,2,commit_ref tag_log
+GHSA-85g9-8j9g-p486,added,absent,review,False,1,tag_diff
+GHSA-85h6-5m3v-gx37,added,endpoint,,False,2,commit_ref log_grep
+GHSA-85hw-w436-c725,added,interior,,False,1,commit_ref
+GHSA-85p4-q357-72h9,added,endpoint,,False,1,commit_ref
+GHSA-85qj-f5wg-rwp9,added,endpoint,,False,1,commit_ref
+GHSA-85rg-p3fr-xc2f,added,endpoint,,False,1,commit_ref
+GHSA-85rq-hp8x-ghjq,added,endpoint,,False,2,commit_ref log_grep
+GHSA-85rw-g4f4-jprr,added,endpoint,,False,1,commit_ref
+GHSA-85v8-vx4w-q684,added,absent,review,False,1,tag_diff
+GHSA-85wq-pqhp-hmq6,added,interior,,False,2,tag_diff
+GHSA-85xx-xhjm-rhrw,added,endpoint,,False,2,commit_ref
+GHSA-864v-5q2g-fr64,added,endpoint,,False,1,commit_ref
+GHSA-864v-6qj7-62qj,added,absent,review,False,1,tag_diff
+GHSA-864w-r5qj-h6fj,added,absent,review,False,1,tag_diff
+GHSA-8674-26jc-wh98,added,absent,review,False,1,tag_log
+GHSA-867q-77cc-98mv,added,endpoint,,False,1,pr
+GHSA-8692-g6g9-gm5p,added,endpoint,,False,2,commit_ref log_grep
+GHSA-8699-m855-cwqf,added,endpoint,,False,2,log_grep
+GHSA-869h-qhfx-w939,added,absent,review,False,1,tag_log
+GHSA-869j-5855-hjpm,added,absent,selected_reference,False,2,commit_ref
+GHSA-86fh-j58m-7pf5,added,absent,review,False,2,tag_diff
+GHSA-86jx-wr74-xr74,added,endpoint,,False,2,commit_ref tag_log
+GHSA-86p9-x5pw-94qx,added,endpoint,,False,1,commit_ref
+GHSA-86pw-4rqp-6x7v,added,absent,selected_reference,False,1,pr
+GHSA-86qr-9vqc-pgc6,added,endpoint,,False,5,commit_ref tag_log
+GHSA-86vm-8m4p-6263,added,absent,review,False,1,log_grep
+GHSA-86vq-8qhc-5rqw,added,unresolved,,False,1,tag_diff
+GHSA-86wm-rrjm-8wh8,added,endpoint,,False,1,tag_diff
+GHSA-86wq-234q-r6wg,added,absent,review,False,2,tag_log
+GHSA-872g-2h8h-362q,added,endpoint,,False,1,commit_ref
+GHSA-874r-46c6-7p4r,added,endpoint,,False,1,commit_ref
+GHSA-876g-49r6-33qj,added,endpoint,,False,1,commit_ref
+GHSA-876j-4q73-7f56,added,absent,review,False,1,tag_log
+GHSA-878w-7gxp-mc63,added,endpoint,,False,1,tag_log
+GHSA-87cf-j763-vvh8,original,endpoint,,False,2,commit_ref log_grep
+GHSA-87hf-473v-8h9c,added,absent,selected_reference,False,1,commit_ref
+GHSA-87hx-q65g-r35x,added,absent,review,False,1,tag_log
+GHSA-87p2-cvhq-q4mv,original,absent,review,False,1,tag_log
+GHSA-87pj-9q82-m9qh,added,endpoint,,False,1,commit_ref
+GHSA-87qx-g5wg-mwmj,added,endpoint,,False,2,commit_ref
+GHSA-87rh-wc85-xqvc,original,absent,lower_score,True,1,tag_log
+GHSA-87vg-5pgx-pggh,added,endpoint,,False,1,commit_ref
+GHSA-87x7-pwrx-jch7,original,absent,review,False,1,tag_diff
+GHSA-882r-r8fw-p538,original,absent,review,False,1,tag_log
+GHSA-883x-6fch-6wjx,added,endpoint,,False,1,commit_ref
+GHSA-884c-9wwh-9p6v,added,endpoint,,False,1,commit_ref
+GHSA-8859-v9jp-cphf,added,absent,lower_score,True,1,log_grep
+GHSA-8886-8v27-85j8,added,absent,review,False,1,tag_diff
+GHSA-889j-63jv-qhr8,added,unresolved,,False,1,log_grep
+GHSA-88cc-g835-76rp,original,endpoint,,False,1,commit_ref
+GHSA-88fw-v6x4-3f58,added,endpoint,,False,2,commit_ref
+GHSA-88g3-pv3w-5wmr,added,endpoint,,False,1,commit_ref
+GHSA-88h5-34xw-2q56,added,endpoint,,False,1,commit_ref
+GHSA-88m4-h43f-wx84,added,endpoint,,False,1,commit_ref
+GHSA-88qj-3q6h-8m5q,added,endpoint,,False,1,commit_ref
+GHSA-88wc-fcj9-q3r9,added,absent,selected_reference,False,1,pr
+GHSA-893r-jr58-3hxr,added,endpoint,,False,1,commit_ref
+GHSA-894w-w643-qvxv,added,endpoint,,False,1,commit_ref
+GHSA-895m-ww55-59vw,added,absent,review,False,2,tag_diff
+GHSA-895x-rfqp-jh5c,added,unresolved,,False,1,pr
+GHSA-897x-xvj8-42rq,added,absent,selected_reference,False,1,pr
+GHSA-898j-5cc8-cmf5,added,absent,selected_reference,False,4,commit_ref
+GHSA-89gc-6cw6-4vch,added,endpoint,,False,1,commit_ref
+GHSA-89gw-cffj-mqg9,added,absent,review,False,2,tag_diff
+GHSA-89m4-43j5-vhhx,added,endpoint,,False,1,commit_ref
+GHSA-89qr-369f-5m5x,original,endpoint,,False,2,commit_ref tag_log
+GHSA-89r3-rcpj-h7w6,added,unresolved,,False,1,commit_ref
+GHSA-89vc-7frq-2rfj,added,interior,,False,1,commit_ref
+GHSA-8c26-xm99-53w7,added,endpoint,,False,1,commit_ref
+GHSA-8c3x-hq82-gjcm,added,endpoint,,False,1,commit_ref
+GHSA-8c42-7qj2-3j46,added,absent,selected_reference,False,2,pr
+GHSA-8c4j-34r4-xr8g,added,endpoint,,False,2,commit_ref tag_log
+GHSA-8c52-x9w7-vc95,added,absent,review,False,1,tag_log
+GHSA-8c6j-ffmf-q6vm,original,unresolved,,False,2,commit_ref tag_log
+GHSA-8c82-9rgp-4qvr,original,absent,review,False,1,log_grep
+GHSA-8cfx-wx3q-mh5q,added,absent,selected_reference,False,1,commit_ref
+GHSA-8cmm-qj8g-fcp6,added,endpoint,,False,2,commit_ref
+GHSA-8cr3-vpxx-92cx,added,absent,review,False,1,log_grep
+GHSA-8crr-xf35-5f5p,added,endpoint,,False,1,commit_ref
+GHSA-8cvq-3jjp-ph9p,original,absent,review,False,1,tag_log
+GHSA-8cw6-4r32-6r3h,added,absent,review,False,3,log_grep
+GHSA-8cw6-5qvp-q3wj,added,absent,review,False,3,tag_log
+GHSA-8cxw-wvhc-p4x4,added,endpoint,,False,1,commit_ref
+GHSA-8f39-v287-78jf,added,absent,review,False,1,tag_log
+GHSA-8f3q-3jmv-7prw,added,endpoint,,False,1,commit_ref
+GHSA-8f6x-v685-g2xc,added,endpoint,,False,2,commit_ref tag_log
+GHSA-8ffc-79xg-29w8,added,absent,review,False,3,log_grep tag_diff
+GHSA-8fm4-r23p-v68v,added,endpoint,,False,1,commit_ref
+GHSA-8fp4-rp6c-5gcv,added,endpoint,,False,1,commit_ref
+GHSA-8fx9-5hx8-crhm,added,absent,selected_reference,True,2,commit_ref
+GHSA-8g2j-rhfh-hq3r,original,endpoint,,False,1,commit_ref
+GHSA-8g6v-g8qc-5w7j,added,endpoint,,False,1,commit_ref
+GHSA-8g9c-c9cm-9c56,added,interior,,False,4,commit_ref log_grep
+GHSA-8g9r-9wjw-37j4,added,endpoint,,False,3,commit_ref log_grep
+GHSA-8gc7-whph-rx5q,added,endpoint,,False,1,commit_ref
+GHSA-8gf7-w3cp-gfh3,added,unresolved,,False,1,tag_log
+GHSA-8ggj-j522-h5qf,added,endpoint,,False,1,commit_ref
+GHSA-8gqf-26xw-x3gx,added,endpoint,,False,1,commit_ref
+GHSA-8gqp-hr9g-pg62,added,endpoint,,False,1,commit_ref
+GHSA-8grg-q944-cch5,added,endpoint,,False,4,commit_ref
+GHSA-8gw6-w5rw-4g5c,added,absent,review,False,1,tag_diff
+GHSA-8gwc-x7mg-7p7p,added,endpoint,,False,3,commit_ref log_grep
+GHSA-8h2m-54wh-gwj3,added,absent,review,False,1,log_grep
+GHSA-8h2q-qm9x-55jc,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-8h4c-x2wg-6xp8,added,endpoint,,False,1,commit_ref
+GHSA-8h4x-xvjp-vf99,added,endpoint,,False,3,commit_ref tag_log
+GHSA-8h53-fjgg-g42g,added,endpoint,,False,1,commit_ref
+GHSA-8h56-v53h-5hhj,added,absent,review,False,1,tag_diff
+GHSA-8h6p-jvhf-9hcr,added,endpoint,,False,3,commit_ref
+GHSA-8h77-3xwr-hqhh,added,endpoint,,False,1,commit_ref
+GHSA-8h89-34w2-jpfm,added,endpoint,,False,3,commit_ref log_grep
+GHSA-8hc5-rmgf-qx6p,added,endpoint,,False,1,commit_ref
+GHSA-8hc6-w44m-wfxf,original,absent,review,False,1,tag_log
+GHSA-8hfc-fq58-r658,added,absent,review,False,2,tag_diff tag_log
+GHSA-8hh2-rxm8-7fj8,added,endpoint,,False,1,commit_ref
+GHSA-8hjv-92q9-g4xj,added,unresolved,,False,1,tag_log
+GHSA-8hmv-92wm-39ch,added,endpoint,,False,2,commit_ref log_grep
+GHSA-8hv7-4vfc-w8pg,added,endpoint,,False,1,commit_ref
+GHSA-8hw3-ghwv-crfh,added,unresolved,,False,2,tag_diff
+GHSA-8hwr-589g-xpj2,added,endpoint,,False,1,commit_ref
+GHSA-8j39-fgfp-vxh8,added,absent,review,False,1,tag_log
+GHSA-8j3m-j6x6-cp5v,added,unresolved,,False,1,tag_log
+GHSA-8j3x-w35r-rw4r,added,absent,review,False,1,log_grep
+GHSA-8j5r-9687-88w5,added,absent,review,False,1,tag_diff
+GHSA-8jfx-h6q2-v4g3,added,endpoint,,False,1,commit_ref
+GHSA-8jpr-ff92-hpf9,added,endpoint,,False,1,commit_ref
+GHSA-8jpx-m2wh-2v34,added,endpoint,,False,2,commit_ref
+GHSA-8jrh-7jg8-fvmv,added,endpoint,,False,7,commit_ref pr
+GHSA-8jrj-525p-826v,added,absent,review,False,1,tag_log
+GHSA-8jx9-7j5m-79x4,added,absent,review,False,1,tag_log
+GHSA-8m5h-hrqm-pxm2,added,endpoint,,False,1,commit_ref
+GHSA-8mc5-53m5-3qj2,added,endpoint,,False,3,commit_ref
+GHSA-8mgf-rgg5-w38q,added,endpoint,,False,1,commit_ref
+GHSA-8mmh-h4jh-2g34,added,absent,lower_score,True,1,tag_log
+GHSA-8mp9-w7gr-pvj3,added,endpoint,,False,1,commit_ref
+GHSA-8mpp-f3f7-xc28,added,endpoint,,False,1,commit_ref
+GHSA-8mr5-h28g-36qx,added,absent,selected_reference,True,1,tag_log
+GHSA-8p36-q63g-68qh,added,endpoint,,False,1,commit_ref
+GHSA-8p3c-m625-wh83,added,endpoint,,False,1,commit_ref
+GHSA-8p4m-62gp-33j4,added,absent,review,False,1,log_grep
+GHSA-8p4x-fq8v-xhv4,added,endpoint,,False,1,commit_ref
+GHSA-8p83-68cw-943f,added,absent,review,False,1,tag_diff
+GHSA-8p8g-f9vg-r7xr,added,endpoint,,False,1,commit_ref
+GHSA-8pjw-fff6-3mjv,original,absent,review,False,1,log_grep
+GHSA-8pqx-3rxx-f5pm,added,endpoint,,False,1,commit_ref
+GHSA-8prc-58j4-m55q,added,endpoint,,False,1,commit_ref
+GHSA-8pv9-qh96-9hc6,added,endpoint,,False,3,commit_ref
+GHSA-8pxv-x6jq-5vw9,added,endpoint,,False,1,commit_ref
+GHSA-8q69-pw39-hpqh,added,absent,review,False,2,tag_diff tag_log
+GHSA-8q6r-5hc6-hrr8,added,absent,lower_score,True,1,tag_log
+GHSA-8q89-pwhh-7wfq,added,endpoint,,False,1,commit_ref
+GHSA-8q9q-r9v2-644m,added,endpoint,,False,4,commit_ref log_grep
+GHSA-8qh4-fghr-6fxg,added,endpoint,,False,1,commit_ref
+GHSA-8qjw-9xgm-c9ff,added,endpoint,,False,2,commit_ref log_grep
+GHSA-8qpf-fv36-h4r8,added,endpoint,,False,1,commit_ref
+GHSA-8qq4-8jvq-mfw4,added,absent,lower_score,True,1,tag_log
+GHSA-8qr4-27mh-hqfr,added,endpoint,,False,1,commit_ref
+GHSA-8qv4-773j-c979,added,endpoint,,False,2,commit_ref log_grep
+GHSA-8qv5-68g4-248j,added,endpoint,,False,1,tag_log
+GHSA-8qxg-mff5-j3wc,added,endpoint,,False,2,commit_ref
+GHSA-8qxp-g8jv-p37x,added,absent,lower_score,True,1,log_grep
+GHSA-8r28-r8cp-g6cp,added,absent,selected_reference,False,2,commit_ref
+GHSA-8r2h-xh92-gq57,added,absent,review,False,2,tag_log
+GHSA-8r8j-gfhg-fw38,added,endpoint,,False,2,commit_ref tag_log
+GHSA-8r93-59cf-358f,added,endpoint,,False,1,commit_ref
+GHSA-8rc4-3jc3-83pm,added,absent,lower_score,True,1,tag_log
+GHSA-8rcq-p4gh-vmj8,added,unresolved,,False,2,tag_diff tag_log
+GHSA-8rf5-92jh-3vc9,added,unresolved,,False,2,compare tag_log
+GHSA-8rhc-48pp-52gr,added,endpoint,,False,4,commit_ref
+GHSA-8rjh-3mhm-966q,added,endpoint,,False,1,pr
+GHSA-8rmh-55h4-93h5,added,endpoint,,False,2,commit_ref
+GHSA-8rmm-gm28-pj8q,added,absent,review,False,2,tag_log
+GHSA-8rmv-98m4-g5c6,added,absent,review,False,1,tag_diff
+GHSA-8rr6-2qw5-pc7r,added,endpoint,,False,1,commit_ref
+GHSA-8v26-3p83-mf2g,added,endpoint,,False,1,commit_ref
+GHSA-8v5q-rhf3-jphm,added,endpoint,,False,1,commit_ref
+GHSA-8v72-qr3h-c6rv,added,endpoint,,False,1,commit_ref
+GHSA-8v8j-3hxp-93wr,added,absent,review,False,1,tag_log
+GHSA-8v97-gv3g-32rf,added,absent,selected_reference,False,2,commit_ref
+GHSA-8vcg-v7g4-3vr7,added,endpoint,,False,2,commit_ref log_grep
+GHSA-8vf3-4w62-m3pq,added,endpoint,,False,1,commit_ref
+GHSA-8vfc-fcr2-47pj,added,endpoint,,False,8,commit_ref log_grep
+GHSA-8vfm-4388-6rpc,added,absent,selected_reference,True,3,commit_ref
+GHSA-8vfw-v2jv-9hwc,added,absent,review,False,2,tag_log
+GHSA-8vg7-gh73-866v,added,endpoint,,False,1,commit_ref
+GHSA-8vh8-vc28-m2hf,added,unresolved,,False,1,tag_log
+GHSA-8vhq-qq4p-grq3,added,endpoint,,False,1,commit_ref
+GHSA-8vj9-5v5q-fhch,added,endpoint,,False,3,commit_ref
+GHSA-8vm2-c32j-mvfr,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-8vmx-qmch-mpqg,added,endpoint,,False,3,log_grep tag_log
+GHSA-8vvh-crqv-jm64,added,endpoint,,False,3,log_grep
+GHSA-8vvp-525h-cxf9,added,absent,review,False,4,tag_diff
+GHSA-8w26-6f25-cm9x,added,endpoint,,False,1,commit_ref
+GHSA-8w5h-q76f-7mc7,added,endpoint,,False,4,commit_ref
+GHSA-8w86-m9h8-hvqg,added,absent,selected_reference,False,1,commit_ref
+GHSA-8wch-9gcg-v2pr,added,endpoint,,False,3,commit_ref log_grep
+GHSA-8wcw-cw2f-h4g2,original,endpoint,,False,2,commit_ref log_grep
+GHSA-8wf8-frjg-xv74,original,absent,review,False,2,log_grep
+GHSA-8wgf-3mrj-73x7,added,absent,review,False,1,tag_log
+GHSA-8wh2-6qhj-h7j9,added,absent,review,False,1,tag_log
+GHSA-8wm5-8h9c-47pc,added,endpoint,,False,6,commit_ref log_grep
+GHSA-8wm6-6fqh-phmc,added,absent,review,False,2,tag_log
+GHSA-8wv5-x4w7-5gww,added,absent,review,False,1,tag_diff
+GHSA-8wx2-9q48-vm9r,added,endpoint,,False,4,commit_ref tag_log
+GHSA-8x8p-mfwv-9fjw,added,absent,review,False,1,tag_log
+GHSA-8xfc-gm6g-vgpv,added,endpoint,,False,2,commit_ref
+GHSA-8xg4-xq2v-v6j7,added,endpoint,,False,2,commit_ref log_grep
+GHSA-8xhr-x3v8-rghj,added,endpoint,,False,2,commit_ref log_grep
+GHSA-8xj2-47xw-q78c,original,absent,review,False,1,tag_diff
+GHSA-8xjq-pr36-ccgf,added,endpoint,,False,2,commit_ref
+GHSA-8xpj-9j9g-fc9r,added,endpoint,,False,1,pr
+GHSA-8xq7-7hcx-8p8g,added,endpoint,,False,2,commit_ref
+GHSA-8xr3-54w2-8xjp,added,endpoint,,False,1,commit_ref
+GHSA-8xwj-2wgh-gprh,added,endpoint,,False,2,commit_ref log_grep
+GHSA-922h-8q8g-w7fx,original,absent,review,False,1,log_grep
+GHSA-923w-9p3x-hmgw,added,endpoint,,False,1,commit_ref
+GHSA-925r-r6rp-2jj7,added,endpoint,,False,1,commit_ref
+GHSA-9272-wg2r-7xmx,added,endpoint,,False,2,commit_ref
+GHSA-9279-7hph-r3xw,added,absent,review,False,1,log_grep
+GHSA-9284-fjc3-fmmj,original,endpoint,,False,1,commit_ref
+GHSA-9284-j4c9-779q,added,endpoint,,False,10,commit_ref tag_diff
+GHSA-9299-c6m4-mjhc,added,endpoint,,False,1,commit_ref
+GHSA-929w-q433-4h9x,added,endpoint,,False,2,commit_ref log_grep
+GHSA-92cc-952p-v8rh,added,endpoint,,False,3,commit_ref log_grep
+GHSA-92j2-5r7p-6hjw,added,endpoint,,False,5,commit_ref log_grep
+GHSA-92m7-4fpw-2wxm,added,endpoint,,False,2,commit_ref
+GHSA-92mr-4w2q-4578,added,endpoint,,False,1,commit_ref
+GHSA-92pg-8g57-hqpx,added,endpoint,,False,4,commit_ref log_grep
+GHSA-92qf-fcph-v5wr,added,absent,selected_reference,False,2,commit_ref
+GHSA-92r3-p8c2-3fpx,added,endpoint,,False,2,commit_ref
+GHSA-92rv-mvmj-47qh,added,endpoint,,False,1,commit_ref
+GHSA-92wj-x78c-m4fx,added,endpoint,,False,2,commit_ref
+GHSA-92wp-r7hm-42g7,added,endpoint,,False,2,commit_ref
+GHSA-932v-x9x2-vq29,added,endpoint,,False,1,commit_ref
+GHSA-9339-86wc-4qgf,added,endpoint,,False,1,commit_ref
+GHSA-933f-rg6j-f46p,added,endpoint,,False,3,commit_ref log_grep
+GHSA-933g-v89r-x8pf,added,absent,review,False,1,tag_log
+GHSA-933x-5g7r-773q,added,absent,review,False,1,log_grep
+GHSA-9342-92gg-6v29,added,endpoint,,False,3,commit_ref pr tag_log
+GHSA-9347-9w64-q5wp,added,endpoint,,False,1,commit_ref
+GHSA-936v-cg49-m2g5,added,endpoint,,False,1,commit_ref
+GHSA-93fv-4pm9-xp28,added,endpoint,,False,1,commit_ref
+GHSA-93g4-3phc-g4xw,added,absent,lower_score,True,1,tag_log
+GHSA-93g4-m6xv-cmvr,added,absent,review,False,2,tag_log
+GHSA-93g8-qqv3-mrx8,added,absent,review,False,3,tag_diff
+GHSA-93gh-jgjj-r929,added,endpoint,,False,2,commit_ref log_grep
+GHSA-93j5-89vc-pph4,added,endpoint,,False,2,commit_ref
+GHSA-93jq-624g-4p9p,added,endpoint,,False,2,commit_ref log_grep
+GHSA-93mx-2vf9-28c4,added,endpoint,,False,1,commit_ref
+GHSA-93qh-vwrm-c5pw,added,endpoint,,False,2,commit_ref log_grep
+GHSA-93qr-h8pr-4593,added,endpoint,,False,1,commit_ref
+GHSA-93wv-jw9v-4972,added,endpoint,,False,2,commit_ref log_grep
+GHSA-9427-7f65-88c8,added,endpoint,,False,1,commit_ref
+GHSA-9437-39hj-3c93,added,endpoint,,False,2,commit_ref
+GHSA-9442-gm4v-r222,added,endpoint,,False,2,commit_ref
+GHSA-9448-c9wq-jg9v,added,interior,,False,1,log_grep
+GHSA-945q-ch46-pchg,added,endpoint,,False,1,commit_ref
+GHSA-94cc-xjxr-pwvf,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-94g8-xv23-7656,added,endpoint,,False,4,commit_ref tag_diff tag_log
+GHSA-94jh-j374-9r3j,added,endpoint,,False,3,commit_ref log_grep
+GHSA-94pf-92hw-2hjc,added,endpoint,,False,2,commit_ref log_grep
+GHSA-94qw-r73x-j7hg,added,endpoint,,False,1,commit_ref
+GHSA-94rj-c4jj-v476,added,absent,review,False,1,tag_log
+GHSA-94rr-4jr5-9h2p,added,absent,review,False,1,log_grep
+GHSA-94w5-rf69-2h6c,added,endpoint,,False,1,commit_ref
+GHSA-9536-m86r-q297,added,endpoint,,False,1,commit_ref
+GHSA-954f-xw44-56r2,added,endpoint,,False,2,commit_ref log_grep
+GHSA-957g-f97v-vppc,added,endpoint,,False,2,commit_ref
+GHSA-95cm-88f5-f2c7,added,endpoint,,False,2,commit_ref
+GHSA-95h4-w6j8-2rp8,added,absent,review,False,3,log_grep tag_log
+GHSA-95jq-24cr-pgrq,added,endpoint,,False,1,commit_ref
+GHSA-95jq-rwvf-vjx4,added,endpoint,,False,3,commit_ref
+GHSA-95q3-pppp-r683,added,absent,review,False,2,tag_diff
+GHSA-95rf-557x-44g5,added,unresolved,,False,2,log_grep
+GHSA-95w5-q9vp-5vrm,added,absent,lower_score,True,2,tag_diff
+GHSA-9623-mqmm-5rcf,added,endpoint,,False,2,commit_ref
+GHSA-962q-84v8-hxhj,added,absent,review,False,1,tag_log
+GHSA-962x-ccwf-8x6p,added,absent,selected_reference,False,2,commit_ref
+GHSA-9654-pr4f-gh6m,added,absent,review,False,1,tag_diff
+GHSA-965r-9cg9-g42p,added,endpoint,,False,1,commit_ref
+GHSA-966r-962g-2jq5,added,unresolved,,False,1,tag_diff
+GHSA-9676-rh83-cr86,added,endpoint,,False,1,commit_ref
+GHSA-9678-5f6f-wp3f,added,endpoint,,False,1,commit_ref
+GHSA-9695-w6h2-jpv9,added,endpoint,,False,1,commit_ref
+GHSA-96jw-3xw4-mq9p,original,endpoint,,False,1,commit_ref
+GHSA-96v5-c2h5-56hm,added,endpoint,,False,4,commit_ref log_grep
+GHSA-96vh-4rfp-c42c,added,endpoint,,False,1,commit_ref
+GHSA-9737-qmgc-hfr9,added,endpoint,,False,2,commit_ref log_grep
+GHSA-973x-65j7-xcf4,added,endpoint,,False,1,commit_ref
+GHSA-9768-hprv-crj5,added,absent,review,False,2,log_grep
+GHSA-9785-w233-x6hv,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-97cq-f4jm-mv8h,added,endpoint,,False,2,commit_ref
+GHSA-97g8-xfvw-q4hg,added,absent,lower_score,True,1,tag_log
+GHSA-97gm-mcv6-cphm,added,endpoint,,False,1,commit_ref
+GHSA-97hp-6q9g-5cw2,added,endpoint,,False,1,commit_ref
+GHSA-97jg-43c9-q6pf,added,absent,review,False,3,log_grep
+GHSA-97mg-9jhf-r7rm,original,absent,lower_score,True,1,log_grep
+GHSA-97wp-63wq-hfwh,added,endpoint,,False,1,commit_ref
+GHSA-97xg-phpr-rg8q,original,endpoint,,False,1,pr
+GHSA-9849-p7jc-9rmv,added,endpoint,,False,1,commit_ref
+GHSA-9875-cw22-f7cx,added,endpoint,,False,4,commit_ref log_grep
+GHSA-987p-r3jc-8c8v,added,endpoint,,False,3,commit_ref log_grep
+GHSA-9895-g6x5-xwcp,added,absent,review,False,2,tag_diff tag_log
+GHSA-98fp-r22g-wpj7,added,absent,review,False,1,tag_diff
+GHSA-98g7-rxmf-rrxm,added,endpoint,,False,1,commit_ref
+GHSA-98gq-6hxg-52r6,added,endpoint,,False,2,commit_ref log_grep
+GHSA-98hq-4wmw-98w9,added,absent,review,False,1,log_grep
+GHSA-98m4-m2c3-qxgq,added,endpoint,,False,2,commit_ref log_grep
+GHSA-98p6-6428-77v7,added,endpoint,,False,1,commit_ref
+GHSA-98q5-5qh2-7w75,added,absent,review,False,1,tag_log
+GHSA-98qh-xjc8-98pq,added,absent,review,False,1,log_grep
+GHSA-98v7-xxxv-hcrh,added,absent,selected_reference,False,1,pr
+GHSA-9953-fmrw-v4vm,added,absent,lower_score,True,1,tag_log
+GHSA-9959-6p3m-wxpc,added,endpoint,,False,1,commit_ref
+GHSA-995c-6rp3-4m4x,added,absent,review,False,2,tag_log
+GHSA-9963-gmh8-vvm6,added,endpoint,,False,1,commit_ref
+GHSA-9986-w5h5-vw59,original,absent,review,False,1,log_grep
+GHSA-998j-j6v9-5846,added,endpoint,,False,3,commit_ref log_grep
+GHSA-998m-f2x3-jjq4,added,unresolved,,False,2,log_grep
+GHSA-998r-j9rx-qm8m,added,endpoint,,False,1,commit_ref
+GHSA-9998-894r-fwvr,added,endpoint,,False,1,commit_ref
+GHSA-99hj-ppg3-2xwc,added,absent,selected_reference,False,1,commit_ref
+GHSA-99jc-v8pq-6qm4,added,absent,lower_score,True,1,tag_log
+GHSA-99pc-69q9-jxf2,added,absent,review,False,2,tag_log
+GHSA-99px-7724-484v,added,absent,lower_score,True,1,tag_log
+GHSA-99qr-9cc9-fv2x,added,endpoint,,False,1,commit_ref
+GHSA-99qx-5qqr-4j95,added,absent,review,False,2,tag_log
+GHSA-99rf-92v6-cwx4,added,absent,selected_reference,False,2,svn
+GHSA-99v3-9x35-c5vf,added,absent,review,False,2,tag_log
+GHSA-99wh-973f-779p,added,endpoint,,False,1,commit_ref
+GHSA-9c24-43p5-fv82,added,absent,review,False,1,tag_diff
+GHSA-9c2p-99pg-c4j9,original,absent,review,False,1,tag_log
+GHSA-9c8w-jrw3-q2c3,added,endpoint,,False,1,pr
+GHSA-9cfq-v2hm-c3xr,added,endpoint,,False,1,commit_ref
+GHSA-9chv-3w6c-jq9w,added,unresolved,,False,1,pr
+GHSA-9cjv-93g7-c6mv,added,endpoint,,False,1,commit_ref
+GHSA-9cmq-m9j5-mvww,added,endpoint,,False,1,commit_ref
+GHSA-9cqh-5x6g-wgm9,added,endpoint,,False,1,commit_ref
+GHSA-9cqm-5wf7-wcj7,original,endpoint,,False,4,commit_ref log_grep
+GHSA-9cvr-8xq4-2m73,added,endpoint,,False,4,commit_ref log_grep
+GHSA-9f37-ggxm-h6wx,added,endpoint,,False,1,commit_ref
+GHSA-9f52-rjqv-25qv,added,absent,review,False,2,tag_diff
+GHSA-9f57-9rhg-4hvm,added,endpoint,,False,1,commit_ref
+GHSA-9f5g-rgcr-8grw,added,absent,lower_score,True,1,tag_diff
+GHSA-9fc5-q25c-r2wr,added,endpoint,,False,3,commit_ref log_grep tag_diff
+GHSA-9fc7-rhq3-wm7x,added,endpoint,,False,6,commit_ref log_grep tag_log
+GHSA-9fcg-wrp8-qhr4,added,absent,review,False,2,tag_diff
+GHSA-9frw-wmvq-5rrc,added,endpoint,,False,4,commit_ref
+GHSA-9fw2-h3hf-293r,added,absent,review,False,2,tag_log
+GHSA-9fxm-vc8v-hj55,added,endpoint,,False,2,commit_ref
+GHSA-9g2j-5685-h44h,added,unresolved,,False,2,commit_ref tag_diff
+GHSA-9g4m-ffx6-c29g,added,endpoint,,False,2,commit_ref log_grep
+GHSA-9g8w-pjpr-prr4,added,absent,review,False,1,tag_diff
+GHSA-9g98-5mj6-f9mv,original,endpoint,,False,1,commit_ref
+GHSA-9gcm-f4x3-8jpw,added,endpoint,,False,5,commit_ref
+GHSA-9ggm-7897-x4mg,added,endpoint,,False,10,commit_ref log_grep tag_diff
+GHSA-9ggw-87m9-9gfc,added,absent,review,False,2,tag_diff
+GHSA-9ggw-h9mf-4jh7,added,endpoint,,False,1,commit_ref
+GHSA-9gj3-hwp5-pmwc,added,endpoint,,False,1,tag_diff
+GHSA-9gp4-qrff-c648,added,endpoint,,False,1,commit_ref
+GHSA-9gp8-6cg8-7h34,added,endpoint,,False,1,commit_ref
+GHSA-9gph-22xh-8x98,added,endpoint,,False,2,commit_ref tag_log
+GHSA-9gr7-gh74-qg9x,added,unresolved,,False,1,tag_diff
+GHSA-9grj-j43m-mjqr,added,endpoint,,False,3,commit_ref log_grep
+GHSA-9gwx-9cwp-5c2m,added,endpoint,,False,1,commit_ref
+GHSA-9h7f-5hc8-cj5f,added,endpoint,,False,1,commit_ref
+GHSA-9h85-v6xf-h26q,added,endpoint,,False,1,commit_ref
+GHSA-9h9c-f287-c6vp,added,absent,selected_reference,True,3,commit_ref
+GHSA-9h9v-rfh6-jf3w,added,absent,review,False,1,tag_log
+GHSA-9hg2-395j-83rm,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-9hg5-7hwc-v434,added,endpoint,,False,1,commit_ref
+GHSA-9hg7-xmf8-jxf9,added,endpoint,,False,1,commit_ref
+GHSA-9hhc-cc6c-99hh,added,endpoint,,False,2,commit_ref
+GHSA-9hhc-pj4w-w5rv,added,endpoint,,False,1,commit_ref
+GHSA-9hjv-9h75-xmpp,added,endpoint,,False,3,commit_ref
+GHSA-9hpq-528p-48j3,added,endpoint,,False,1,commit_ref
+GHSA-9hqh-fmhg-vq2j,added,endpoint,,False,3,log_grep
+GHSA-9hr3-j9mc-xmq2,original,endpoint,,False,1,commit_ref
+GHSA-9hr6-5x6g-gg5g,added,absent,review,False,2,tag_log
+GHSA-9hvf-pfq3-7pp6,added,endpoint,,False,3,commit_ref log_grep
+GHSA-9hx8-2mrv-r674,added,endpoint,,False,1,commit_ref
+GHSA-9j36-3cp4-rh4j,added,endpoint,,False,4,commit_ref log_grep
+GHSA-9j5h-q8xc-hppq,added,endpoint,,False,2,commit_ref
+GHSA-9j65-3f2q-8q2r,original,endpoint,,False,1,commit_ref
+GHSA-9jcv-v4jp-w3cq,added,endpoint,,False,1,commit_ref
+GHSA-9jg3-g3wh-w9pj,added,endpoint,,False,2,commit_ref
+GHSA-9jg9-6wm2-x7p5,added,endpoint,,False,2,commit_ref
+GHSA-9jjc-fw8x-fmwx,added,endpoint,,False,2,commit_ref
+GHSA-9jq5-xwqw-q8j3,added,absent,review,False,4,log_grep
+GHSA-9jq9-c2cv-pcrj,added,endpoint,,False,2,commit_ref log_grep
+GHSA-9jrw-8xf7-xqhq,added,absent,review,False,3,log_grep
+GHSA-9jv5-wf44-8vfm,added,endpoint,,False,2,commit_ref log_grep
+GHSA-9jwc-q6j3-8g9g,added,unresolved,,False,2,tag_diff
+GHSA-9jwh-qvg7-gr59,added,absent,lower_score,True,1,tag_log
+GHSA-9m39-3mf3-xwch,added,endpoint,,False,2,commit_ref tag_log
+GHSA-9m3c-qcxr-9x87,added,absent,review,False,2,tag_log
+GHSA-9m3c-xfhf-53mh,added,endpoint,,False,1,commit_ref
+GHSA-9m48-54pj-h248,added,endpoint,,False,2,commit_ref log_grep
+GHSA-9m6f-7xcq-8vf8,added,endpoint,,False,2,commit_ref tag_log
+GHSA-9m7c-m33f-3429,added,endpoint,,False,3,commit_ref log_grep
+GHSA-9m89-8frq-c98c,added,interior,,False,3,commit_ref
+GHSA-9m92-qwpc-qm78,added,absent,review,False,1,tag_log
+GHSA-9mgm-gcq8-86wq,added,endpoint,,False,3,commit_ref log_grep
+GHSA-9mmj-64jh-ph9c,added,absent,review,False,1,tag_log
+GHSA-9mrv-8pvf-hf4m,added,absent,review,False,2,tag_log
+GHSA-9mxf-g3x6-wv74,added,endpoint,,False,1,commit_ref
+GHSA-9p56-p6mw-w8qc,added,endpoint,,False,2,commit_ref log_grep
+GHSA-9p5g-vg43-mj5r,added,endpoint,,False,1,tag_diff
+GHSA-9p5v-6p5f-f28h,added,endpoint,,False,1,commit_ref
+GHSA-9p62-x3c5-hr5p,added,absent,review,False,4,tag_log
+GHSA-9p7x-8c57-4pqv,added,endpoint,,False,3,commit_ref
+GHSA-9p8j-hrgf-jc2g,original,absent,review,False,1,tag_log
+GHSA-9pc2-x9qf-7j2q,added,endpoint,,False,3,commit_ref log_grep
+GHSA-9ph3-v2vh-3qx7,added,endpoint,,False,3,commit_ref pr
+GHSA-9pp4-mx6x-xh36,added,endpoint,,False,1,commit_ref
+GHSA-9pp5-9c7g-4r83,added,endpoint,,False,2,commit_ref
+GHSA-9pwp-9qqc-pr26,added,endpoint,,False,1,commit_ref
+GHSA-9q4x-fr4m-jp86,original,absent,review,False,1,tag_diff
+GHSA-9q69-g5gc-9fgf,added,endpoint,,False,1,pr
+GHSA-9q6v-rxmw-g3gh,added,absent,review,False,2,tag_log
+GHSA-9qcf-c26r-x5rf,added,endpoint,,False,3,commit_ref log_grep
+GHSA-9qf2-26p9-2q2q,added,absent,review,False,1,tag_diff
+GHSA-9qf9-28h9-hqcj,added,endpoint,,False,6,commit_ref log_grep
+GHSA-9qgc-p27w-3hjg,added,unresolved,,False,2,log_grep
+GHSA-9qgf-4fpf-cmh2,added,endpoint,,False,1,commit_ref
+GHSA-9qhq-j4xm-cw48,added,endpoint,,False,1,commit_ref
+GHSA-9qj4-v6r6-3wmx,added,endpoint,,False,5,commit_ref tag_log
+GHSA-9qm4-rh6w-pq5x,added,absent,selected_reference,False,3,pr tag_diff
+GHSA-9qrp-h7fw-42hg,added,endpoint,,False,3,commit_ref log_grep
+GHSA-9qv8-7jfq-73j2,added,interior,,False,2,log_grep
+GHSA-9qvj-rpj8-v5c8,added,absent,selected_reference,False,2,pr
+GHSA-9r24-gp44-h3pm,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-9r7f-rqhw-j8h8,added,absent,review,False,1,tag_log
+GHSA-9r7g-325h-mxrm,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-9r9j-57rf-f6vj,added,endpoint,,False,1,commit_ref
+GHSA-9rfr-pf2x-g4xf,added,absent,selected_reference,False,9,log_grep pr
+GHSA-9rgv-h7x4-qw8g,added,endpoint,,False,2,commit_ref
+GHSA-9rhm-2h4x-jwmx,added,endpoint,,False,2,commit_ref log_grep
+GHSA-9rm7-3qhh-h2mc,added,endpoint,,False,2,commit_ref
+GHSA-9rvw-7mx7-h53x,added,endpoint,,False,1,commit_ref
+GHSA-9rx5-w522-5fh7,added,absent,review,False,1,tag_log
+GHSA-9v3m-8fp8-mj99,added,unresolved,,False,3,tag_diff tag_log
+GHSA-9v5q-2gwq-q9hq,added,endpoint,,False,4,commit_ref log_grep pr
+GHSA-9v66-9239-cqv2,added,endpoint,,False,1,log_grep
+GHSA-9v72-p5p3-9w65,added,absent,lower_score,True,1,tag_log
+GHSA-9v77-j4xv-34gq,added,endpoint,,False,1,commit_ref
+GHSA-9v8g-f9mq-739g,added,absent,lower_score,True,1,vhash
+GHSA-9vc8-qppq-wvxc,added,absent,review,False,1,tag_log
+GHSA-9vfc-p7x6-xxwh,added,endpoint,,False,3,commit_ref
+GHSA-9vfj-5g7h-4p24,added,absent,review,False,1,tag_diff
+GHSA-9vg9-x38g-9hfx,added,endpoint,,False,1,commit_ref
+GHSA-9vgq-w5pv-v77q,added,absent,review,False,1,tag_diff
+GHSA-9vjp-v76f-g363,added,endpoint,,False,2,commit_ref log_grep
+GHSA-9vm7-v8wj-3fqw,added,absent,review,False,1,tag_log
+GHSA-9vmh-whc4-7phg,added,absent,review,False,1,tag_diff
+GHSA-9vrm-747r-668v,added,endpoint,,False,1,commit_ref
+GHSA-9vvp-fxw6-jcxr,added,endpoint,,False,2,commit_ref
+GHSA-9vwc-pc8p-253q,added,endpoint,,False,2,commit_ref tag_log
+GHSA-9vwq-j6gq-w9xh,added,endpoint,,False,1,commit_ref
+GHSA-9vx8-f5c4-862x,added,endpoint,,False,1,commit_ref
+GHSA-9w38-p64v-xpmv,added,unresolved,,False,1,tag_log
+GHSA-9w3m-gqgf-c4p9,original,absent,review,False,1,tag_diff
+GHSA-9w4g-fp9h-3q2v,added,endpoint,,False,2,commit_ref log_grep
+GHSA-9w8w-34vr-65j2,original,endpoint,,False,1,commit_ref
+GHSA-9wcp-79g5-5c3c,added,absent,review,False,1,log_grep
+GHSA-9wcx-326r-7j7w,original,endpoint,,False,1,commit_ref
+GHSA-9wf2-fcgq-vxhq,added,endpoint,,False,5,commit_ref log_grep
+GHSA-9wmf-xf3h-r8pr,added,endpoint,,False,1,commit_ref
+GHSA-9wrr-4r9v-26xc,added,unresolved,,False,1,log_grep
+GHSA-9wxh-jjj5-67cv,added,endpoint,,False,3,commit_ref log_grep
+GHSA-9wxp-w4px-32vh,added,absent,review,False,1,tag_log
+GHSA-9x2h-hvg6-4r5p,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-9x5v-8352-244g,added,endpoint,,False,3,commit_ref log_grep
+GHSA-9x82-rm84-c6x7,added,absent,selected_reference,False,6,pr tag_diff
+GHSA-9x9j-vrhj-v364,added,absent,review,False,2,tag_log
+GHSA-9xc6-c2rm-f27p,added,endpoint,,False,4,commit_ref log_grep
+GHSA-9xcj-c8cr-8c3c,added,unresolved,,False,3,tag_log
+GHSA-9xg9-hh45-xcm6,added,endpoint,,False,1,commit_ref
+GHSA-9xrj-439h-62hg,added,absent,selected_reference,False,2,svn
+GHSA-9xv2-5v5q-p794,added,absent,review,False,3,tag_log
+GHSA-9xwq-72vp-5j3c,added,absent,review,False,1,tag_log
+GHSA-9xww-74xv-gjfp,added,endpoint,,False,1,commit_ref
+GHSA-c24f-2j3g-rg48,added,endpoint,,False,1,commit_ref
+GHSA-c25h-c27q-5qpv,added,endpoint,,False,9,commit_ref log_grep tag_diff
+GHSA-c264-8834-ppj2,added,endpoint,,False,1,commit_ref
+GHSA-c265-37vj-cwcc,added,endpoint,,False,2,commit_ref log_grep
+GHSA-c267-rfvc-mvpm,added,absent,review,False,2,tag_log
+GHSA-c28r-hw5m-5gv3,original,endpoint,,False,1,commit_ref
+GHSA-c29g-q3h3-mwcf,added,absent,review,False,1,tag_log
+GHSA-c2cp-3xj9-97w9,added,absent,review,False,1,tag_log
+GHSA-c2fp-mpmm-cqxv,original,interior,,False,1,commit_ref
+GHSA-c2gf-v879-257j,added,endpoint,,False,2,commit_ref
+GHSA-c2gg-4gq4-jv5j,added,endpoint,,False,3,commit_ref
+GHSA-c2hg-2jj6-h8vh,added,absent,review,False,1,log_grep
+GHSA-c2hw-w9qm-q5r9,added,absent,lower_score,True,1,tag_log
+GHSA-c2j7-66m3-r4ff,added,endpoint,,False,1,commit_ref
+GHSA-c2pj-rr68-pw94,added,endpoint,,False,1,commit_ref
+GHSA-c2q3-4qrh-fm48,added,endpoint,,False,2,commit_ref log_grep
+GHSA-c2rv-hwqm-wjpg,added,endpoint,,False,1,commit_ref
+GHSA-c2rx-5r8w-8xr2,added,absent,review,False,1,tag_log
+GHSA-c2x9-vw5h-39vc,added,absent,review,False,5,tag_diff
+GHSA-c332-w4jm-55wv,added,endpoint,,False,1,pr
+GHSA-c35h-w8hj-mm55,added,absent,review,False,4,tag_diff
+GHSA-c372-x57p-6x7v,added,endpoint,,False,3,commit_ref log_grep
+GHSA-c38m-7h53-g9v4,added,absent,review,False,2,tag_diff
+GHSA-c38m-v4m2-524v,added,endpoint,,False,4,commit_ref log_grep
+GHSA-c3cg-mv5w-cvw8,added,endpoint,,False,1,commit_ref
+GHSA-c3f3-cc42-xr9v,added,endpoint,,False,1,commit_ref
+GHSA-c3fc-8qff-9hwx,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-c3mp-9vx3-2rvv,added,absent,lower_score,True,2,log_grep
+GHSA-c3rh-f2w5-fghm,added,endpoint,,False,1,pr
+GHSA-c3v2-5388-v8pw,added,endpoint,,False,2,log_grep tag_diff
+GHSA-c427-hjc3-wrfw,added,unresolved,,False,1,tag_log
+GHSA-c438-8cvq-pxxx,added,endpoint,,False,4,commit_ref tag_log
+GHSA-c43q-5hpj-4crv,added,endpoint,,False,1,pr
+GHSA-c445-xm3f-hmfh,added,endpoint,,False,4,commit_ref log_grep
+GHSA-c459-2m73-67hj,added,endpoint,,False,1,commit_ref
+GHSA-c476-j253-5rgq,added,endpoint,,False,2,commit_ref log_grep
+GHSA-c4c3-3cgh-vvrh,added,endpoint,,False,1,commit_ref
+GHSA-c4c3-7fpv-j4q5,added,endpoint,,False,2,commit_ref
+GHSA-c4fr-gx5w-8qf2,added,endpoint,,False,1,commit_ref
+GHSA-c4jr-vjm4-27hq,added,absent,lower_score,True,1,tag_diff
+GHSA-c4mp-h3m2-h5mc,added,absent,lower_score,True,1,tag_log
+GHSA-c4pm-63cg-9j7h,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-c4q5-6c82-3qpw,added,endpoint,,False,2,commit_ref
+GHSA-c4qc-4q9p-m9q9,added,absent,review,False,1,tag_log
+GHSA-c4r5-xvgw-2942,added,endpoint,,False,2,pr tag_diff
+GHSA-c4r9-r8fh-9vj2,added,absent,review,False,1,tag_log
+GHSA-c4ww-8wjx-7f4w,original,absent,selected_reference,False,1,commit_ref
+GHSA-c538-924g-99q4,added,absent,review,False,1,tag_diff
+GHSA-c556-q2mh-477v,original,endpoint,,False,1,commit_ref
+GHSA-c558-5gfm-p2r8,added,endpoint,,False,3,commit_ref
+GHSA-c57f-4vp2-jqhm,added,absent,review,False,2,tag_diff tag_log
+GHSA-c57p-3v2g-w9rg,added,endpoint,,False,4,commit_ref log_grep tag_diff
+GHSA-c57v-4vg5-cm2x,added,endpoint,,False,4,commit_ref
+GHSA-c57v-hc7m-8px2,added,absent,review,False,1,tag_log
+GHSA-c597-f74m-jgc2,added,endpoint,,False,2,commit_ref log_grep
+GHSA-c5f4-p5wv-2475,added,endpoint,,False,5,commit_ref log_grep
+GHSA-c5hg-mr8r-f6jp,added,absent,lower_score,True,5,tag_diff tag_log
+GHSA-c5ph-rghf-fjfj,added,endpoint,,False,3,commit_ref
+GHSA-c5q4-97jw-jggh,added,absent,review,False,1,tag_log
+GHSA-c5r9-rx53-q3gf,added,endpoint,,False,2,commit_ref log_grep
+GHSA-c5v8-2q4r-5w9v,added,endpoint,,False,3,commit_ref log_grep
+GHSA-c5vj-wp4v-mmvx,original,unresolved,,False,3,tag_log
+GHSA-c5vw-342h-x5rx,original,absent,review,False,1,tag_log
+GHSA-c5w7-m8wf-xc77,added,endpoint,,False,1,commit_ref
+GHSA-c5xv-qc8p-mh2v,added,absent,lower_score,True,1,log_grep
+GHSA-c64q-hj4j-375f,added,endpoint,,False,2,commit_ref
+GHSA-c653-97m9-rcg9,added,absent,review,False,2,tag_log
+GHSA-c69g-56f8-xwqj,original,absent,review,False,1,log_grep
+GHSA-c69w-jj56-834w,added,absent,lower_score,True,1,tag_log
+GHSA-c6c3-h4f7-3962,added,endpoint,,False,1,commit_ref
+GHSA-c6cg-73p3-973h,added,endpoint,,False,1,commit_ref
+GHSA-c6f9-4pmv-m7m6,original,absent,review,False,1,tag_diff
+GHSA-c6j7-4fr9-c76p,added,absent,review,False,1,tag_diff
+GHSA-c6q7-wqw2-h65w,added,endpoint,,False,1,commit_ref
+GHSA-c6r4-qjmw-cvj2,added,absent,review,False,3,tag_log
+GHSA-c6wg-cm5x-rqvj,added,absent,selected_reference,True,3,log_grep pr tag_diff
+GHSA-c735-g9f2-2mvp,added,endpoint,,False,1,commit_ref
+GHSA-c738-77x8-wmq5,original,unresolved,,False,2,tag_diff
+GHSA-c739-f6xw-6pv2,added,endpoint,,False,3,commit_ref
+GHSA-c77j-p484-h84m,added,absent,selected_reference,False,3,commit_ref
+GHSA-c77r-6f64-478q,added,endpoint,,False,1,commit_ref
+GHSA-c78g-qwpw-2jgv,added,endpoint,,False,3,commit_ref log_grep tag_diff
+GHSA-c7fh-chf7-jr5x,added,endpoint,,False,1,commit_ref
+GHSA-c7jm-38gq-h67h,added,absent,selected_reference,False,1,commit_ref
+GHSA-c7p6-x2p3-3wph,added,absent,review,False,1,tag_log
+GHSA-c7r5-cww9-64q6,added,absent,review,False,1,log_grep
+GHSA-c7v7-rqfm-f44j,added,endpoint,,False,1,commit_ref
+GHSA-c7xw-p58w-h6fj,added,endpoint,,False,1,commit_ref
+GHSA-c825-6ph3-4h84,added,absent,review,False,1,tag_log
+GHSA-c827-pw3m-67w7,added,absent,selected_reference,False,4,pr tag_diff
+GHSA-c82r-qg3w-q5mv,added,unresolved,,False,4,commit_ref
+GHSA-c857-9x2m-cvh2,added,endpoint,,False,3,commit_ref log_grep
+GHSA-c885-89fw-55qr,added,endpoint,,False,1,commit_ref
+GHSA-c89c-pvm7-33wj,added,endpoint,,False,1,commit_ref
+GHSA-c8cc-hj57-vm65,added,endpoint,,False,4,commit_ref log_grep
+GHSA-c8cc-p3j7-4c7f,added,unresolved,,False,3,tag_diff tag_log
+GHSA-c8hm-7hpq-7jhg,added,endpoint,,False,3,commit_ref tag_log
+GHSA-c8q4-9h32-2ww8,added,endpoint,,False,3,commit_ref
+GHSA-c8qr-vfjf-62q3,original,absent,lower_score,True,1,tag_log
+GHSA-c96x-rpm4-349p,added,absent,review,False,1,tag_diff
+GHSA-c998-c4f6-vjw2,original,absent,review,False,1,tag_log
+GHSA-c99h-fgqm-6679,added,absent,review,False,2,tag_diff tag_log
+GHSA-c99r-67x4-whj6,added,endpoint,,False,1,pr
+GHSA-c9c2-wcxh-3w5j,added,endpoint,,False,3,commit_ref log_grep
+GHSA-c9ff-59g8-m36q,added,absent,review,False,1,log_grep
+GHSA-c9gx-27hq-wcvj,added,endpoint,,False,1,commit_ref
+GHSA-c9h3-c6qj-hh7q,added,endpoint,,False,4,commit_ref
+GHSA-c9h6-v78w-52wj,added,absent,review,False,2,tag_log
+GHSA-c9hw-wf7x-jp9j,added,absent,review,False,7,tag_diff
+GHSA-c9jj-3wvg-q65h,original,absent,review,False,2,log_grep
+GHSA-c9ph-gxww-7744,added,absent,review,False,1,tag_log
+GHSA-c9q6-g3hr-8gww,added,endpoint,,False,1,commit_ref
+GHSA-c9qp-6556-jwwp,added,endpoint,,False,4,commit_ref log_grep
+GHSA-c9x9-xv66-xp3v,added,absent,review,False,1,tag_diff
+GHSA-cc37-9q2j-3hfv,added,absent,review,False,4,tag_diff tag_log
+GHSA-cc4m-mp48-x7qg,added,absent,review,False,1,tag_log
+GHSA-cc4v-rvgp-2pf3,original,endpoint,,False,1,commit_ref
+GHSA-cc62-496p-hrr7,added,absent,review,False,1,tag_log
+GHSA-cc94-3v9c-7rm8,added,endpoint,,False,2,commit_ref
+GHSA-cccf-7xw3-p2vr,added,endpoint,,False,1,tag_log
+GHSA-ccgv-vj62-xf9h,original,absent,review,False,3,tag_log
+GHSA-ccjp-w723-2jf2,added,endpoint,,False,1,commit_ref
+GHSA-ccmr-qj26-845g,original,absent,review,False,1,tag_diff
+GHSA-ccrc-5vp5-vp5j,added,endpoint,,False,1,commit_ref
+GHSA-ccrj-gw8r-854m,added,endpoint,,False,1,commit_ref
+GHSA-ccwp-633j-g29v,added,absent,review,False,1,tag_log
+GHSA-cf2j-vf36-c6w8,added,endpoint,,False,1,commit_ref
+GHSA-cf3q-vg8w-mw84,added,endpoint,,False,2,commit_ref tag_log
+GHSA-cf6r-3wgc-h863,added,endpoint,,False,2,commit_ref tag_log
+GHSA-cf8f-w2c5-p5jr,added,endpoint,,False,1,commit_ref
+GHSA-cf8j-64h9-6q58,added,endpoint,,False,3,commit_ref tag_log
+GHSA-cfh5-3ghh-wfjx,added,interior,,False,1,commit_ref
+GHSA-cfj9-2vgr-hpxp,added,endpoint,,False,2,commit_ref log_grep
+GHSA-cfqj-9g2g-w7q6,added,absent,lower_score,True,1,tag_diff
+GHSA-cfvw-84vq-43mx,added,endpoint,,False,1,commit_ref
+GHSA-cfw5-v7cw-69cw,added,absent,selected_reference,False,2,commit_ref
+GHSA-cfxw-4h78-h7fw,added,endpoint,,False,2,commit_ref tag_log
+GHSA-cg24-jjr5-rxmf,added,endpoint,,False,1,commit_ref
+GHSA-cg26-4c6j-2x8h,added,endpoint,,False,1,commit_ref
+GHSA-cg5h-q983-4rww,added,absent,review,False,1,tag_log
+GHSA-cg6q-gp23-vwx8,added,endpoint,,False,1,commit_ref
+GHSA-cg6r-gqvc-r396,added,endpoint,,False,1,commit_ref
+GHSA-cg99-m88x-422c,added,endpoint,,False,1,commit_ref
+GHSA-cg9w-r5g6-cxq5,added,unresolved,,False,1,tag_log
+GHSA-cg9x-g3gm-h5h6,added,endpoint,,False,2,commit_ref
+GHSA-cgfv-jrfp-2r7v,added,endpoint,,False,1,commit_ref
+GHSA-cggj-fvv3-cqwv,added,endpoint,,False,2,commit_ref
+GHSA-cgh7-rgqg-hrcx,added,absent,review,False,1,vhash
+GHSA-cghg-jcv6-4v5m,original,endpoint,,False,1,commit_ref
+GHSA-cghx-9gcr-r42x,original,endpoint,,False,1,commit_ref
+GHSA-cgp8-4m63-fhh5,added,unresolved,,False,1,tag_diff
+GHSA-cgrg-x34r-78f3,added,endpoint,,False,4,commit_ref
+GHSA-cgwf-w82q-5jrr,added,unresolved,,False,1,tag_diff
+GHSA-ch3q-cw5r-f4hg,added,absent,selected_reference,False,1,commit_ref
+GHSA-ch48-9r3q-pv7x,added,absent,selected_reference,False,4,pr tag_diff tag_log
+GHSA-ch7q-gpff-h9hp,added,absent,selected_reference,False,3,pr
+GHSA-chfm-68vv-pvw5,added,endpoint,,False,1,commit_ref
+GHSA-chgr-j2p9-jjh8,added,endpoint,,False,1,commit_ref
+GHSA-chj8-5xgw-wcvj,added,unresolved,,False,1,tag_log
+GHSA-chm8-wp3h-f4m3,added,interior,,False,1,commit_ref
+GHSA-chrc-q6v3-jfv8,added,absent,review,False,1,tag_diff
+GHSA-chxj-gxww-q98w,added,endpoint,,False,1,commit_ref
+GHSA-cj2g-wwfv-mvjh,added,endpoint,,False,1,commit_ref
+GHSA-cj2x-r74q-vcx9,added,endpoint,,False,1,commit_ref
+GHSA-cj6j-32rg-45r2,added,endpoint,,False,1,commit_ref
+GHSA-cj6r-8pxj-5jv6,added,endpoint,,False,3,commit_ref log_grep
+GHSA-cj7v-27pg-wf7q,added,endpoint,,False,2,tag_log
+GHSA-cj8f-2fhf-826r,added,endpoint,,False,1,commit_ref
+GHSA-cj8j-37rh-8475,added,endpoint,,False,1,commit_ref
+GHSA-cj8w-v588-p8wx,added,endpoint,,False,1,commit_ref
+GHSA-cjgm-9vc9-56mx,added,endpoint,,False,2,commit_ref log_grep
+GHSA-cjjf-94ff-43w7,added,endpoint,,False,2,commit_ref
+GHSA-cjm2-j6cm-6p6m,added,endpoint,,False,4,commit_ref log_grep
+GHSA-cjpg-rgq5-fr37,original,absent,review,False,2,tag_diff
+GHSA-cjr8-5rw4-wh65,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-cjx3-73hr-rpw7,added,endpoint,,False,1,commit_ref
+GHSA-cjx7-399x-p2rj,added,endpoint,,False,2,commit_ref log_grep
+GHSA-cm29-6wx7-p874,added,endpoint,,False,1,tag_diff
+GHSA-cm33-6792-r9fm,added,absent,review,False,2,tag_log
+GHSA-cm59-pr5q-cw85,added,endpoint,,False,1,commit_ref
+GHSA-cm7j-p8hc-97vj,added,endpoint,,False,2,commit_ref log_grep
+GHSA-cm99-x97g-9qx8,added,endpoint,,False,4,commit_ref pr tag_diff
+GHSA-cmc3-hr79-8mmv,added,endpoint,,False,3,commit_ref
+GHSA-cmfg-87vq-g5g4,added,endpoint,,False,2,commit_ref tag_log
+GHSA-cmgm-q8hf-p7jc,added,endpoint,,False,1,commit_ref
+GHSA-cmjc-qp7j-xgwr,original,unresolved,,False,1,tag_log
+GHSA-cmm3-54f8-px4j,added,absent,review,False,1,tag_log
+GHSA-cmp6-m4wj-q63q,added,endpoint,,False,1,commit_ref
+GHSA-cmrw-cgfc-v6x2,added,endpoint,,False,1,commit_ref
+GHSA-cmvg-w72j-7phx,added,endpoint,,False,1,commit_ref
+GHSA-cmwh-w62w-r2mf,added,endpoint,,False,2,commit_ref
+GHSA-cmxv-58fp-fm3g,added,endpoint,,False,2,commit_ref
+GHSA-cp2c-x2pc-fph7,added,endpoint,,False,1,commit_ref
+GHSA-cp3j-273x-3jxc,added,endpoint,,False,3,commit_ref log_grep
+GHSA-cp4q-fqw9-4hf6,added,endpoint,,False,2,commit_ref
+GHSA-cp4w-6x4w-v2h5,added,endpoint,,False,1,commit_ref
+GHSA-cp5r-xqjr-84gm,added,absent,review,False,1,log_grep
+GHSA-cp5v-2hmc-3vjx,added,endpoint,,False,2,commit_ref
+GHSA-cp7v-vmv7-6x2q,added,endpoint,,False,2,commit_ref log_grep
+GHSA-cp9r-g575-xc5f,added,absent,review,False,1,tag_diff
+GHSA-cpf7-j4cf-vqx4,original,endpoint,,False,3,commit_ref
+GHSA-cpfp-m5qw-c4r3,added,endpoint,,False,1,commit_ref
+GHSA-cpg4-qcj8-42gp,added,endpoint,,False,1,commit_ref
+GHSA-cphf-4846-3xx9,added,endpoint,,False,2,commit_ref
+GHSA-cphv-7cxw-5hcc,added,absent,review,False,1,tag_log
+GHSA-cpm7-cfpx-3hvp,added,endpoint,,False,1,commit_ref
+GHSA-cpp8-r8pr-wv4v,added,absent,review,False,2,log_grep
+GHSA-cpw3-x7gf-p872,added,endpoint,,False,2,commit_ref tag_log
+GHSA-cpw7-g3p5-qrfq,added,absent,review,False,2,tag_log
+GHSA-cpx9-4rwv-486v,added,absent,selected_reference,False,1,pr
+GHSA-cq42-vhv7-xr7p,added,endpoint,,False,1,commit_ref
+GHSA-cq6m-74r4-x77g,added,endpoint,,False,1,commit_ref
+GHSA-cq9c-55r7-455x,added,absent,selected_reference,False,3,commit_ref log_grep
+GHSA-cqcf-4g4h-rghf,added,unresolved,,False,2,tag_log
+GHSA-cqgh-8p3p-mx4m,added,endpoint,,False,1,commit_ref
+GHSA-cqgv-256r-m9r8,added,absent,review,False,2,tag_diff
+GHSA-cqh3-jg8p-336j,added,absent,review,False,2,log_grep
+GHSA-cqhr-jqvc-qw9p,added,endpoint,,False,1,commit_ref
+GHSA-cqhr-q835-62gm,added,unresolved,,False,1,tag_log
+GHSA-cqj8-47ch-rvvq,original,absent,lower_score,True,1,tag_diff
+GHSA-cqjv-whwg-wh47,added,endpoint,,False,1,commit_ref
+GHSA-cqm8-rg2p-jfcf,added,absent,review,False,4,log_grep
+GHSA-cqp4-cv7h-7jp5,added,endpoint,,False,1,commit_ref
+GHSA-cqp7-hwm3-cfg7,added,absent,review,False,3,tag_log
+GHSA-cqpc-x2c6-2gmf,added,unresolved,,False,2,tag_log
+GHSA-cqqj-4p63-rrmm,added,unresolved,,False,1,pr
+GHSA-cqr6-3x3f-9wr3,added,absent,selected_reference,False,1,pr
+GHSA-cqwv-9xh5-25fg,added,endpoint,,False,1,commit_ref
+GHSA-cqxr-xf2w-943w,added,unresolved,,False,3,pr
+GHSA-cr3q-pqgq-m8c2,added,endpoint,,False,1,pr
+GHSA-cr6j-3jp9-rw65,added,absent,selected_reference,True,4,commit_ref tag_log
+GHSA-cr6p-23cf-w9g9,original,endpoint,,False,1,commit_ref
+GHSA-cr8h-fr86-8vfv,added,endpoint,,False,6,commit_ref
+GHSA-cr98-64h9-g8cg,added,endpoint,,False,1,commit_ref
+GHSA-crf3-v9rr-v7hj,added,endpoint,,False,1,commit_ref
+GHSA-crg2-6xv3-qg5f,added,endpoint,,False,1,commit_ref
+GHSA-crg9-44h2-xw35,added,endpoint,,False,5,commit_ref log_grep
+GHSA-crhr-qqj8-rpxc,added,absent,review,False,3,tag_diff
+GHSA-crjg-w57m-rqqf,added,endpoint,,False,2,commit_ref
+GHSA-crq5-92j2-j7wv,added,endpoint,,False,1,commit_ref
+GHSA-crqf-q9fp-hwjw,original,endpoint,,False,2,commit_ref
+GHSA-crv7-7245-f45f,added,absent,lower_score,True,9,tag_diff tag_log
+GHSA-crwc-vw2r-qr6m,added,endpoint,,False,3,commit_ref
+GHSA-crwj-2r3c-gx2g,added,endpoint,,False,1,commit_ref
+GHSA-cv2m-5pfp-f245,added,endpoint,,False,1,commit_ref
+GHSA-cv2w-q8c3-xjv7,added,endpoint,,False,4,commit_ref log_grep
+GHSA-cv39-x4c6-hhp2,added,absent,review,False,2,tag_log
+GHSA-cv4x-9f34-8rp9,added,absent,lower_score,True,1,tag_diff
+GHSA-cv55-v6rw-7r5v,added,endpoint,,False,3,commit_ref
+GHSA-cv6r-h2fm-pvrp,added,absent,review,False,1,tag_diff
+GHSA-cv9j-7q4x-v2g2,added,absent,review,False,2,tag_log
+GHSA-cv9j-mg9w-v7wm,added,endpoint,,False,1,commit_ref
+GHSA-cvc6-q2cp-2xhw,added,absent,review,False,1,tag_log
+GHSA-cvg2-7c3j-g36j,added,unresolved,,False,1,tag_log
+GHSA-cvh8-9j4x-5v4j,added,absent,review,False,1,tag_log
+GHSA-cvj4-g3gx-8vqq,added,endpoint,,False,2,commit_ref
+GHSA-cvm9-fjm9-3572,added,endpoint,,False,2,commit_ref tag_log
+GHSA-cvrj-cw2f-25qw,added,endpoint,,False,2,commit_ref log_grep
+GHSA-cvvm-4cr9-r436,added,endpoint,,False,2,commit_ref log_grep
+GHSA-cvw4-55pp-3hfq,original,endpoint,,False,2,commit_ref
+GHSA-cvx5-m8vg-vxgc,added,endpoint,,False,3,commit_ref log_grep
+GHSA-cvx8-9ff6-54xq,added,endpoint,,False,2,commit_ref
+GHSA-cw39-r4h6-8j3x,added,endpoint,,False,1,commit_ref
+GHSA-cw54-59pw-4g8c,added,endpoint,,False,4,commit_ref
+GHSA-cw68-xmm4-c83r,added,absent,selected_reference,True,2,pr tag_diff
+GHSA-cw6w-q88j-6mqf,added,absent,selected_reference,False,3,commit_ref
+GHSA-cw79-fq4f-9r96,added,endpoint,,False,1,commit_ref
+GHSA-cw9c-v3v2-99hm,added,endpoint,,False,5,commit_ref
+GHSA-cwcf-5m5w-mq2w,added,endpoint,,False,2,commit_ref
+GHSA-cwgh-r52j-xh6c,added,endpoint,,False,1,commit_ref
+GHSA-cwh6-hm53-6w2m,added,endpoint,,False,1,commit_ref
+GHSA-cwq5-8pvq-j65j,original,endpoint,,False,1,commit_ref
+GHSA-cwq6-mjmx-47p6,added,unresolved,,False,2,log_grep
+GHSA-cx2v-jrjc-g54w,added,unresolved,,False,1,tag_diff
+GHSA-cx3q-cv6w-mx4h,added,absent,review,False,1,tag_log
+GHSA-cx47-qxp5-mmh2,added,endpoint,,False,3,commit_ref
+GHSA-cx4m-2p55-rw7j,added,absent,review,False,3,tag_log
+GHSA-cx6h-86xw-9x34,added,endpoint,,False,4,commit_ref
+GHSA-cx7f-g6mp-7hqm,added,endpoint,,False,1,commit_ref
+GHSA-cx84-43xc-3gm2,added,absent,review,False,3,tag_diff
+GHSA-cx95-q6gx-w4qp,added,endpoint,,False,2,commit_ref log_grep
+GHSA-cxfm-5m4g-x7xp,added,absent,review,False,1,tag_log
+GHSA-cxg2-49rq-8gcr,added,endpoint,,False,3,commit_ref log_grep
+GHSA-cxgf-v2p8-7ph7,added,endpoint,,False,1,commit_ref
+GHSA-cxp5-3px4-pw24,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-cxqw-vjcr-gp5g,added,endpoint,,False,2,commit_ref log_grep
+GHSA-cxrj-66c5-9fmh,added,unresolved,,False,1,tag_log
+GHSA-cxrx-q234-m22m,original,endpoint,,False,1,commit_ref
+GHSA-cxvc-g8f2-4gmm,added,absent,selected_reference,False,2,log_grep pr
+GHSA-cxx2-fp39-rf3r,added,absent,lower_score,True,6,tag_diff tag_log
+GHSA-f22j-9j59-33j4,original,absent,review,False,1,tag_diff
+GHSA-f256-j965-7f32,added,endpoint,,False,2,commit_ref log_grep
+GHSA-f268-65qc-98vg,added,endpoint,,False,3,commit_ref
+GHSA-f26x-pr96-vw86,added,endpoint,,False,2,commit_ref
+GHSA-f2cx-463q-7m2c,added,endpoint,,False,1,commit_ref
+GHSA-f2hf-pfrj-vrm7,added,endpoint,,False,1,commit_ref
+GHSA-f2hp-qw27-8wfq,added,absent,review,False,1,tag_log
+GHSA-f2hx-5fx3-hmcv,added,endpoint,,False,4,commit_ref log_grep
+GHSA-f2j5-w76m-3rqh,added,endpoint,,False,1,commit_ref
+GHSA-f2jv-r9rf-7988,added,endpoint,,False,1,commit_ref
+GHSA-f2wh-grmh-r6jm,added,absent,review,False,1,tag_log
+GHSA-f2x4-547g-rp95,added,absent,review,False,2,log_grep
+GHSA-f372-9rcj-8w2c,added,endpoint,,False,1,commit_ref
+GHSA-f3gv-cwwh-758m,added,endpoint,,False,4,commit_ref
+GHSA-f3hf-r62c-mfrj,added,endpoint,,False,1,commit_ref
+GHSA-f3j5-rmmp-3fc5,added,endpoint,,False,1,commit_ref
+GHSA-f3jh-qvm4-mg39,added,endpoint,,False,1,commit_ref
+GHSA-f3mv-g3xr-fp7w,added,endpoint,,False,5,log_grep
+GHSA-f3rf-cr7f-cwc4,added,endpoint,,False,1,commit_ref
+GHSA-f43m-hhj4-q3jg,added,endpoint,,False,1,commit_ref
+GHSA-f475-jgg3-3jwc,added,endpoint,,False,1,pr
+GHSA-f4cj-3q3h-884r,added,endpoint,,False,3,commit_ref log_grep
+GHSA-f4gc-mwrg-q36r,added,absent,review,False,1,tag_log
+GHSA-f4gq-7hvf-fjm3,added,absent,review,False,1,log_grep
+GHSA-f4qf-m5gf-8jm8,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-f4qr-f4xx-hjxw,added,unresolved,,False,2,pr tag_diff
+GHSA-f4rq-f4j9-f6rm,added,absent,selected_reference,False,3,pr tag_diff
+GHSA-f4v5-65jj-pcr2,added,endpoint,,False,2,commit_ref
+GHSA-f4v7-3mww-9gc2,added,endpoint,,False,1,commit_ref
+GHSA-f4v8-58f6-mwj4,added,endpoint,,False,3,commit_ref log_grep
+GHSA-f525-44xv-f2qj,added,endpoint,,False,3,commit_ref
+GHSA-f553-j2gv-g5r9,added,endpoint,,False,2,commit_ref tag_log
+GHSA-f554-x222-wgf7,added,unresolved,,False,2,log_grep tag_log
+GHSA-f585-9fw3-rj2m,original,endpoint,,False,2,commit_ref log_grep
+GHSA-f58c-gq56-vjjf,added,absent,review,False,2,tag_diff tag_log
+GHSA-f5cf-f7px-xpmh,added,endpoint,,False,2,commit_ref tag_log
+GHSA-f5ch-36rg-vfcc,original,endpoint,,False,1,commit_ref
+GHSA-f5cx-h789-j959,added,endpoint,,False,2,commit_ref log_grep
+GHSA-f5f4-m7qp-w6gc,added,endpoint,,False,1,commit_ref
+GHSA-f5fw-25gw-5m92,added,endpoint,,False,4,commit_ref log_grep
+GHSA-f5h4-wmp5-xhg6,added,endpoint,,False,1,commit_ref
+GHSA-f5h9-qx38-2hgp,added,endpoint,,False,1,commit_ref
+GHSA-f5hm-h272-2qwm,added,absent,review,False,2,tag_diff tag_log
+GHSA-f5q9-j9r2-34gq,added,absent,selected_reference,False,2,pr tag_diff
+GHSA-f62v-xpxf-3v68,added,endpoint,,False,1,commit_ref
+GHSA-f632-9449-3j4w,added,endpoint,,False,3,commit_ref
+GHSA-f63g-88cj-hjf9,added,endpoint,,False,2,commit_ref
+GHSA-f655-xhvm-cwp4,added,endpoint,,False,1,commit_ref
+GHSA-f659-372h-6x3x,added,endpoint,,False,1,commit_ref
+GHSA-f67f-2j6r-m4c9,added,endpoint,,False,1,commit_ref
+GHSA-f686-hw9c-xw9c,added,absent,review,False,1,tag_log
+GHSA-f696-867g-2759,added,endpoint,,False,2,commit_ref log_grep
+GHSA-f697-gm3h-xrf9,added,endpoint,,False,1,commit_ref
+GHSA-f69v-xrj8-rhxf,added,endpoint,,False,4,commit_ref log_grep
+GHSA-f6fv-fjg8-4m6w,added,endpoint,,False,1,commit_ref
+GHSA-f6g6-pjgc-5cj5,added,absent,review,False,1,tag_log
+GHSA-f6g8-pxvp-9328,added,endpoint,,False,1,commit_ref
+GHSA-f6hm-88x3-mfjv,added,absent,review,False,1,tag_diff
+GHSA-f6hv-jmp6-3vwv,added,absent,review,False,6,tag_log
+GHSA-f6jm-9pr8-9c3w,added,endpoint,,False,2,commit_ref
+GHSA-f6jp-j6w3-w9hm,added,absent,review,False,1,tag_diff
+GHSA-f6m8-qm7j-fh65,added,endpoint,,False,1,commit_ref
+GHSA-f6pc-crhh-cp96,original,absent,review,False,2,tag_diff
+GHSA-f6r7-6w34-x2gp,added,endpoint,,False,2,commit_ref log_grep
+GHSA-f6vf-pq8c-69m4,added,absent,review,False,1,tag_log
+GHSA-f6vx-3fq6-hxm8,added,endpoint,,False,1,commit_ref
+GHSA-f729-58x4-gqgf,added,interior,,False,1,commit_ref
+GHSA-f776-w9v2-7vfj,added,endpoint,,False,1,commit_ref
+GHSA-f77w-px59-cqf5,added,endpoint,,False,3,commit_ref
+GHSA-f786-9c63-8xr8,added,absent,review,False,1,tag_log
+GHSA-f78g-9385-qxqj,original,endpoint,,False,3,commit_ref
+GHSA-f799-hfg3-48jp,added,absent,review,False,1,tag_log
+GHSA-f7g3-2cg6-f5hj,added,endpoint,,False,3,commit_ref log_grep
+GHSA-f7jh-m6wp-jm7f,added,endpoint,,False,2,commit_ref log_grep
+GHSA-f7w7-6pjc-wwm6,added,endpoint,,False,6,commit_ref log_grep
+GHSA-f855-2rvm-5j7h,added,endpoint,,False,1,commit_ref
+GHSA-f866-m9mv-2xr3,added,unresolved,,False,4,tag_diff tag_log
+GHSA-f892-4h9f-j7g9,added,endpoint,,False,3,commit_ref
+GHSA-f8cc-g7j8-xxpm,added,unresolved,,False,1,tag_log
+GHSA-f8h4-46xv-h7jj,added,absent,review,False,2,log_grep
+GHSA-f8h5-v2vg-46rr,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-f8m2-889x-vw4x,added,endpoint,,False,2,commit_ref
+GHSA-f8p7-h97q-7vx7,added,absent,review,False,2,tag_diff
+GHSA-f8r6-6222-9pvc,added,absent,review,False,1,tag_log
+GHSA-f8r7-7hv9-7f43,added,endpoint,,False,1,commit_ref
+GHSA-f8vc-wfc8-hxqh,added,unresolved,,False,3,tag_diff
+GHSA-f8vw-8vgh-22r9,added,absent,review,False,1,log_grep
+GHSA-f92j-qf46-p6vm,added,endpoint,,False,1,commit_ref
+GHSA-f93f-g33r-8pcp,original,endpoint,,False,3,commit_ref
+GHSA-f93p-f762-vr53,added,endpoint,,False,2,commit_ref
+GHSA-f94m-mqhr-mc29,original,endpoint,,False,1,log_grep
+GHSA-f963-4cq8-2gw7,added,absent,review,False,1,tag_diff
+GHSA-f976-24hc-mjvr,added,absent,review,False,1,log_grep
+GHSA-f98p-9pp6-7q6c,added,endpoint,,False,2,commit_ref log_grep
+GHSA-f99h-h678-fgg4,added,absent,review,False,1,tag_diff
+GHSA-f9c6-2f9p-82jj,added,endpoint,,False,3,commit_ref tag_log
+GHSA-f9cx-789c-w2mr,added,endpoint,,False,1,commit_ref
+GHSA-f9f9-4r63-4qcc,added,endpoint,,False,1,commit_ref
+GHSA-f9gf-2q87-5m44,added,endpoint,,False,1,commit_ref
+GHSA-f9hv-mg5h-xcw9,added,endpoint,,False,2,commit_ref
+GHSA-f9hx-c6jf-3qxm,added,endpoint,,False,2,commit_ref
+GHSA-f9m8-cv68-674w,added,endpoint,,False,2,commit_ref
+GHSA-f9qj-77q2-h5c5,added,absent,review,False,2,log_grep
+GHSA-f9v6-p7hp-c3qx,added,endpoint,,False,1,commit_ref
+GHSA-f9xh-2qgp-cq57,added,endpoint,,False,2,commit_ref tag_log
+GHSA-fc3h-c6h7-r83j,added,endpoint,,False,1,commit_ref
+GHSA-fc42-5w56-qw7h,added,absent,review,False,2,log_grep
+GHSA-fc92-8r77-9297,added,endpoint,,False,1,commit_ref
+GHSA-fccg-mwvh-qqg4,added,endpoint,,False,2,commit_ref
+GHSA-fccv-jmmp-qg76,added,unresolved,,False,6,tag_log
+GHSA-fcpm-hchj-mh72,added,endpoint,,False,4,commit_ref log_grep pr
+GHSA-fcr6-6cph-vmcm,added,absent,review,False,1,tag_log
+GHSA-fcvm-3cpj-f9qx,added,absent,review,False,2,tag_log
+GHSA-fcxw-hhxq-48wx,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-ff2w-cq2g-wv5f,added,endpoint,,False,2,commit_ref pr
+GHSA-ff2w-wm48-jhqj,added,absent,selected_reference,False,1,pr
+GHSA-ff3m-68vj-h86p,added,endpoint,,False,1,commit_ref
+GHSA-ff6v-w58f-v97w,added,endpoint,,False,4,commit_ref log_grep
+GHSA-ff77-26x5-69cr,added,endpoint,,False,5,commit_ref tag_log
+GHSA-ff7p-jqjm-v66h,added,endpoint,,False,3,commit_ref tag_log
+GHSA-ff84-84q5-fq4f,added,absent,review,False,1,tag_diff
+GHSA-ffgg-vphh-v273,added,unresolved,,False,1,log_grep
+GHSA-ffj8-w4rj-vr7v,original,absent,lower_score,True,1,tag_log
+GHSA-ffjh-fjgg-mfpq,added,absent,lower_score,True,1,tag_log
+GHSA-ffm7-7r8g-77xm,added,unresolved,,False,2,commit_ref
+GHSA-ffmm-5ww2-g3q4,added,endpoint,,False,1,commit_ref
+GHSA-ffr6-8cv5-j637,added,endpoint,,False,1,commit_ref
+GHSA-ffv8-x822-fx73,added,absent,lower_score,True,1,tag_log
+GHSA-ffvq-7w96-97p7,added,endpoint,,False,3,commit_ref
+GHSA-ffvr-gmp3-xx43,original,absent,review,False,1,tag_log
+GHSA-fg2v-w576-w4v3,added,endpoint,,False,2,pr
+GHSA-fg3j-q579-v8x4,original,unresolved,,False,1,tag_diff
+GHSA-fg44-w3fr-hgxv,added,endpoint,,False,1,commit_ref
+GHSA-fg4r-f9j2-36mw,added,absent,review,False,4,log_grep
+GHSA-fg9v-56hw-g525,added,endpoint,,False,4,commit_ref log_grep pr
+GHSA-fg9w-cffm-pmh2,added,endpoint,,False,2,commit_ref
+GHSA-fgh3-pwmp-3qw3,added,endpoint,,False,2,commit_ref
+GHSA-fghv-69vj-qj49,added,endpoint,,False,2,commit_ref tag_log
+GHSA-fgmr-vx7c-5wj6,added,unresolved,,False,1,commit_ref
+GHSA-fgv2-4q4g-wc35,added,absent,review,False,1,tag_log
+GHSA-fgxc-mxvw-55mv,added,endpoint,,False,1,commit_ref
+GHSA-fh32-35w2-rxcc,added,endpoint,,False,3,commit_ref log_grep
+GHSA-fh55-vwjc-69c7,added,endpoint,,False,1,commit_ref
+GHSA-fh5r-crhr-qrrq,added,absent,selected_reference,False,9,log_grep pr tag_log
+GHSA-fh5w-p2j4-4p8x,added,endpoint,,False,4,commit_ref log_grep
+GHSA-fh5x-4j57-6q5x,added,endpoint,,False,2,commit_ref tag_log
+GHSA-fh63-4r66-jc7v,added,absent,review,False,1,tag_log
+GHSA-fh7p-5f6g-vj2w,added,endpoint,,False,3,commit_ref log_grep pr
+GHSA-fhcw-px4q-pmvv,added,endpoint,,False,1,commit_ref
+GHSA-fhhx-r983-44xc,added,absent,review,False,1,tag_log
+GHSA-fhr7-8jx4-r9cp,added,endpoint,,False,2,commit_ref
+GHSA-fhw8-8j55-vwgq,added,endpoint,,False,1,commit_ref
+GHSA-fhx5-2xqw-2cgm,added,endpoint,,False,3,commit_ref
+GHSA-fj2m-w3wv-x9pr,added,endpoint,,False,1,commit_ref
+GHSA-fj2w-wfgv-mwq6,added,absent,review,False,1,tag_log
+GHSA-fj32-6v7m-57pg,added,absent,review,False,1,tag_diff
+GHSA-fj69-p8f6-q97h,added,endpoint,,False,1,commit_ref
+GHSA-fj6c-prgj-gr3r,added,endpoint,,False,4,commit_ref log_grep tag_diff
+GHSA-fj6f-6933-839j,added,endpoint,,False,1,commit_ref
+GHSA-fj7c-vg2v-ccrm,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-fj8f-56wc-q36r,added,unresolved,,False,1,tag_diff
+GHSA-fj9w-c36g-h5x8,added,endpoint,,False,6,commit_ref tag_diff tag_log
+GHSA-fjf4-6f34-w64q,added,endpoint,,False,3,commit_ref log_grep
+GHSA-fjf5-xgmq-5525,original,absent,review,False,3,log_grep
+GHSA-fjh2-qhfh-rvfc,added,interior,,False,1,commit_ref
+GHSA-fjhh-67wv-7gr4,original,absent,selected_reference,True,1,pr
+GHSA-fjjw-82xw-vfc2,added,absent,selected_reference,True,1,pr
+GHSA-fjpj-2g6w-x25r,added,endpoint,,False,1,commit_ref
+GHSA-fjpm-hf7c-xgc2,original,endpoint,,False,1,commit_ref
+GHSA-fjq5-5j5f-mvxh,added,absent,lower_score,True,4,log_grep tag_log
+GHSA-fjqm-246c-mwqg,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-fjrp-77f3-43xj,added,endpoint,,False,1,commit_ref
+GHSA-fjrv-vx9m-4jpj,original,absent,lower_score,True,1,tag_diff
+GHSA-fjw4-39pg-vf4f,added,endpoint,,False,2,commit_ref log_grep
+GHSA-fjwp-r6fm-q6qw,added,endpoint,,False,2,commit_ref
+GHSA-fm3j-r98g-97jh,added,endpoint,,False,1,commit_ref
+GHSA-fm4g-76c9-7w69,added,endpoint,,False,1,commit_ref
+GHSA-fm5c-2rwc-887w,added,endpoint,,False,2,commit_ref
+GHSA-fm6q-97gw-c4wh,original,absent,review,False,1,tag_diff
+GHSA-fm6w-rrp3-2x4w,added,absent,selected_reference,False,4,log_grep pr
+GHSA-fmj2-7wx8-qj4v,added,endpoint,,False,1,commit_ref
+GHSA-fmj5-wv96-r2ch,added,absent,selected_reference,False,1,svn
+GHSA-fmjp-mw89-c6h6,added,absent,review,False,2,log_grep
+GHSA-fmm9-3gv8-58f4,added,endpoint,,False,1,commit_ref
+GHSA-fmmc-742q-jg75,added,endpoint,,False,2,commit_ref tag_log
+GHSA-fmmq-j7pq-f85c,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-fmpq-w5q6-9vf9,added,unresolved,,False,1,tag_log
+GHSA-fmqw-vqh5-cwq9,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-fmr4-w67p-vh8x,original,endpoint,,False,1,log_grep
+GHSA-fmxf-pm6p-7xgm,added,absent,selected_reference,False,2,commit_ref log_grep
+GHSA-fmxq-v8mg-qh25,added,endpoint,,False,1,commit_ref
+GHSA-fp35-xrrr-3gph,added,absent,review,False,1,tag_diff
+GHSA-fp36-mjw5-fmgx,added,absent,review,False,3,log_grep tag_diff
+GHSA-fp43-vj7g-pg92,added,endpoint,,False,4,commit_ref
+GHSA-fp5j-3fpf-mhj5,added,absent,review,False,1,tag_diff
+GHSA-fp7h-f9f5-x4q7,added,endpoint,,False,3,commit_ref log_grep
+GHSA-fpcf-qr79-hjqp,added,absent,selected_reference,False,1,pr
+GHSA-fpg6-xqj4-j7wf,added,endpoint,,False,1,commit_ref
+GHSA-fpgf-pjjv-2qgm,added,unresolved,,False,1,tag_log
+GHSA-fph2-fwjq-prjf,added,endpoint,,False,1,commit_ref
+GHSA-fpj7-9xm6-8hgr,added,endpoint,,False,4,commit_ref log_grep
+GHSA-fpj8-gq4v-p354,added,endpoint,,False,4,commit_ref tag_diff
+GHSA-fpm2-m4qq-wghr,added,endpoint,,False,1,commit_ref
+GHSA-fpmh-vx4h-xc33,added,endpoint,,False,1,commit_ref
+GHSA-fpq4-r87v-g246,added,endpoint,,False,1,commit_ref
+GHSA-fpqp-v323-44xv,added,absent,lower_score,True,1,tag_diff
+GHSA-fprr-rrm8-4534,added,absent,lower_score,True,2,tag_log
+GHSA-fpw7-8gjc-jwqj,added,absent,review,False,1,log_grep
+GHSA-fq2h-r2h9-pj8r,added,endpoint,,False,1,commit_ref
+GHSA-fq3f-m5qm-99f5,added,endpoint,,False,1,commit_ref
+GHSA-fq52-6cjf-jw59,added,absent,review,False,1,log_grep
+GHSA-fq56-wvv2-p8jf,added,endpoint,,False,1,commit_ref
+GHSA-fq9h-c788-fx73,added,endpoint,,False,1,commit_ref
+GHSA-fqg2-c97r-rqcj,added,endpoint,,False,1,commit_ref
+GHSA-fqgw-6qj5-8hmp,added,absent,lower_score,True,2,tag_diff
+GHSA-fqjh-8322-vgrv,added,endpoint,,False,3,commit_ref
+GHSA-fqpx-xfjr-2qr9,added,endpoint,,False,2,commit_ref log_grep
+GHSA-fqwf-pjwf-7vqv,added,endpoint,,False,3,commit_ref log_grep tag_log
+GHSA-fr26-qjc8-mvjx,added,absent,review,False,3,tag_log
+GHSA-fr8f-rwjx-f32v,added,absent,review,False,2,tag_log
+GHSA-frgr-c5f2-8qhh,added,endpoint,,False,3,commit_ref log_grep
+GHSA-frpp-8pwq-hjrx,added,endpoint,,False,1,commit_ref
+GHSA-frqc-f2h8-fjvf,added,absent,review,False,2,tag_log
+GHSA-frqh-x6r7-h6mq,added,absent,review,False,1,tag_log
+GHSA-frvj-cfq4-3228,added,endpoint,,False,1,commit_ref
+GHSA-fv25-8xcx-gqjc,added,endpoint,,False,3,commit_ref
+GHSA-fv3c-6cw7-2qcq,added,absent,lower_score,True,1,tag_log
+GHSA-fv3m-xhqw-9m79,added,endpoint,,False,1,commit_ref
+GHSA-fv42-mx39-6fpw,added,endpoint,,False,2,commit_ref log_grep
+GHSA-fv4q-4h24-23qr,added,endpoint,,False,2,commit_ref log_grep
+GHSA-fv7x-4hpc-hf9f,added,endpoint,,False,5,commit_ref tag_diff
+GHSA-fv7x-v67w-cvqv,added,endpoint,,False,2,commit_ref
+GHSA-fvfc-8pqr-wjpv,added,endpoint,,False,2,commit_ref log_grep
+GHSA-fvfq-q238-j7j3,added,endpoint,,False,1,commit_ref
+GHSA-fvg6-9r88-7w85,added,absent,review,False,1,tag_diff
+GHSA-fvh3-672c-7p6c,added,endpoint,,False,3,commit_ref tag_log
+GHSA-fvm3-cfvj-gxqq,added,absent,selected_reference,False,2,svn tag_diff
+GHSA-fvp7-jj9m-3qpf,added,endpoint,,False,1,commit_ref
+GHSA-fvqv-593q-qp8r,added,endpoint,,False,1,commit_ref
+GHSA-fvwh-wv43-8qj5,added,endpoint,,False,1,commit_ref
+GHSA-fvx3-g627-phm2,added,endpoint,,False,1,log_grep
+GHSA-fw5f-7c6c-3vmv,added,endpoint,,False,1,commit_ref
+GHSA-fw88-pf9m-p947,added,absent,review,False,1,tag_log
+GHSA-fw9h-cxx9-gfq3,added,endpoint,,False,1,commit_ref
+GHSA-fwwj-wg89-7h4c,added,endpoint,,False,3,commit_ref log_grep
+GHSA-fwww-cp23-7f5g,added,endpoint,,False,2,commit_ref
+GHSA-fwxq-3f52-5cmc,added,absent,review,False,1,tag_diff
+GHSA-fwxx-wv44-7qfg,added,absent,review,False,2,tag_log
+GHSA-fx2c-96vj-985v,original,endpoint,,False,1,log_grep
+GHSA-fx7f-rjqj-52pj,added,absent,review,False,2,tag_log
+GHSA-fx92-wh72-8g9q,original,absent,selected_reference,True,1,commit_ref
+GHSA-fx9p-2qvx-pgjv,added,endpoint,,False,1,commit_ref
+GHSA-fxc7-fm93-6q77,added,endpoint,,False,1,tag_log
+GHSA-fxhp-wrw9-3r97,added,endpoint,,False,1,pr
+GHSA-fxj4-p9xp-37v5,added,absent,selected_reference,False,1,commit_ref
+GHSA-fxj7-6v9w-xc76,added,endpoint,,False,2,commit_ref log_grep
+GHSA-fxj8-cqcp-3vgq,added,endpoint,,False,1,commit_ref
+GHSA-fxp5-37mh-vff5,added,unresolved,,False,1,commit_ref
+GHSA-fxph-q3j8-mv87,added,endpoint,,False,1,commit_ref
+GHSA-fxqr-px2m-fvc2,added,absent,review,False,1,tag_log
+GHSA-fxr3-gvm4-m8vc,added,endpoint,,False,1,commit_ref
+GHSA-fxwr-4vq9-9vhj,added,endpoint,,False,3,commit_ref log_grep
+GHSA-fxxf-w25w-mcx2,added,absent,review,False,1,log_grep
+GHSA-g23v-p5jq-jvh4,added,endpoint,,False,2,commit_ref
+GHSA-g24f-mgc3-jwwc,original,absent,review,False,1,tag_log
+GHSA-g24w-373r-5pxg,added,endpoint,,False,1,commit_ref
+GHSA-g27c-w2v7-88xp,added,absent,review,False,1,tag_log
+GHSA-g28p-6mcc-v4rv,added,endpoint,,False,2,commit_ref
+GHSA-g29j-rwfv-h99w,added,endpoint,,False,1,commit_ref
+GHSA-g2fm-x3cp-mqw9,original,absent,lower_score,True,2,tag_log
+GHSA-g2hf-g7fh-vg92,added,absent,selected_reference,False,2,pr
+GHSA-g2pq-9jr7-w6gv,added,endpoint,,False,3,commit_ref log_grep
+GHSA-g2qq-c5j9-5w5w,added,endpoint,,False,2,commit_ref log_grep
+GHSA-g2r3-4g8q-h5rj,added,endpoint,,False,4,commit_ref log_grep
+GHSA-g2x8-xw86-vpq3,added,endpoint,,False,1,commit_ref
+GHSA-g2xq-2v27-4rh3,added,endpoint,,False,2,commit_ref
+GHSA-g358-g2pq-c46j,added,endpoint,,False,1,commit_ref
+GHSA-g364-c7w5-93wh,added,absent,review,False,1,tag_log
+GHSA-g36m-9g3m-2vmp,added,absent,review,False,1,tag_log
+GHSA-g3fc-8jv4-qmmv,added,endpoint,,False,1,commit_ref
+GHSA-g3gj-632x-fhrh,added,absent,lower_score,True,1,tag_log
+GHSA-g3hr-p86p-593h,added,endpoint,,False,1,commit_ref
+GHSA-g3pr-3p32-fp23,added,endpoint,,False,1,commit_ref
+GHSA-g3vq-f35v-vhgm,added,absent,review,False,1,tag_diff
+GHSA-g3wg-6mcf-8jj6,added,endpoint,,False,3,log_grep tag_log
+GHSA-g43x-pcc9-f472,added,endpoint,,False,2,commit_ref
+GHSA-g44j-f8wm-6622,added,endpoint,,False,1,commit_ref
+GHSA-g44m-x5h7-fr5q,original,endpoint,,False,2,commit_ref tag_log
+GHSA-g48f-ff5h-5f64,added,endpoint,,False,1,commit_ref
+GHSA-g4c3-4f3v-84x8,added,absent,lower_score,True,1,log_grep
+GHSA-g4cp-h53p-v3v8,added,endpoint,,False,1,commit_ref
+GHSA-g4fc-j79q-gjrh,added,endpoint,,False,1,commit_ref
+GHSA-g4gc-rh26-m3p5,added,absent,review,False,1,tag_diff
+GHSA-g4h6-qp44-wqvx,added,absent,selected_reference,False,4,log_grep pr
+GHSA-g4j6-m3m3-crw8,added,endpoint,,False,1,commit_ref
+GHSA-g4pq-p927-7pgg,added,absent,lower_score,True,3,log_grep tag_diff
+GHSA-g4px-6qhm-hqjm,added,interior,,False,3,commit_ref tag_log
+GHSA-g4r8-28fp-f255,added,endpoint,,False,1,commit_ref
+GHSA-g4vp-4gqr-7v8c,added,endpoint,,False,1,commit_ref
+GHSA-g4w2-6h2r-3m3w,added,absent,selected_reference,False,1,commit_ref
+GHSA-g4wg-mpfg-x2q6,added,endpoint,,False,3,commit_ref
+GHSA-g556-x5vx-qh59,added,endpoint,,False,2,commit_ref tag_diff
+GHSA-g569-49wg-jx5f,added,absent,selected_reference,True,1,pr
+GHSA-g56w-cwg4-hxx9,added,absent,review,False,2,tag_diff tag_log
+GHSA-g56x-7j6w-g8r8,added,endpoint,,False,1,commit_ref
+GHSA-g57g-rvpg-2f2c,added,endpoint,,False,1,commit_ref
+GHSA-g58x-57fv-86jh,added,endpoint,,False,1,commit_ref
+GHSA-g5cj-5h58-j93w,added,endpoint,,False,1,commit_ref
+GHSA-g5h3-w546-pj7f,added,endpoint,,False,3,commit_ref tag_diff
+GHSA-g5m7-57ph-j6p8,added,endpoint,,False,1,commit_ref
+GHSA-g5mj-c26g-vmpm,added,endpoint,,False,1,commit_ref
+GHSA-g5mm-vmx4-3rg7,added,endpoint,,False,2,commit_ref
+GHSA-g5q2-cxgq-h2rw,added,endpoint,,False,6,commit_ref tag_log
+GHSA-g5v7-jchf-7jrr,added,absent,review,False,2,tag_diff
+GHSA-g5vf-v6wf-7w2r,added,endpoint,,False,1,commit_ref
+GHSA-g5vr-rgqm-vf78,added,endpoint,,False,1,commit_ref
+GHSA-g5w6-mrj7-75h2,added,absent,review,False,1,tag_log
+GHSA-g5wh-fw4m-2v28,added,endpoint,,False,1,commit_ref
+GHSA-g5ww-5jh7-63cx,added,endpoint,,False,2,commit_ref tag_log
+GHSA-g627-r579-rw35,original,absent,review,False,5,tag_log
+GHSA-g643-xq6w-r67c,added,absent,review,False,1,tag_log
+GHSA-g644-pr5v-vppf,added,endpoint,,False,1,commit_ref
+GHSA-g64r-xf39-q4p5,added,endpoint,,False,1,commit_ref
+GHSA-g66m-fqxf-3w35,added,endpoint,,False,2,commit_ref log_grep
+GHSA-g66q-grxc-64j3,added,endpoint,,False,1,commit_ref
+GHSA-g6h2-4x64-c59x,original,endpoint,,False,1,commit_ref
+GHSA-g6hf-f9cq-q7w7,added,endpoint,,False,2,commit_ref
+GHSA-g6hg-4v3c-6jq7,added,absent,lower_score,True,1,tag_diff
+GHSA-g6ph-x5wf-g337,added,endpoint,,False,1,commit_ref
+GHSA-g6qq-c9f9-2772,added,endpoint,,False,2,commit_ref log_grep
+GHSA-g6r2-6x46-jpp6,original,endpoint,,False,1,commit_ref
+GHSA-g6v7-vqhx-6v6c,added,endpoint,,False,1,commit_ref
+GHSA-g6vm-3ch8-c6jq,added,absent,review,False,1,tag_log
+GHSA-g6wm-2v64-wq36,added,endpoint,,False,1,commit_ref
+GHSA-g6ww-2x43-h963,added,absent,review,False,1,tag_log
+GHSA-g6x4-57hp-j4xm,original,absent,review,False,1,tag_diff
+GHSA-g74w-93cp-5p3p,added,endpoint,,False,3,commit_ref log_grep
+GHSA-g75c-cjr6-39mc,added,endpoint,,False,7,commit_ref log_grep
+GHSA-g762-h86w-8749,added,absent,review,False,1,log_grep
+GHSA-g76f-gjfx-4rpr,added,endpoint,,False,1,commit_ref
+GHSA-g78x-xmv8-23xp,added,endpoint,,False,1,commit_ref
+GHSA-g7c6-wxjf-8564,added,endpoint,,False,2,commit_ref log_grep
+GHSA-g7fx-mmjc-r7gv,added,absent,lower_score,True,1,tag_log
+GHSA-g7vw-43xg-8m4h,added,absent,review,False,2,tag_diff tag_log
+GHSA-g7wm-22m6-5774,added,endpoint,,False,1,commit_ref
+GHSA-g84f-cmc8-682c,added,endpoint,,False,3,commit_ref log_grep
+GHSA-g86w-v5vg-9gxf,added,unresolved,,False,2,tag_log
+GHSA-g88v-2j67-9rmx,added,endpoint,,False,1,commit_ref
+GHSA-g8c3-6fj2-87w7,added,endpoint,,False,2,commit_ref log_grep
+GHSA-g8fh-pfw3-8rmr,added,endpoint,,False,1,commit_ref
+GHSA-g8hw-794c-4j9g,added,endpoint,,False,6,commit_ref
+GHSA-g8jj-899q-8x3j,added,endpoint,,False,1,commit_ref
+GHSA-g8m5-722r-8whq,added,absent,selected_reference,False,3,pr tag_log
+GHSA-g8p6-p27c-52fx,added,endpoint,,False,2,pr tag_log
+GHSA-g8pg-qrvm-wgh2,added,absent,review,False,1,log_grep
+GHSA-g8ph-74m6-8m7r,added,absent,selected_reference,False,1,pr
+GHSA-g8pj-r55q-5c2v,added,endpoint,,False,4,commit_ref
+GHSA-g8q8-fggx-9r3q,added,endpoint,,False,2,commit_ref tag_log
+GHSA-g8r3-5hwf-qp96,added,absent,selected_reference,False,1,pr
+GHSA-g8vr-x4qh-25qg,added,endpoint,,False,4,commit_ref log_grep
+GHSA-g8xc-6mf7-h28h,added,absent,review,False,2,tag_diff
+GHSA-g93m-8x6h-g5gv,added,unresolved,,False,2,tag_diff tag_log
+GHSA-g96c-x7rh-99r3,added,endpoint,,False,3,commit_ref log_grep
+GHSA-g975-f26h-93g8,added,endpoint,,False,2,commit_ref log_grep
+GHSA-g99m-3m46-4gm9,added,endpoint,,False,1,commit_ref
+GHSA-g9fw-9x87-rmrj,added,endpoint,,False,2,tag_log
+GHSA-g9fx-6j5c-grmw,added,endpoint,,False,4,commit_ref log_grep
+GHSA-g9gf-g5jq-9h3v,added,unresolved,,False,1,tag_diff
+GHSA-g9gq-3pfx-2gw2,added,endpoint,,False,2,commit_ref
+GHSA-g9hg-x9c9-7xgr,added,endpoint,,False,1,commit_ref
+GHSA-g9jj-75mx-wjcx,added,absent,review,False,4,log_grep
+GHSA-g9jj-cgmh-9f38,added,endpoint,,False,2,commit_ref
+GHSA-g9w4-prf3-m25g,added,endpoint,,False,2,commit_ref log_grep
+GHSA-gc2r-ccfh-62v9,added,endpoint,,False,1,commit_ref
+GHSA-gc37-9g7f-96fx,added,absent,lower_score,True,1,tag_diff
+GHSA-gc67-crq6-hgh5,added,absent,lower_score,True,2,tag_log
+GHSA-gc7m-x2cj-3775,added,endpoint,,False,1,commit_ref
+GHSA-gc7q-jgjv-vjr2,added,endpoint,,False,3,commit_ref
+GHSA-gc87-qwmv-7x9x,added,endpoint,,False,2,commit_ref
+GHSA-gc95-3vw8-vg43,added,absent,selected_reference,False,1,commit_ref
+GHSA-gc96-h5pr-839j,added,absent,selected_reference,False,2,commit_ref
+GHSA-gcc7-c8mp-34qx,added,endpoint,,False,5,commit_ref log_grep
+GHSA-gccf-r9xp-x8jx,added,endpoint,,False,1,commit_ref
+GHSA-gcfh-36x4-mgj6,added,endpoint,,False,1,commit_ref
+GHSA-gcg6-xv4f-f749,added,endpoint,,False,1,log_grep
+GHSA-gchq-9r68-6jwv,added,endpoint,,False,6,commit_ref log_grep
+GHSA-gchv-364h-r896,added,absent,lower_score,True,1,tag_log
+GHSA-gcj8-76p4-g2fq,added,absent,selected_reference,False,3,pr tag_log
+GHSA-gcjf-9mgh-3p7g,added,absent,review,False,2,log_grep tag_log
+GHSA-gcvm-c75m-h4p4,added,absent,review,False,1,tag_diff
+GHSA-gcx9-497g-6cp6,added,endpoint,,False,3,commit_ref
+GHSA-gf2j-7qwg-4f5x,added,endpoint,,False,1,commit_ref
+GHSA-gf2v-9hp6-44qg,added,absent,lower_score,True,2,tag_log
+GHSA-gf47-qgg5-9g9q,added,endpoint,,False,3,commit_ref tag_log
+GHSA-gf57-4mp6-m85x,added,endpoint,,False,1,commit_ref
+GHSA-gf7x-2j2x-7f73,added,endpoint,,False,3,commit_ref log_grep
+GHSA-gf8c-j759-86mg,added,endpoint,,False,2,commit_ref log_grep
+GHSA-gf8h-gq53-288j,added,endpoint,,False,1,commit_ref
+GHSA-gf8w-6hcm-rh3j,added,endpoint,,False,1,commit_ref
+GHSA-gfh6-3pqw-x2j4,added,endpoint,,False,2,commit_ref tag_log
+GHSA-gfhj-524q-gcrm,added,endpoint,,False,1,commit_ref
+GHSA-gfhx-jjwq-63gv,added,endpoint,,False,1,commit_ref
+GHSA-gfp2-6qhm-7x43,added,endpoint,,False,4,commit_ref log_grep
+GHSA-gfv5-grx2-9jw2,added,endpoint,,False,3,commit_ref
+GHSA-gfwj-fwqj-fp3v,added,endpoint,,False,3,commit_ref
+GHSA-gfx6-ph4q-q54q,added,absent,review,False,2,tag_diff tag_log
+GHSA-gg53-wf5x-r3r6,added,absent,review,False,4,log_grep
+GHSA-gg57-587f-h5v6,added,endpoint,,False,2,commit_ref
+GHSA-gg69-9wwp-6jx2,added,absent,review,False,2,tag_log
+GHSA-gg7w-pw2r-x2cq,added,endpoint,,False,3,commit_ref log_grep
+GHSA-gg8r-24qm-qfch,added,absent,lower_score,True,1,tag_log
+GHSA-gg9m-fj3v-r58c,added,absent,selected_reference,False,2,commit_ref
+GHSA-gg9m-x3cg-69vh,added,endpoint,,False,2,commit_ref log_grep
+GHSA-gg9r-wr4p-w63h,added,absent,review,False,1,tag_log
+GHSA-ggg2-9786-hwc8,added,endpoint,,False,1,commit_ref
+GHSA-gggp-gh2p-996x,added,absent,selected_reference,False,1,pr
+GHSA-gghc-g8cj-4vfv,added,endpoint,,False,3,commit_ref log_grep
+GHSA-ggjq-8c4c-68r5,added,absent,lower_score,True,1,tag_diff
+GHSA-ggmx-pq89-7mcr,added,endpoint,,False,1,commit_ref
+GHSA-ggx9-4728-588r,added,endpoint,,False,3,commit_ref log_grep
+GHSA-gh5w-gffh-68pr,original,endpoint,,False,1,commit_ref
+GHSA-ghcq-472w-vf4h,original,absent,review,False,3,log_grep
+GHSA-gmhf-37fx-c4q8,original,absent,lower_score,True,1,tag_log
+GHSA-gpqq-59rp-3c3w,original,endpoint,,False,1,pr
+GHSA-gqm2-2gcx-p88w,original,endpoint,,False,2,commit_ref log_grep
+GHSA-grpf-gg7v-5g5h,original,endpoint,,False,1,commit_ref
+GHSA-gv9v-c375-hvmg,original,endpoint,,False,3,commit_ref
+GHSA-gw4j-4229-q4px,original,absent,review,False,1,tag_log
+GHSA-gw55-jm4h-x339,original,interior,,False,1,commit_ref
+GHSA-gwwr-j923-vq7r,original,absent,review,False,2,log_grep
+GHSA-gx69-6cp4-hxrj,original,endpoint,,False,2,commit_ref
+GHSA-gx96-vgf7-hwfg,original,absent,review,False,3,log_grep
+GHSA-h2qv-fj59-j46j,original,absent,review,False,2,tag_log
+GHSA-h3m5-97jq-qjrf,original,endpoint,,False,1,commit_ref
+GHSA-h468-7pvh-8vr8,original,endpoint,,False,3,commit_ref
+GHSA-h48w-c35p-6m8x,original,absent,lower_score,True,2,tag_log
+GHSA-h5fg-jpgr-rv9c,original,absent,review,False,2,tag_log
+GHSA-h5gm-rvw6-2xpx,original,endpoint,,False,3,commit_ref
+GHSA-h656-vmrg-7rr6,original,absent,review,False,1,log_grep
+GHSA-h7w9-c5vx-x7j3,original,absent,review,False,2,log_grep
+GHSA-hc39-rjwp-qffq,original,endpoint,,False,1,log_grep
+GHSA-hccx-cg4v-hrjx,original,endpoint,,False,1,pr
+GHSA-hcjr-322h-429r,original,endpoint,,False,3,commit_ref
+GHSA-hcw3-6459-pwhc,original,unresolved,,False,1,log_grep
+GHSA-hgg7-cghq-xhf4,original,absent,lower_score,True,1,tag_diff
+GHSA-hgpq-42pf-9vfq,original,endpoint,,False,1,commit_ref
+GHSA-hgq9-q8g2-3jmg,original,endpoint,,False,1,pr
+GHSA-hh26-6xwr-ggv7,original,endpoint,,False,2,commit_ref
+GHSA-hj7p-h74j-6gxj,original,absent,review,False,2,log_grep vhash
+GHSA-hjg2-f45w-c566,original,endpoint,,False,3,commit_ref
+GHSA-hp5w-w29m-vg63,original,endpoint,,False,1,commit_ref
+GHSA-hpj9-grjp-7vc7,original,absent,review,False,1,tag_log
+GHSA-hqw5-62gp-rqgm,original,absent,review,False,1,tag_diff
+GHSA-hrwc-pqfm-g6qf,original,absent,lower_score,True,1,tag_log
+GHSA-hvw5-3mgw-7rcf,original,endpoint,,False,1,commit_ref
+GHSA-hw83-jpxr-g225,original,absent,review,False,1,tag_diff
+GHSA-hxf2-gm22-7vcm,original,absent,selected_reference,False,1,pr
+GHSA-hxjg-2jvf-h3rx,original,endpoint,,False,2,commit_ref log_grep
+GHSA-j26w-f9rq-mr2q,original,absent,review,False,4,log_grep tag_diff
+GHSA-j2q8-xx3q-8fqh,original,absent,review,False,1,tag_log
+GHSA-j472-mcq2-95p6,original,endpoint,,False,1,commit_ref
+GHSA-j7f2-cqvq-5jcf,original,endpoint,,False,1,commit_ref
+GHSA-j7h6-xr7g-m2c5,original,endpoint,,False,2,commit_ref
+GHSA-j84c-j8qm-g47r,original,absent,lower_score,True,1,tag_diff
+GHSA-j927-w6g7-7c7w,original,absent,lower_score,True,1,tag_log
+GHSA-j9f9-w8pj-32f8,original,absent,review,False,1,tag_log
+GHSA-j9gf-vw2f-9hrw,original,absent,review,False,1,log_grep
+GHSA-jcmg-9rw5-9rm2,original,absent,review,False,1,tag_log
+GHSA-jfm4-3vv3-fm4v,original,absent,review,False,2,tag_log
+GHSA-jg29-c2qj-wpm3,original,absent,review,False,1,tag_log
+GHSA-jgwc-jh89-rpgq,original,absent,review,False,3,log_grep
+GHSA-jh4v-gfqj-7rhx,original,endpoint,,False,2,commit_ref
+GHSA-jmvv-524f-hj5j,original,endpoint,,False,4,commit_ref
+GHSA-jmw7-ph6p-33cc,original,absent,lower_score,True,1,tag_log
+GHSA-jqmr-2pg9-vfx7,original,absent,review,False,1,tag_log
+GHSA-jv82-75fh-23r7,original,absent,review,False,3,log_grep
+GHSA-jv8x-mm3v-75r7,original,endpoint,,False,1,commit_ref
+GHSA-jvjm-j945-8qwc,original,endpoint,,False,1,commit_ref
+GHSA-jvv4-8wxx-m5r6,original,absent,review,False,1,tag_diff
+GHSA-m297-3jv9-m927,original,endpoint,,False,1,commit_ref
+GHSA-m39w-hqxx-3r48,original,unresolved,,False,2,tag_log
+GHSA-m3c3-9qj7-7xmx,original,absent,review,False,4,log_grep
+GHSA-m4cv-j2px-7723,original,absent,review,False,2,tag_log
+GHSA-m4f8-p58g-j8mj,original,endpoint,,False,1,commit_ref
+GHSA-m69x-pw9p-7j3q,original,absent,review,False,1,tag_diff
+GHSA-mf8h-grfg-j9j3,original,endpoint,,False,1,commit_ref
+GHSA-mfwh-gqx8-c787,original,endpoint,,False,2,commit_ref tag_log
+GHSA-mjmf-7wjw-f5xx,original,endpoint,,False,1,commit_ref
+GHSA-mmrv-3cqg-hpf9,original,absent,review,False,1,log_grep
+GHSA-mq64-j8f9-9gcj,original,absent,review,False,2,tag_log
+GHSA-mqvp-7rrg-9jxc,original,absent,review,False,1,tag_diff
+GHSA-mqvw-jfmh-93qq,original,absent,review,False,2,tag_diff tag_log
+GHSA-mr9j-4j48-xcm2,original,endpoint,,False,1,commit_ref
+GHSA-mrpr-vr82-x88r,original,absent,review,False,2,log_grep
+GHSA-mrr8-fcg7-p2wg,original,absent,review,False,1,log_grep
+GHSA-mvh2-crg5-v77c,original,endpoint,,False,2,commit_ref log_grep
+GHSA-mvq8-hgxh-4v2g,original,absent,lower_score,True,1,tag_log
+GHSA-mwm4-5qwr-g9pf,original,endpoint,,False,1,commit_ref
+GHSA-mx84-frhw-pcg8,original,absent,review,False,1,log_grep
+GHSA-p2gw-f3rv-82mw,original,absent,review,False,2,log_grep
+GHSA-p2vc-m5fv-9w9m,original,absent,review,False,1,log_grep
+GHSA-p334-gfhq-c7w6,original,absent,review,False,1,vhash
+GHSA-p3g4-9xfv-wq9v,original,absent,review,False,1,tag_log
+GHSA-p44q-fmwr-jqr7,original,unresolved,,False,1,tag_log
+GHSA-p5jh-8rxp-wqjj,original,endpoint,,False,1,commit_ref
+GHSA-p5mm-xwgq-whfr,original,absent,review,False,2,tag_log
+GHSA-p6gg-5hf4-4rgj,original,endpoint,,False,2,commit_ref
+GHSA-p7m9-v2cm-2h7m,original,absent,review,False,1,tag_log
+GHSA-p83c-4wj9-p6w9,original,endpoint,,False,1,commit_ref
+GHSA-p9gh-rpjw-78qg,original,absent,review,False,1,tag_log
+GHSA-pc24-753j-gmqf,original,absent,lower_score,True,1,log_grep
+GHSA-pccr-q7v9-5f27,original,endpoint,,False,1,tag_log
+GHSA-pg32-686q-qh6x,original,absent,review,False,3,tag_diff
+GHSA-ph63-chvv-8x46,original,endpoint,,False,1,commit_ref
+GHSA-phj8-4cq3-794g,original,unresolved,,False,1,pr
+GHSA-pmmr-r9v2-59p8,original,absent,lower_score,True,1,tag_log
+GHSA-ppxx-m926-g569,original,absent,selected_reference,False,1,pr
+GHSA-pq2g-wx69-c263,original,absent,review,False,1,log_grep
+GHSA-pwg7-4hxv-v4cw,original,absent,review,False,1,log_grep
+GHSA-px6v-6jhf-j46r,original,endpoint,,False,1,log_grep
+GHSA-px7w-c9gw-7gj3,original,absent,review,False,2,tag_log
+GHSA-px9f-597f-wmcf,original,endpoint,,False,1,commit_ref
+GHSA-q394-h7f5-7f44,original,absent,review,False,1,tag_log
+GHSA-q56h-jjj6-52mf,original,endpoint,,False,2,commit_ref
+GHSA-q87g-7mp5-765q,original,endpoint,,False,1,commit_ref
+GHSA-q9w2-h4cw-8ghp,original,absent,review,False,1,tag_log
+GHSA-qcj2-99cg-mppf,original,absent,review,False,1,log_grep
+GHSA-qh87-2qvh-5jf8,original,absent,lower_score,True,1,tag_log
+GHSA-qmfc-6www-fjqw,original,absent,lower_score,True,1,tag_log
+GHSA-qmhq-876f-cr65,original,absent,lower_score,True,1,log_grep
+GHSA-qr6x-62gq-4ccp,original,absent,review,False,2,log_grep
+GHSA-qv64-w99c-qcr9,original,absent,review,False,2,log_grep
+GHSA-qvq8-cw7f-m7m4,original,endpoint,,False,1,commit_ref
+GHSA-qw22-8w9r-864h,original,endpoint,,False,4,commit_ref tag_log
+GHSA-qw28-g63m-jxqv,original,endpoint,,False,1,commit_ref
+GHSA-qwm8-vgm6-f86p,original,absent,lower_score,True,1,tag_log
+GHSA-qwq9-8rpf-8mp7,original,endpoint,,False,1,commit_ref
+GHSA-r279-47wg-chpr,original,endpoint,,False,3,commit_ref log_grep
+GHSA-r32r-3977-cgc3,original,absent,review,False,2,log_grep
+GHSA-r367-q549-pgr5,original,endpoint,,False,1,commit_ref
+GHSA-r4q3-7g4q-x89m,original,absent,review,False,2,tag_diff
+GHSA-r6mc-mrvr-23cr,original,absent,lower_score,True,1,log_grep
+GHSA-r72x-2h45-p59x,original,absent,lower_score,True,1,tag_log
+GHSA-r8jr-wg88-fq5c,original,absent,review,False,3,log_grep
+GHSA-rcvm-6r79-cf4r,original,endpoint,,False,3,commit_ref
+GHSA-rgfx-7p65-3ff4,original,absent,review,False,2,tag_log
+GHSA-rm7r-xv53-xwc3,original,absent,review,False,1,log_grep
+GHSA-rp82-xvg3-727c,original,absent,lower_score,True,1,tag_log
+GHSA-rpx3-f938-xj5q,original,endpoint,,False,1,commit_ref
+GHSA-rvh4-g2rj-hr9c,original,absent,review,False,4,log_grep
+GHSA-rvww-w62m-hch8,original,endpoint,,False,1,commit_ref
+GHSA-v54f-xcmp-43cr,original,absent,review,False,1,tag_log
+GHSA-v6m2-j92j-2h78,original,absent,review,False,1,tag_diff
+GHSA-v7cm-w955-pj6g,original,absent,review,False,1,tag_diff
+GHSA-v7mf-qgxf-qmvf,original,absent,review,False,1,tag_diff
+GHSA-v93c-cxj5-c398,original,endpoint,,False,1,commit_ref
+GHSA-v9mf-jgq3-c28h,original,absent,review,False,1,tag_log
+GHSA-vc2w-4v3p-2mqw,original,absent,review,False,2,log_grep
+GHSA-vfwh-gvf6-mff8,original,endpoint,,False,1,commit_ref
+GHSA-vhvx-8xgc-99wf,original,absent,selected_reference,False,3,pr
+GHSA-vjv5-gp2w-65vm,original,unresolved,,False,2,tag_log
+GHSA-vmwp-vh32-rj75,original,absent,selected_reference,False,2,commit_ref
+GHSA-vpjm-58cw-r8q5,original,endpoint,,False,2,commit_ref log_grep
+GHSA-vqf4-7m7x-wgfc,original,absent,review,False,1,tag_diff
+GHSA-vvg2-hg3c-mqj3,original,absent,review,False,1,tag_log
+GHSA-vwpg-f6gw-rjvf,original,endpoint,,False,1,commit_ref
+GHSA-w227-xcfx-3pj8,original,absent,review,False,1,tag_diff
+GHSA-w24x-87mr-4r23,original,absent,review,False,2,tag_log
+GHSA-w573-9ffj-6ff9,original,absent,review,False,2,tag_diff tag_log
+GHSA-w595-4975-gm3h,original,absent,review,False,1,tag_log
+GHSA-w88f-j9rc-h7v3,original,absent,review,False,1,tag_log
+GHSA-w898-3ph8-5pgm,original,absent,lower_score,True,1,tag_log
+GHSA-wc96-39fc-566f,original,absent,review,False,2,log_grep tag_log
+GHSA-wf5v-jhxj-q632,original,endpoint,,False,1,commit_ref
+GHSA-wh89-7897-x99h,original,absent,review,False,2,log_grep tag_log
+GHSA-whf8-3h58-2w9f,original,absent,review,False,1,log_grep
+GHSA-wjgm-6hv5-3cvf,original,endpoint,,False,3,commit_ref
+GHSA-wjpw-4j6x-6rwh,original,absent,review,False,2,tag_diff
+GHSA-wp79-cpv2-9g7m,original,endpoint,,False,1,commit_ref
+GHSA-wr62-c79q-cv37,original,endpoint,,False,3,commit_ref
+GHSA-wrhr-54p6-q97f,original,absent,review,False,2,log_grep
+GHSA-wrqf-rrrw-w3mg,original,endpoint,,False,2,log_grep
+GHSA-wrwf-pmmj-w989,original,endpoint,,False,1,commit_ref
+GHSA-wv7f-c794-82v6,original,absent,review,False,1,tag_log
+GHSA-ww38-37g9-m3q3,original,absent,review,False,1,tag_log
+GHSA-x23m-8c2h-6wg7,original,endpoint,,False,1,commit_ref
+GHSA-x27p-5f68-m644,original,absent,review,False,1,tag_log
+GHSA-x2w2-5552-fjv6,original,absent,lower_score,True,1,tag_log
+GHSA-x6jw-2f23-mc5j,original,endpoint,,False,1,commit_ref
+GHSA-x6jx-cxg3-mggh,original,unresolved,,False,1,tag_diff
+GHSA-x7qf-qh3r-mx22,original,absent,review,False,1,tag_log
+GHSA-x83w-23jp-g6pw,original,absent,review,False,2,tag_diff
+GHSA-x939-7fq5-v9v6,original,endpoint,,False,1,commit_ref
+GHSA-xfwj-2f34-32f5,original,endpoint,,False,1,commit_ref
+GHSA-xfxp-ppx7-cqrp,original,endpoint,,False,1,commit_ref
+GHSA-xgqr-5wqw-9fpv,original,absent,review,False,1,log_grep
+GHSA-xj4f-8jjg-vx4q,original,absent,selected_reference,False,3,commit_ref tag_log
+GHSA-xm78-4m3g-7wm7,original,endpoint,,False,3,commit_ref
+GHSA-xmc8-26q4-qjhx,original,endpoint,,False,1,commit_ref
+GHSA-xp44-8vwr-xwmv,original,absent,review,False,1,tag_log
+GHSA-xrr9-rh8p-433v,original,absent,selected_reference,False,1,pr
+GHSA-xrvj-h9w2-3q69,original,endpoint,,False,2,commit_ref
+GHSA-xvmv-4rx6-x6jx,original,endpoint,,False,2,commit_ref tag_log
+GHSA-xvqc-pp94-fmpx,original,absent,review,False,1,tag_log
+GHSA-xwg3-qrcg-w9x6,original,endpoint,,False,3,pr tag_diff tag_log
+GHSA-xx65-cc7g-9pfp,original,absent,review,False,1,tag_diff
+GHSA-xxqh-mfjm-7mv9,original,absent,review,False,2,tag_log

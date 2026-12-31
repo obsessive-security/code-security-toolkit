@@ -1,0 +1,301 @@
+advisory_id,repo,commit,stratum,reference,message,metadata,tag_ancestor,external_endpoint,endpoint_sources
+GHSA-7c2r-3jqf-c9rw,https://github.com/FasterXML/jackson-dataformat-xml,eeff2c312e9d4caa8c9f27b8f740c7529d00524a,commit_ref,supported,inconclusive,reference_only,False,True,morefixes sap
+GHSA-549f-4rpc-3rw9,https://github.com/spring-projects/spring-framework,8cb1151375d2e22e14f3406e05f99fc333a618f7,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-36p3-wjmg-h94x,https://github.com/spring-projects/spring-framework,996f701a1916d10202c1d0d281f06ab1f2e1117e,commit_ref,supported,inconclusive,reference_only,False,True,sap
+GHSA-cr98-64h9-g8cg,https://github.com/jenkinsci/klaros-testmanagement-plugin,7bab10557cc79918f8d61bb92652a7cafb154c22,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-4g38-hrm4-rg94,https://github.com/jenkinsci/jenkins,63cde2daadc705edf086f2213b48c8c547f98358,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-2hw2-62cp-p9p7,https://github.com/apache/zookeeper,af741cb319d4760cfab1cd3b560635adacd8deca,commit_ref,inconclusive,supported,message_only,False,False,
+GHSA-43mq-6xmg-29vm,https://github.com/apache/struts,1ecfbae46543a83e131404f8dcc84b3d0d554854,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-55j7-f5wf-43m4,https://github.com/apache/cxf,deeeaa95a861b355068ca6febc7aa02a4a8c51e5,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-2x3g-rr4w-4qrp,https://github.com/jenkinsci/zohoqengine-plugin,4ab1db6d6af21f43dd15cc328599445519875fa8,commit_ref,supported,supported,both,True,True,ghsa osv
+GHSA-cghg-jcv6-4v5m,https://github.com/jenkinsci/coverity-plugin,34b7c2b07014b8e1e708361170146600db172491,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-72hv-8253-57qq,https://github.com/FasterXML/jackson-core,b0c428e6f993e1b5ece5c1c3cb2523e887cd52cf,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-776q-jw43-fhjx,https://github.com/apache/iotdb,5ad4a940ed84abca27c7e8be86cb371a49900491,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-6h7w-fc84-x7p6,https://github.com/http4s/http4s,52e1890665410b4385e37b96bc49c5e3c708e4e9,commit_ref,supported,inconclusive,reference_only,True,True,cvefixes ghsa morefixes osv
+GHSA-8wch-9gcg-v2pr,https://github.com/apache/tomcat55,0299cb724ea71f304d54adfcdb950f59b01fb421,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-535v-4x9q-446c,https://github.com/apache/hbase,7206ef6427d12785b797797a00153b5437e21cb1,commit_ref,inconclusive,inconclusive,neither,False,False,
+GHSA-fh5w-p2j4-4p8x,https://github.com/jenkinsci/kubernetes-plugin,8dadc2168b108eb45c68037fa941d2594da46d79,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-cp7v-vmv7-6x2q,https://github.com/undertow-io/undertow,8804170ce3186bdd83b486959399ec7ac0f59d0f,commit_ref,supported,supported,both,False,True,sap
+GHSA-3g4c-hjhr-73rj,https://github.com/openhab/openhab-webui,4cbb015bbca80ae3403d6bf9db3ea11c30e888f7,commit_ref,inconclusive,inconclusive,neither,True,False,
+GHSA-645p-88qh-w398,https://github.com/FasterXML/jackson-databind,87d29af25e82a249ea15858e2d4ecbf64091db44,commit_ref,supported,inconclusive,reference_only,False,True,cvefixes ghsa morefixes osv reposvul sap
+GHSA-8xhr-x3v8-rghj,https://github.com/xwiki/xwiki-platform,fcdcfed3fe2e8a3cad66ae0610795a2d58ab9662,commit_ref,supported,supported,both,False,True,cvefixes ghsa morefixes osv reposvul
+GHSA-5rxp-2rhr-qwqv,https://github.com/keycloak/keycloak,2341d6ee7a3567c58fd6a04a419fe4403e13374c,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-xm78-4m3g-7wm7,https://github.com/apache/kafka,9f3468645b968761ca9141d18337cb6adadbae97,commit_ref,inconclusive,inconclusive,neither,True,False,
+GHSA-3jmw-c69h-426c,https://github.com/rundeck/rundeck,67c4eedeaf9509fc0b255aff15977a5229ef13b9,commit_ref,supported,supported,both,True,True,cvefixes ghsa morefixes osv
+GHSA-29q4-gxjq-rx5c,https://github.com/SAP-archive/scimono,413b5d75fa94e77876af0e47be76475a23745b80,commit_ref,supported,inconclusive,reference_only,False,True,ghsa morefixes osv
+GHSA-93qr-h8pr-4593,https://github.com/OpenIdentityPlatform/OpenDJ,08aee4724608e4a32baa3c7d7499ec913a275aaf,commit_ref,supported,supported,both,True,True,ghsa osv
+GHSA-2mfg-cc43-9pcj,https://github.com/langchain4j/langchain4j,13a0698bdfaf105d8aaf0367881df51358596219,commit_ref,supported,inconclusive,reference_only,False,False,
+GHSA-2j4q-9fff-236j,https://github.com/apache/struts,fc2179cf1ac9fbfb61e3430fa88b641d87253327,commit_ref,supported,inconclusive,reference_only,False,True,ghsa morefixes osv
+GHSA-c82r-qg3w-q5mv,https://github.com/apache/lucene-solr,e912b7cb5c68fbb87b874d41068cf5a3aea17da0,commit_ref,supported,inconclusive,reference_only,False,False,
+GHSA-9r24-gp44-h3pm,https://github.com/apache/tika,d1bc09386405d28d6b0f0a29ce8c3e7efd72d6c7,commit_ref,supported,inconclusive,reference_only,True,True,sap
+GHSA-c82r-qg3w-q5mv,https://github.com/apache/lucene-solr,e3b0cfff396a7f92a4f621d598780116da916f3f,commit_ref,inconclusive,inconclusive,neither,False,False,
+GHSA-h5gm-rvw6-2xpx,https://github.com/apache/activemq,0927bcb99e18c517728898be9f125589653ee899,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-9qhq-j4xm-cw48,https://github.com/picketlink/picketlink-bindings,ae6ff4adfc562880e714a089983054b47610ecec,commit_ref,supported,supported,both,True,True,ghsa morefixes osv
+GHSA-46f2-x6h2-x9hx,https://github.com/jenkinsci/file-parameters-plugin,4b7b29d3469dc020ec61a387c0c793c1f1ac31dd,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-9959-6p3m-wxpc,https://github.com/netty/netty,2fa9400a59d0563a66908aba55c41e7285a04994,commit_ref,supported,inconclusive,reference_only,False,True,ghsa morefixes osv reposvul sap
+GHSA-3w9f-2pph-j5vc,https://github.com/xwikisas/application-confluence-migrator-pro,6ced42b1f341fd0ce6734fc58c7d694da5f365fb,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-2jhm-qp48-hv5j,https://github.com/xwiki/xwiki-platform,df8bd49b5a4d87a427002c6535fb5b1746ff117a,commit_ref,supported,supported,both,False,True,cvefixes ghsa morefixes osv reposvul
+GHSA-9cfq-v2hm-c3xr,https://github.com/jenkinsci/github-branch-source-plugin,22d3383002274bc3f4368534eba2b5c852e78b39,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-8qjw-9xgm-c9ff,https://github.com/powsybl/powsybl-core,d8398f689a5ccd505bd62eee2bd6670a29133110,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-h468-7pvh-8vr8,https://github.com/apache/tomcat,6d955cceca841f2eabf2d6c46b59a8c7e1cd6eaa,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-f5h4-wmp5-xhg6,https://github.com/keycloak/keycloak,04e6244c387a1bde86184635a0049537611e3915,commit_ref,supported,inconclusive,reference_only,False,True,ghsa morefixes osv
+GHSA-55vq-xpjf-r2xc,https://github.com/akka/alpakka-kafka,4011b704e93b22f6fd956aac516c7159d384644c,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-6x48-j4x4-cqw3,https://github.com/apache/hadoop,6a4ae6f6eeed1392a4828a5721fa1499f65bdde4,commit_ref,inconclusive,inconclusive,neither,False,False,
+GHSA-hh26-6xwr-ggv7,https://github.com/spring-projects/spring-framework,50177b1ad3485bd44239b1756f6c14607476fcf2,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-5xm9-x7x4-4j5x,https://github.com/elastic/elasticsearch,91ddb124219a5be992644fcf78d7d061e4b7d44c,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-4j2x-v3mr-467m,https://github.com/jeecgboot/JeecgBoot,958cf01649e67c79887c21f9c0ada42b552b7ee3,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-4fwr-mh5q-hchh,https://github.com/quarkusio/quarkus,30d949a4c54ba1057738849a804d2329c09e57be,commit_ref,supported,supported,both,True,True,ghsa osv
+GHSA-g96c-x7rh-99r3,https://github.com/Graylog2/graylog2-server,466af814523cffae9fbc7e77bab7472988f03c3e,commit_ref,supported,supported,both,True,True,ghsa morefixes osv reposvul
+GHSA-g2r3-4g8q-h5rj,https://github.com/jenkinsci/kubernetes-plugin,f26130149c487b1ef8ece9b7b881739c2f8c6736,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-g57g-rvpg-2f2c,https://github.com/OpenNMS/opennms,a47e193f820c222b309763b508009e54b2f0e7f5,commit_ref,supported,inconclusive,reference_only,False,True,ghsa morefixes osv
+GHSA-6gvq-jcmp-8959,https://github.com/altcha-org/altcha-lib-ex,09b2bad466ad0338a5b24245380950ea9918333e,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-2v4m-fw6c-g78f,https://github.com/geonetwork/core-geonetwork,5cacdfaa6db88ef6787495b496a0871c0058b7f4,commit_ref,supported,inconclusive,reference_only,True,False,
+GHSA-4v2w-2wqp-mc85,https://github.com/OpenIdentityPlatform/OpenAM,97a34d9fee17395e8e052bfc45eb5855f436153e,commit_ref,supported,supported,both,True,False,
+GHSA-7hmh-8gwv-mfvq,https://github.com/apache/kylin,1f9f44ceb818b46518176e81c6dea5a0d12750cf,commit_ref,inconclusive,inconclusive,neither,False,False,
+GHSA-cxg2-49rq-8gcr,https://github.com/apache/tomcat55,4faaca9353e5e3f963c7a674b3ac6a0bd1c3757e,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-47g3-mf24-6559,https://github.com/openjdk/jfx,0a52a4cf1d1226e7a3c6d73313fde02e7f36fb11,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-3rmv-2pg5-xvqj,https://github.com/spring-projects/spring-framework,e0de9126ed8cf25cf141d3e66420da94e350708a,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-fmqw-vqh5-cwq9,https://github.com/apache/nifi,cf6f5172503ce438c6c22c334c9367f774db7b24,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-6v25-8wq6-xq4j,https://github.com/hazelcast/hazelcast,361979da12f18950c24719db832ca6c5e7c0534f,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-24rp-q3w6-vc56,https://github.com/pgjdbc/pgjdbc,06abfb78a627277a580d4df825f210e96a4e14ee,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-59g9-7gfx-c72p,https://github.com/apache/tomcat,34115fb3c83f6cd97772232316a492a4cc5729e0,commit_ref,supported,inconclusive,reference_only,True,True,ghsa morefixes osv
+GHSA-4vhf-2hv7-8mrx,https://github.com/apache/activemq,3e5ac6326db59f524a0e71f6b717428607d7b67d,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-85xx-xhjm-rhrw,https://github.com/socketio/socket.io-client-java,8664499b6f31154f49783531f778dac5387b766b,commit_ref,supported,inconclusive,reference_only,False,True,ghsa morefixes osv reposvul
+GHSA-698c-2x4j-g9gq,https://github.com/apache/tomcat,85c63227edabbfb4f2f500fc557480a190135d21,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-329j-jfvr-rhr6,https://github.com/apache/spark,909da96e1471886a01a9e1def93630c4fd40e74a,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-g76f-gjfx-4rpr,https://github.com/eclipse-vertx/vertx-grpc,a76b14a92410c89fcc590c5852d800b565916ccf,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-8jrh-7jg8-fvmv,https://github.com/vaadin/flow,fcd333436248a52870b761ea22c7a81a10b1ab7b,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-7whh-79j3-7c55,https://github.com/Phoenix616/InventoryGui,690fc91d137c6cc04f6ed3a89449050964dd8cb9,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-56r3-f536-5gf7,https://github.com/GeoWebCache/geowebcache,9d010e09c784690ada8af43f594461a2553a62f0,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-gfwj-fwqj-fp3v,https://github.com/spring-projects/spring-framework,85ad63bd35f6f10fa5549ba9a11869144338bd8a,commit_ref,supported,inconclusive,reference_only,False,True,sap
+GHSA-fgxc-mxvw-55mv,https://github.com/jenkinsci/git-parameter-plugin,6fd933c5b1af4ec5dc27edfe2c74931dbff69012,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-7m8v-w6f9-q2f9,https://github.com/jenkinsci/rebuild-plugin,3a4ca33a45fa048c9ab7b7082f87e72c0df848cb,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-8qh4-fghr-6fxg,https://github.com/jenkinsci/google-oauth-plugin,aef26a8425e515a9986412000d6191db95fa9e56,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-4vpr-xfrp-cj64,https://github.com/spring-projects/spring-security,df239b6448ccf138b0c95b5575a88f33ac35cd9a,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-gc95-3vw8-vg43,https://github.com/plutext/docx4j,e06cafb334089f0be02e1c63a7c0a602bd44bf06,commit_ref,supported,inconclusive,reference_only,False,False,
+GHSA-2g95-6x5q-xjwj,https://github.com/yamcs/yamcs,4ff8fda642ea8c3309a4d3f379aa77b763148992,commit_ref,supported,supported,both,False,False,
+GHSA-xrvj-h9w2-3q69,https://github.com/apache/iotdb,9a15b5d13f5b19f13ddb46b799567fbabcb0e541,commit_ref,supported,supported,both,True,True,ghsa osv
+GHSA-98p6-6428-77v7,https://github.com/jenkinsci/neoload-plugin,83c8300c8318502b4f4d4c802dd2a10cadfee4c9,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-8gqp-hr9g-pg62,https://github.com/conductor-oss/conductor,e9816501df1e364a3d39d7fe37d6e167c40eaa1b,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-2f54-v4hm-fx73,https://github.com/apache/flink,8db22cf8fbc4c785f6ffd41c2fd3e8b64a9688cd,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-cw79-fq4f-9r96,https://github.com/liferay/liferay-portal,fc14297acd87703ba1027d691fa27a6b96bbb57c,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-fxp5-37mh-vff5,https://github.com/Blazemeter/blazemeter-jenkins-plugin,9fe5ed70f063c18fd6b64bb4db3cbdb612f653d4,commit_ref,inconclusive,inconclusive,neither,False,False,
+GHSA-864v-5q2g-fr64,https://github.com/jenkinsci/jenkins,e7443ef2ef255253231f3f1db0034fae39f0cba5,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-55j7-f5wf-43m4,https://github.com/apache/cxf,7230648f96573820d5bfa82c92c637391b448897,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-9vrm-747r-668v,https://github.com/jenkinsci/nexus-platform-plugin,1d5e1e9e457af5e8ce8c9a403933d6cb73542dbd,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-73rx-3f9r-x949,https://github.com/apache/tomcat,9044c1672bbe4b2cf4c55028cc8b977cc62650e7,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-c25h-c27q-5qpv,https://github.com/keycloak/keycloak,bde8568d4174a7072f7c7bb507d2c7d05824b1a6,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-2gj2-vj98-j2qq,https://github.com/xwiki/xwiki-platform,0b732f2ef0224e2aaf10e2e1ef48dbd3fb6e10cd,commit_ref,supported,supported,both,False,True,cvefixes ghsa morefixes osv reposvul
+GHSA-7q8p-9953-pxvr,https://github.com/sofastack/sofa-rpc,42d19b1b1d14a25aafd9ef7c219c04a19f90fc76,commit_ref,supported,supported,both,True,True,cvefixes ghsa morefixes osv
+GHSA-9hpq-528p-48j3,https://github.com/jenkinsci/redgate-sql-ci-plugin,18525ee6f01a5bc36040d40f1ff63702ce7280ac,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-fw5f-7c6c-3vmv,https://github.com/primefaces/primefaces,9982c4f7a83f75e3ab06168fa283e3d6128dfd1f,commit_ref,supported,inconclusive,reference_only,False,True,ghsa morefixes osv
+GHSA-7v7g-mh53-89hw,https://github.com/jenkinsci/aws-global-configuration-plugin,783618f98dcda35cee978c54ed8760b9436f5210,commit_ref,supported,supported,both,False,True,ghsa morefixes osv
+GHSA-4w82-r329-3q67,https://github.com/FasterXML/jackson-databind,9bb52c7122271df75435ec7e66ecf6b02b1ee14f,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-9pp5-9c7g-4r83,https://github.com/spring-projects/spring-security,c972de5369a1261ab674a3f5e3a80e8ce3e8cdfb,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-653p-vg55-5652,https://github.com/apache/tomcat,75ff7e8622edcc024b268677aa789ee8f0880ecc,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-9737-qmgc-hfr9,https://github.com/apache/tomcat,6b61911f94d6d8d49ee933c5f1882a7e7c336d2c,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-f6g8-pxvp-9328,https://github.com/jenkinsci/inedo-proget-plugin,9634846c65f204c2b54237674b2cecf66d5d5fdb,commit_ref,supported,supported,both,True,True,ghsa morefixes osv
+GHSA-7qm4-p377-fr2r,https://github.com/apache/activemq,d2e49be3a8f21d862726c1f6bc9e1caa6ee8b581,commit_ref,inconclusive,supported,message_only,False,False,
+GHSA-g8q8-fggx-9r3q,https://github.com/keycloak/keycloak,1987c942f527b9f3bbf2a86ba71ba8ae0154ac37,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv reposvul
+GHSA-fh32-35w2-rxcc,https://github.com/apache/derby,60edeb0cb29daf9d28ece1863db779c1af5a3f62,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-6fvx-r7hx-3vh6,https://github.com/javamelody/javamelody,ef111822562d0b9365bd3e671a75b65bd0613353,commit_ref,supported,inconclusive,reference_only,False,True,cvefixes ghsa morefixes osv reposvul sap
+GHSA-gf47-qgg5-9g9q,https://github.com/apache/thrift,0919c3d5506151514e283a63e1fe1ce83e2449d8,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-436g-2f92-cvhh,https://github.com/jenkinsci/role-strategy-plugin,850a20a3016276d0c0ba4898a876c113a9191da4,commit_ref,supported,supported,both,True,True,ghsa osv
+GHSA-38xm-xhvj-q2qf,https://github.com/jenkinsci/credentials-binding-plugin,0c75238933365aa52b26b7c73fd1f742bfaca9b1,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-695c-x5gc-94gj,https://github.com/apache/camel,3926ab2b7745e36da2cd8e0dc019018bc415aff9,commit_ref,supported,supported,both,False,True,ghsa osv
+GHSA-5jqp-rc23-6528,https://github.com/apache/struts,2f7666e98436e6723ac5bd3ed08203a75c7859a9,commit_ref,inconclusive,supported,message_only,False,False,
+GHSA-7rjp-fgwj-47rw,https://github.com/apache/shenyu,9a02215013037e1cc8cd41f216164628a9e9e28f,commit_ref,supported,supported,both,True,True,ghsa morefixes osv
+GHSA-cjx3-73hr-rpw7,https://github.com/http4s/http4s-scala-xml,326f965a2c45fc2ddbc22545dcf551b0f719f4c8,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-42f2-f9vc-6365,https://github.com/apache/cxf,2de7e14eb95626fffef6f61365186de9a1c9de3d,commit_ref,inconclusive,inconclusive,neither,False,False,
+GHSA-f7w7-6pjc-wwm6,https://github.com/apache/tomcat,b4e9488629bf03b4b65abf335e536e85386d1366,commit_ref,supported,supported,both,True,True,ghsa osv
+GHSA-9cmq-m9j5-mvww,https://github.com/spring-projects/spring-framework,f44d13cb7816e586b86c02421af4f5498391111c,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-7g5f-wrx8-5ccf,https://github.com/geoserver/geoserver,145a8af798590288d270b240235e89c8f0b62e1d,commit_ref,supported,supported,both,False,True,cvefixes ghsa morefixes osv reposvul
+GHSA-cfh5-3ghh-wfjx,https://github.com/apache/httpcomponents-client,9b47e00b5168006718b86839ccf8740cf79cc784,commit_ref,inconclusive,inconclusive,neither,False,False,
+GHSA-f5h9-qx38-2hgp,https://github.com/aws-amplify/aws-sdk-android,c3e6d69422e1f0c80fe53f2d757b8df97619af2b,commit_ref,supported,supported,both,False,True,cvefixes ghsa morefixes osv reposvul
+GHSA-8h2q-qm9x-55jc,https://github.com/apache/tomcat55,b05497eff4311a9657de6dfc53511d0309eb9db4,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-6pff-fmh2-4mmf,https://github.com/apache/cxf,20793d3fed2e73e2785a58ec5b47403306ae4a5c,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-g6r2-6x46-jpp6,https://github.com/liferay/liferay-portal,a0d25a757f002c39d02b93938bc11feb3b0de6f6,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-66q9-f7ff-mmx6,https://github.com/http4s/http4s,b87f31b2292dabe667bec3b04ce66176c8a3e17b,commit_ref,supported,supported,both,False,True,cvefixes ghsa morefixes osv
+GHSA-7r83-w6r8-fh6w,https://github.com/Adobe-Consulting-Services/acs-aem-commons,14d769c86606c4ce9a93c47a19f87e1ad72788d6,commit_ref,supported,inconclusive,reference_only,False,True,ghsa osv
+GHSA-834c-x29c-f42c,https://github.com/xwiki/xwiki-platform,e80d22d193df364b07bab7925572720f91a8984a,commit_ref,supported,supported,both,False,True,cvefixes ghsa morefixes osv
+GHSA-f3gv-cwwh-758m,https://github.com/jmix-framework/jmix,c589ef4e2b25620770b8036f4ad05f1a6250cb6a,commit_ref,supported,inconclusive,reference_only,True,True,ghsa osv
+GHSA-9xv2-5v5q-p794,https://github.com/apache/tomcat,a31181af45e494b6035575519f6d1d33875f050d,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-3rx2-x6mx-grj3,https://github.com/apache/jspwiki,2956ccb307dd4b23b25c8ddeae8d7e7b301c6ff3,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-24rp-q3w6-vc56,https://github.com/pgjdbc/pgjdbc,475e3e2af3033c666fc1c0015159b35455118ae5,tag_log,inconclusive,supported,message_only,False,False,
+GHSA-4m8c-h7fr-gq5c,https://github.com/cloudfoundry/uaa,703542183b14b3ef1e04d68d83484d9eaaeb2f05,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-g5q2-cxgq-h2rw,https://gerrit.googlesource.com/gerrit,2ed0b44e01efdef4090099484f3b126d47fa4e82,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-558x-2xjg-6232,https://github.com/spring-projects/spring-framework,90cfde985ef08e8372ffefda2156f8091f65efe6,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-cphv-7cxw-5hcc,https://github.com/jenkinsci/fstrigger-plugin,73c55eea1f5c225ea733c475fec8ffb4c3c7bf63,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-3rfq-4wpf-qqw3,https://github.com/micronaut-projects/micronaut-core,c2048ab740c2efdfe227813f203176e0ef93f892,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-f2hp-qw27-8wfq,https://github.com/apache/storm,f3bef0363dd976add491326a4aa7a7ec6e1a875c,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-gg69-9wwp-6jx2,https://github.com/spring-attic/spring-pulsar,4b45050869310efd0a908861b2c64cfe05aae4d8,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-86qr-9vqc-pgc6,https://github.com/spring-projects/spring-integration,c83da550a43704744be519aa282b9815fafdd660,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-qmfc-6www-fjqw,https://github.com/apache/dubbo,9b7575aa1c949959c86d29c47625575b58a9dfa9,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-83x9-vc3c-hghc,https://github.com/opensearch-project/security,1d4f54e14ef67778d8daa7c985aee9b88e39b921,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-g5q2-cxgq-h2rw,https://gerrit.googlesource.com/gerrit,10fd930aed1f457202c220a70194de83e1942971,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-3q84-vrvx-rfvf,https://github.com/jenkinsci/jenkins,63cde2daadc705edf086f2213b48c8c547f98358,tag_log,inconclusive,supported,message_only,False,False,
+GHSA-cv9j-7q4x-v2g2,https://github.com/apache/openmeetings,88c4d9037d8837cbfa6dc9ed15355cc49a493e33,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-42j3-498q-m6vp,https://github.com/apache/tomcat80,9b54ff2243077e64a5843570db0cfb734de0f25b,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-8674-26jc-wh98,https://github.com/infinispan/infinispan,612df5794ac564840729bee5dac43ddc2a1e879c,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-6wf9-jmg9-vxcc,https://github.com/x-stream/xstream,652d72f38b33938c54fd3b2ef626cb7dce38001c,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-f866-m9mv-2xr3,https://github.com/spring-projects/spring-framework,b82edcca04e0c98acc0f60a688687abf747ffe3e,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-g9fw-9x87-rmrj,https://github.com/elastic/elasticsearch,25e4878c92a51428d9fe3537d1953848d8a21ec2,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-995c-6rp3-4m4x,https://github.com/apache/mina,ba8c355d82a010d677455df43b49725d21dbd07a,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-6mgp-p75r-vhjm,https://github.com/apache/hugegraph,c09982b0dffa6585ba26decef0a8c08f606e07f9,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-9m3c-qcxr-9x87,https://github.com/apache/tomcat,1ca39b8cafc9f03001e8fb66f90f949e8f643cb7,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-2q7c-5gjm-7q23,https://github.com/spring-projects/spring-security,97a49aa3bf2380208ff0f1d96806b29fa2934327,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-2xv8-gjwh-fv8p,https://github.com/crate/crate,74c998c0dc457f7b5036ec773332923124776114,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-3357-829x-m9pr,https://github.com/apache/cxf-fediz,cb7e832c45e890bc020155ff79a165c3a88de37a,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-mq64-j8f9-9gcj,https://github.com/spring-projects/spring-framework,32170e5847a73ba13dd57a4ca7713096a5db3d1b,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-9fw2-h3hf-293r,https://github.com/spring-projects/spring-data-commons,96e9475b963218bb702959524187342671f6b080,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-4644-hg35-55m9,https://github.com/spring-projects/spring-security,76dc21469e8ef207f122ecc7e191e0133a2600af,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-ffj8-w4rj-vr7v,https://github.com/jenkinsci/ecs-publisher-plugin,e901c02a43bfd41ea1736ba1ed24cb614d821569,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-xwg3-qrcg-w9x6,https://github.com/vaadin/flow,a07e856387a33ce62ea91a555da13b87a0d2d5a2,tag_log,inconclusive,supported,message_only,True,False,
+GHSA-3xf9-pgc2-mr9c,https://github.com/jenkinsci/miniorange-saml-sp-plugin,e3baef140edb7e711909f9bf098225d182e1c450,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-6w62-hx7r-mw68,https://github.com/x-stream/xstream,652d72f38b33938c54fd3b2ef626cb7dce38001c,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-g627-r579-rw35,https://github.com/apache/pulsar,e2316bc0a48bf6fe5a1b0268559303a25da50c39,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-9fw2-h3hf-293r,https://github.com/spring-projects/spring-data-commons,a4f893b66c18c70f2b22f29a2b55097b73c89941,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-8364-hfqj-pwm6,https://github.com/apache/camel,cf77ff12517e84acf9267ac8132a3bce0a76fe43,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-8cw6-5qvp-q3wj,https://github.com/apache/spark,dc24da23341eafb8163ce5292166048750b7f6ed,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-fxqr-px2m-fvc2,https://github.com/jenkinsci/jenkins,b1803a9539ec773e91a9fd126a7ae3c17c98794b,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-c2hw-w9qm-q5r9,https://github.com/jenkinsci/active-choices-plugin,c4912e2fc6b4b1ef5e1c45cdd50f15f22d9893dc,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-fcvm-3cpj-f9qx,https://github.com/apache/shiro,a46600f2cf7856aae4e8507e1e4c7063447845e2,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-mvq8-hgxh-4v2g,https://github.com/jenkinsci/gitlab-oauth-plugin,074f3f4c295056336409b07c3c665cb0a2c37b23,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-5ghv-wxh9-7356,https://github.com/jenkinsci/ease-plugin,2a6070788c20e3d2b7d49781de418cbeeaacc077,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-x27p-5f68-m644,https://github.com/trinodb/trino,d82519245e82fa23a6ea608e99417a566ae52cff,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-cx4m-2p55-rw7j,https://github.com/apache/opennlp,2c6342c05287b30884cdf60c505b83a228ae23ff,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-2fw5-rvf2-jq56,https://github.com/apache/camel,ef10ef7cb453e23c59ea88e2e484c27aa6c589bf,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-g5q2-cxgq-h2rw,https://gerrit.googlesource.com/gerrit,e2349f7fd5926e56accd4c790a7628dd6da2e639,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-ccgv-vj62-xf9h,https://github.com/spring-projects/spring-framework,7ec5c994c147f0e168149498b1c9d4a249d69e87,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-29xx-fhff-36m7,https://github.com/liferay/liferay-portal,47bb9120d3cb0056ec127e50e79bdf605670c0dc,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-4g3j-c4wg-6j7x,https://github.com/snowflakedb/snowflake-jdbc,4be4b184dd9817e5c25688802a24960e73e7537d,tag_log,inconclusive,inconclusive,neither,True,False,
+GHSA-3r28-rgp9-qgv4,https://github.com/pf4j/pf4j,8e0aa198c4e652cfc1eb9e05ca9b64397f67cc72,tag_log,inconclusive,inconclusive,neither,False,True,morefixes
+GHSA-w573-9ffj-6ff9,https://github.com/netty/netty,89aa20ad1c5356b44e1294a59ec05e1ab1fe5924,tag_log,inconclusive,inconclusive,neither,False,False,
+GHSA-23qf-3jf9-h3q9,https://github.com/apache/nifi,1fdca9128bc5d9c61575837e5e08c3b97b86ed97,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-5frh-wx6v-8m2r,https://github.com/jenkinsci/requests-plugin,8cc5719f3367fde28e9b4f76bf92bc39943f719c,log_grep,inconclusive,inconclusive,neither,False,False,
+GHSA-3wgg-3j4j-3f69,https://github.com/jenkinsci/aqua-security-scanner-plugin,a0f949231385746735751703b72df99290be14c6,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-f6r7-6w34-x2gp,https://github.com/keycloak/keycloak,2a8f2ae8041e0e7b0477a5967996e33b6fb2924a,log_grep,inconclusive,inconclusive,neither,True,False,
+GHSA-24rp-q3w6-vc56,https://github.com/pgjdbc/pgjdbc,fe002b31f2c7dcf7e2fe75fe7fd18df4e4503abf,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-5hv6-mh8q-q9v8,https://github.com/xwiki/xwiki-platform,1bf4eadddf3ca35ba536f7add139d5027e1d4272,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-f5fw-25gw-5m92,https://github.com/apache/hadoop,fa80205ad702bab011fe5edee5635bf8a539d5b1,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-g2r3-4g8q-h5rj,https://github.com/jenkinsci/kubernetes-plugin,7a2427aa614cb546295ee1b56a1a6e096b9d31e1,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-7g97-7r3c-5cc6,https://github.com/quarkusio/quarkus,8afe4ff2625aa920fd21c5d136a5fb06b185fde2,log_grep,inconclusive,inconclusive,neither,False,False,
+GHSA-29q6-p2cg-4v23,https://github.com/jenkinsci/pipeline-input-step-plugin,afcfa7836cbfb0fb51377d1c94b963fcc6854d63,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-gghc-g8cj-4vfv,https://github.com/jenkinsci/git-plugin,c1872bb92768365777264d02cf05946d5fab2e01,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-6w8h-26xx-cf8q,https://github.com/xwiki/xwiki-platform,11cd47c33a59c3ab75cd71de12032680659add14,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-6hmm-77r2-h6hr,https://github.com/jenkinsci/ec2-plugin,9bfd247ff09ecb17a2ee1c6f66cbf328e9e2644c,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-6j88-6whg-x687,https://github.com/apache/tomcat,1a7e95d9c3ef18c4efb5eb997fd1553a71dc6c80,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-6g2w-257v-3c9f,https://github.com/apache/camel,865bdecfe602d81150a7a57474d71e721f4fb0ff,log_grep,inconclusive,inconclusive,neither,False,False,
+GHSA-7p4p-v6hr-gp3m,https://github.com/jenkinsci/gitlab-hook-plugin,8e127c3ee8fb164acbf9f73530215f788b531033,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-4f8g-fq6x-jqrr,https://github.com/xwiki/xwiki-platform,ea52592a39ae2ba0aff00f39c6c6445233635a44,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-4x5r-6v26-7j4v,https://github.com/xwiki/xwiki-platform,b389120df967f8ee242694c8c6b6a6abf98f9e0c,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-c5xv-qc8p-mh2v,https://github.com/apache/xmlgraphics-batik,bfbccb6ad213c1c2dea4ce6e9210f057e5ac1229,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-9qrp-h7fw-42hg,https://github.com/xwiki/xwiki-platform,e92ce66267310ae402108af4882ee9668a0a75b9,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-38jc-2rwx-qgxr,https://github.com/jenkinsci/image-tag-parameter-plugin,616d1c9c0d0b533a37d7bc50a469bfb840a2ccd6,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-j9gf-vw2f-9hrw,https://github.com/appsmithorg/appsmith,e498a7bb2ef084a1b07bdd153811a5194dc76824,log_grep,inconclusive,supported,message_only,True,False,
+GHSA-f2x4-547g-rp95,https://github.com/opendaylight/openflowplugin,5678995cadc8c0900a65b52217c174494d7b6c42,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-8vfc-fcr2-47pj,https://github.com/jenkinsci/git-plugin,07e767b907f618f590fc264173a429da7bb5ec7e,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-9768-hprv-crj5,https://github.com/jenkinsci/credentials-binding-plugin,1af775332fc9763b3236fea147fc9db7210ef1e7,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-727h-hrw8-jg8q,https://github.com/pgjdbc/pgjdbc,f6d47034a4ce292e1a659fa00963f6f713117064,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-9fc7-rhq3-wm7x,https://github.com/apache/jackrabbit,fb4fe3601717201934bcbf6eb604d2e1ef2cb7ad,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-8j3x-w35r-rw4r,https://github.com/quarkusio/quarkus,796c38a283818803e33e8e0c1a7c4aefe901bf89,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-57q2-6cp4-9mq3,https://github.com/xwiki/xwiki-platform,a1a67f2a93f1b28fc49d8165a57c789e8a9e10b9,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-8vvh-crqv-jm64,https://github.com/apache/qpid-broker-j,25fa677eebf379b9af35ec8c0cbabe8df7d3f7ad,log_grep,inconclusive,supported,message_only,True,False,
+GHSA-c38m-v4m2-524v,https://github.com/apache/tomcat80,454255f6e30209deab68937be95d1a085a47d168,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-6jfc-mc97-c7wg,https://github.com/jenkinsci/stapler,16f27bd03a0be45b83d9d1000e0b6e6bd3f5cc6a,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-3g8r-4pfx-jmfh,https://github.com/netty/netty,6e3a572823c43658cc12f9931bc4d197a1b6a091,log_grep,inconclusive,inconclusive,neither,False,False,
+GHSA-cx95-q6gx-w4qp,https://github.com/sakaiproject/sakai,f1b076facdb23f55189f7e945a0417edc209fdef,log_grep,inconclusive,inconclusive,neither,True,False,
+GHSA-cv2w-q8c3-xjv7,https://github.com/jenkinsci/jenkins,f4e84978bf855a7b7619e179f8cc4d3a4a0ae487,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-6vqp-h455-42mr,https://github.com/apache/pdfbox,f34a33824c4363b9b683245cb582328dc92b79ca,log_grep,inconclusive,supported,message_only,True,False,
+GHSA-98gq-6hxg-52r6,https://github.com/jenkinsci/jenkins,6c77a71d89290f64c156ebe6badfffd2401b1d98,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-54fx-gm74-q676,https://github.com/smallrye/smallrye-config,8a7058b6810eedef885d2f941ba69174e2a676e1,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-7vpr-jm38-wr7w,https://github.com/xwiki/xwiki-platform,f8718aa033cd37735898c481326422fe3c63ba2a,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-244r-fcj3-ghjq,https://github.com/resteasy/resteasy,aef542c7d74e93079751f3241bb4174609320be5,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-65h2-wf7m-q2v8,https://github.com/undertow-io/undertow,7ef08127a7018c8c1bd555686f6eab97abcbb72d,log_grep,inconclusive,supported,message_only,False,True,morefixes
+GHSA-3738-p9x3-mv9r,https://github.com/xwiki/xwiki-platform,3c5ac0fa7921fef2dc2fbd89ecfeabf837e58d3b,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-c5v8-2q4r-5w9v,https://github.com/xwiki/xwiki-platform,f6ff67b7b362cd78e903cf0ca32542791daa7ec6,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-8vvh-crqv-jm64,https://github.com/apache/qpid-broker-j,1d6a129a97d3eb29c8c53b6becac9702c674fb50,log_grep,inconclusive,supported,message_only,False,True,morefixes
+GHSA-298r-5c48-7q2r,https://github.com/jenkinsci/junit-plugin,81bb9579a019b5cabb04a6da47aecb561b2867e9,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-rvh4-g2rj-hr9c,https://github.com/jenkinsci/warnings-ng-plugin,3a4d44156874afcb925988891a7131296b752442,log_grep,inconclusive,supported,message_only,True,False,
+GHSA-g9jj-75mx-wjcx,https://github.com/xwiki/xwiki-platform,7de27b26d29358b9c8070d9df521dc9dac773a5b,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-98hq-4wmw-98w9,https://github.com/ls1intum/Ares,6760caed2492956834f6e6141a9ca42000a9a550,log_grep,inconclusive,supported,message_only,True,False,
+GHSA-8692-g6g9-gm5p,https://github.com/xwiki/xwiki-platform,ae9625b7cf40d6e7aaa9f09736cb188cabb8c358,log_grep,inconclusive,supported,message_only,False,False,
+GHSA-9rfr-pf2x-g4xf,https://github.com/geoserver/geoserver,78261707733baa839e4d55a0c94d5eae56d58a64,log_grep,inconclusive,inconclusive,neither,False,False,
+GHSA-73x3-8mrg-5r93,https://github.com/liferay/liferay-portal,99861244fce70c0e26457002ffef51b925ebdf2c,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-5jmj-h7xm-6q6v,https://github.com/FasterXML/jackson-databind,446f4ce26371980a5634cf47fedc376b5e411ac6,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-254q-rp36-v2m8,https://github.com/apache/cxf,f3e4e05330ad28612e0ec29c1d183376a0f09af8,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-3vcp-r62v-xpvg,https://github.com/apache/dolphinscheduler,f7358c3e5e94ab9c07c018061fee227267da3c52,tag_diff,inconclusive,inconclusive,neither,True,False,
+GHSA-8xj2-47xw-q78c,https://github.com/keycloak/keycloak,f2f6ee737eba91421033fe349dddc0525b146f06,tag_diff,inconclusive,inconclusive,neither,True,False,
+GHSA-fjqm-246c-mwqg,https://github.com/bcgit/bc-java,413b42f4d770456508585c830cfcde95f9b0e93b,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-4q2v-9p7v-3v22,https://github.com/reactor/reactor-netty,8d882ffab7c4fa73dd03d3a3e35d2336dc865e52,tag_diff,inconclusive,inconclusive,neither,True,False,
+GHSA-45v7-65q8-x294,https://github.com/jenkinsci/atlassian-bitbucket-server-integration-plugin,501348a490f8f2779ac3e417e9f1af996ad92dd6,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-xwg3-qrcg-w9x6,https://github.com/vaadin/flow,3a0bec8198b110458ccea3d5165de9d402817426,tag_diff,inconclusive,inconclusive,neither,True,False,
+GHSA-94g8-xv23-7656,https://github.com/vaadin/flow-components,5283bd8c953015179d08afe0e6270d225c8b1d5f,tag_diff,inconclusive,inconclusive,neither,True,False,
+GHSA-98fp-r22g-wpj7,https://github.com/jenkinsci/jenkins,9b55a271f7696b2cf7175d1438765449afe94efc,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-hw83-jpxr-g225,https://github.com/jenkinsci/monitoring-plugin,242d120e198c353d32f60afda6e76140afd3707f,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-4gq5-ch57-c2mg,https://github.com/FasterXML/jackson-databind,63d48ff05508a5f52ff10035602f079d2f3390fb,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-8572-5jrg-mx52,https://github.com/jenkinsci/jenkins,a6c21b6329a5c42393da727a6ba25476909fd7f6,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-6r5v-hp32-fjqw,https://github.com/apache/ws-wss4j,2e4300f478f1b5fd6d03d4ec988dabbe1f3e45a1,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-cx84-43xc-3gm2,https://github.com/liferay/liferay-portal,c8185aaa7d8f067fc8b7ea77d4a21a04e68fb3aa,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-37pw-qw47-4jxm,https://github.com/apache/hadoop,27e2b4b36456ea5f42d38329dcc6bee0cb7b7ac0,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-pg32-686q-qh6x,https://github.com/apache/cxf,2eb4e03e2dd6cc4b1f4d1fd478786d231d340020,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-w573-9ffj-6ff9,https://github.com/netty/netty,f05f765d81460799c53123a207f665bf3b465171,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-7ccv-hhvc-62hg,https://github.com/apache/ranger,4a34f48af48f7ed13cacdf6bcf501b1f9331af39,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-7v85-6hv2-rwgw,https://github.com/apache/jmeter,093aab3445c685201ad238c0a68764c80ce13744,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-35xx-9xrg-gwhf,https://github.com/apache/atlas,bbd4fbab77ef0898eb05bd4cf52f5a1a4346b731,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-4vpr-xfrp-cj64,https://github.com/spring-projects/spring-security,0686b461afdbfa2404b2248b8de4fef97561cace,tag_diff,inconclusive,inconclusive,neither,True,False,
+GHSA-895m-ww55-59vw,https://github.com/apache/hadoop,c3b7425bf108a600889a4d59ae947b6f7523dcca,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-g93m-8x6h-g5gv,https://github.com/apache/zookeeper,67037ad9087b4e554f77427e88d40df1eb19d6d3,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-7m5c-fgwf-mwph,https://github.com/spring-projects/spring-hateoas,11a77b707d12d0330913e867617020465c681b7a,tag_diff,inconclusive,inconclusive,neither,True,False,
+GHSA-8vvp-525h-cxf9,https://github.com/apache/wicket,31f24a04186ab42a411f1337935e06f67306fad8,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-6xxc-4jc4-7jv3,https://github.com/liferay/liferay-portal,b4845f135cec571e5f0e20c59cb8fbde8f4a143d,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-4pm3-f52j-8ggh,https://github.com/geoserver/geoserver,f3028095d6881d3b2f500a20901de4baf1085811,tag_diff,inconclusive,inconclusive,neither,True,False,
+GHSA-3h2q-m63q-9cf6,https://github.com/jenkinsci/perfecto-plugin,52c09ad2e26416211e4009b095c4f16508b27b8a,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-g6x4-57hp-j4xm,https://github.com/liferay/liferay-portal,640e2049545c36e03a2808b19f6c1229afd51e90,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-4fh8-pm7g-pmxq,https://github.com/apache/hadoop,f49b044cbf08e797b25c6e0c8e6ede98e904773a,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-4vv4-crw4-8pcw,https://github.com/apache/dolphinscheduler,bcf1b672557f71480dbffe1be35338c4f7bed18e,tag_diff,inconclusive,inconclusive,neither,True,False,
+GHSA-g5v7-jchf-7jrr,https://github.com/apache/cxf,02b8e46137a0c628d4daa93bda235949b2eb5ab2,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-6jq2-789q-fff2,https://github.com/apache/tika,a1f48b0a6f9cdf65ea01f7f3108e1590e96a086c,tag_diff,inconclusive,inconclusive,neither,True,False,
+GHSA-54w6-vxfh-fw7f,https://github.com/http4s/http4s,fcc1dd91b4ab9cb63eed1007bafdc122603bad3b,tag_diff,inconclusive,inconclusive,neither,False,False,
+GHSA-5v29-34h8-v68r,https://github.com/mapfish/mapfish-print,cc2528102837a6034470f2bf7e08e6181ed62d7d,pr,inconclusive,supported,message_only,False,False,
+GHSA-6jj6-gm7p-fcvv,https://github.com/geotools/geotools,e53e5170ba71521728875a436c80616cfb03c1e8,pr,inconclusive,inconclusive,neither,False,False,
+GHSA-7v39-jjj6-j4j4,https://github.com/OpenNMS/opennms,66b4ba96a18b9952f25a350bbccc2a7e206238d1,pr,inconclusive,inconclusive,neither,False,False,
+GHSA-cr3q-pqgq-m8c2,https://github.com/swagger-api/swagger-ui,01a3e55960f864a0acf6a8d06e5ddaf6776a7f76,pr,inconclusive,supported,message_only,False,True,morefixes
+GHSA-6hg6-v5c8-fphq,https://github.com/apache/logging-log4j2,3b1e54c1784e8e456233caf2eafead9e40848f3e,pr,inconclusive,supported,message_only,False,False,
+GHSA-3gh6-v5v9-6v9j,https://github.com/jetty/jetty.project,6ce5a0fbcdf06ae647dfd304dd81a1f9b0691a5c,pr,inconclusive,inconclusive,neither,False,False,
+GHSA-9x82-rm84-c6x7,https://github.com/DSpace/DSpace,22a959590326132f68de7ca004f7060b4fdbc5aa,pr,inconclusive,supported,message_only,False,False,
+GHSA-gggp-gh2p-996x,https://github.com/eclipse-lemminx/lemminx,3380571208f585401a177735585c07b6daa32c4e,pr,inconclusive,inconclusive,neither,False,False,
+GHSA-33j3-g875-37rp,https://github.com/keycloak/keycloak,ec91304ce897094fa7f35cbd78f94d7aaa50054a,pr,inconclusive,inconclusive,neither,False,False,
+GHSA-79jr-8fhm-8wv3,https://github.com/OpenNMS/opennms,0975e71f1b738b4db1abd41905f7b754e52faebb,pr,inconclusive,inconclusive,neither,False,False,
+GHSA-g2hf-g7fh-vg92,https://github.com/apache/brooklyn-server,f1d89ad974245b2aeeb476ff2101279ee8f14712,pr,inconclusive,supported,message_only,False,False,
+GHSA-4jrv-ppp4-jm57,https://github.com/google/gson,e6fae590cf2a758c47cd5a17f9bf3780ce62c986,pr,inconclusive,supported,message_only,False,True,morefixes
+GHSA-f4qr-f4xx-hjxw,https://github.com/opensearch-project/security,42b936ef140fc143001c83fc03b6402d13ca4677,pr,inconclusive,supported,message_only,False,False,
+GHSA-8jrh-7jg8-fvmv,https://github.com/vaadin/flow,02fc30b3a187799621849e6ba4974e8d160daade,pr,inconclusive,supported,message_only,False,False,
+GHSA-7v35-qwwj-p98g,https://github.com/diffplug/spotless,e3f97f5e1a2a07a2593c576856a04c13dc77e73c,pr,inconclusive,supported,message_only,False,True,morefixes
+GHSA-c827-pw3m-67w7,https://github.com/DSpace/DSpace,7a9daa1942c2790e1d3f70a1670c2feffe2bf2a6,pr,inconclusive,supported,message_only,False,False,
+GHSA-g8m5-722r-8whq,https://github.com/jetty/jetty.project,45e474b7d535d3f0bf8a26eca4daea848db797ca,pr,inconclusive,supported,message_only,False,False,
+GHSA-fg2v-w576-w4v3,https://github.com/netplex/json-smart-v2,21dad441f96863d41ad53a28c48478b9ef2ce1a7,pr,inconclusive,supported,message_only,False,False,
+GHSA-76vr-72mv-mf3q,https://github.com/apache/tomcat,bd325e29762ca3f7a0801907bfbe5471effbbfff,svn,inconclusive,inconclusive,neither,True,False,
+GHSA-6qr6-x7jm-x2q6,https://github.com/apache/tomcat,5ea5171b735ab0c636850e23e154fc957b0ab39d,svn,inconclusive,inconclusive,neither,True,False,
+GHSA-6cr4-7c7p-p3xv,https://github.com/apache/tomcat,511eff8144f6b28eb49b5c4a04b5ed9a66670175,svn,inconclusive,inconclusive,neither,False,False,
+GHSA-9xrj-439h-62hg,https://github.com/apache/tomcat55,83adfde198d8f9305edbd240e0081a2bb7902cfd,svn,inconclusive,inconclusive,neither,False,False,
+GHSA-28cq-6rmx-pjq4,https://github.com/apache/tomcat55,83adfde198d8f9305edbd240e0081a2bb7902cfd,svn,inconclusive,inconclusive,neither,False,False,
+GHSA-6vx3-hr43-cfrh,https://github.com/apache/tomcat,c8601f802df5f0a190b6a70a7c36727e06eb9fbd,svn,inconclusive,inconclusive,neither,False,False,
+GHSA-fmj5-wv96-r2ch,https://github.com/apache/httpcomponents-client,d954cd287dfcdad8f153e61181e20d253175ca8c,svn,inconclusive,inconclusive,neither,False,False,
+GHSA-3p5r-7cw3-2m67,https://github.com/apache/tomcat,f505d993d47d75d762c632cef6a622928ed4bcd6,svn,inconclusive,inconclusive,neither,True,False,
+GHSA-99rf-92v6-cwx4,https://github.com/apache/tomcat,74a0585c82d981e80c82cd88d1cbcdb80082b77b,svn,inconclusive,inconclusive,neither,True,False,
+GHSA-6vx3-hr43-cfrh,https://github.com/apache/tomcat80,703408c831931476085a5f6198414ad48d03cd57,svn,inconclusive,inconclusive,neither,False,False,
+GHSA-fvm3-cfvj-gxqq,https://github.com/apache/commons-fileupload,774ef160d591b579f703c694002e080f99bcd28b,svn,inconclusive,supported,message_only,False,False,
+GHSA-7vr5-72w7-q6jc,https://github.com/jenkinsci/script-security-plugin,85d16bd851b355458f6396dbc4f92c3e0eebcd72,vhash,inconclusive,supported,message_only,False,False,
+GHSA-5hfv-mg5x-mv32,https://github.com/jenkinsci/workflow-cps-global-lib-plugin,ace0de3c2d691662021ea10306eeb407da6b6365,vhash,inconclusive,inconclusive,neither,True,False,
+GHSA-6473-gqrj-4p65,https://github.com/jenkinsci/workflow-cps-plugin,230593e03e9fce8d92b63f02b150d6852dbe06ce,vhash,inconclusive,inconclusive,neither,True,False,
+GHSA-2m9w-9xh2-wxc3,https://github.com/jenkinsci/workflow-multibranch-plugin,71c3f0a6ccdb2ba43f43686826b0d62160df85e8,vhash,inconclusive,inconclusive,neither,False,False,
+GHSA-7qw2-h9gj-hcvh,https://github.com/jenkinsci/workflow-cps-global-lib-plugin,576c103aff861c8d241eaed2c927dcc8c9a797ad,vhash,inconclusive,inconclusive,neither,False,False,
+GHSA-p334-gfhq-c7w6,https://github.com/jenkinsci/script-security-plugin,94c9ce46486198c13d70c330587c74952e69b15a,vhash,inconclusive,supported,message_only,True,False,
+GHSA-cgh7-rgqg-hrcx,https://github.com/jenkinsci/job-config-history-plugin,3039470161ada86f4091c75fc779ebfdb69f3210,vhash,inconclusive,supported,message_only,True,False,
+GHSA-9v8g-f9mq-739g,https://github.com/jenkinsci/pipeline-maven-plugin,003efafd6e818ef9f964dc343c323751d010ca1f,vhash,inconclusive,supported,message_only,True,False,
+GHSA-2m9w-9xh2-wxc3,https://github.com/jenkinsci/workflow-multibranch-plugin,9b4218eea50f8af91d7b0b73788b5b60fc807a85,vhash,inconclusive,inconclusive,neither,True,False,
+GHSA-hj7p-h74j-6gxj,https://github.com/jenkinsci/azure-ad-plugin,907382dd9b9807a56b9855222512add4e3fd0c9c,vhash,inconclusive,supported,message_only,False,False,
+GHSA-6fpp-rgj9-8rwc,https://github.com/FasterXML/jackson-databind,bf93aeb39ee9b1ea1ac4e1625e7d33377d1007f5,compare,inconclusive,inconclusive,neither,False,False,
+GHSA-2hjr-fg6c-v2h6,https://github.com/HubSpot/jinjava,b5572e3fdf49608f7f5a49cbc822e232ac20ed67,compare,inconclusive,inconclusive,neither,False,False,
+GHSA-8rf5-92jh-3vc9,https://github.com/OWASP/json-sanitizer,d9261ad22872f84c3948f9711454b5630e3e977d,compare,inconclusive,inconclusive,neither,True,False,
