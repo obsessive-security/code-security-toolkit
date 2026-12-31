@@ -38,7 +38,7 @@ class Stats:
 
 
 def download(url: str, dest: Path) -> None:
-    req = urllib.request.Request(url, headers={"User-Agent": "osv-reader-dumper"})
+    req = urllib.request.Request(url, headers={"User-Agent": "code-security-toolkit-osv-dumper"})
     with urllib.request.urlopen(req, timeout=120) as resp, open(dest, "wb") as f:
         total = int(resp.headers.get("Content-Length") or 0)
         done = 0
