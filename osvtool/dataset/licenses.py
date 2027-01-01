@@ -10,17 +10,24 @@ commit when different):
   3. Nearest ancestor pom.xml <licenses> block.
   4. Fallback to the repo's HEAD root / common subdirs (recorded as source="head_license_file").
 
+Explicit notices in cached source and template headers can fill gaps when evidence is
+absent, a license link is broken or a notice specifies per-file exceptions. Source blobs
+stay out of the license table. MIT-LICENSE.txt and src/main/resources/license.txt are
+last-resort candidates when no project license or file header was found.
+
 Output (re-runnable; never touches manifest.json, which materialize owns):
   <adv>/licenses.json                  per fix, per file: spdx, source, license path, blob
   <dataset>/_licenses/<blob>.txt       each distinct license text stored once
 
 Trees are read offline (one `git ls-tree` per repo+commit); missing license blobs are batch-fetched
-once per repo through gitrepo's git runner unless `--no-fetch` is set.
+through gitrepo's git runner unless `--no-fetch` is set.
 """
 from __future__ import annotations
 
 import json
+import posixpath
 import re
+import xml.etree.ElementTree as ET
 import sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -145,10 +152,6 @@ _NAME_RULES: list[tuple[str, str]] = [
 ]
 _NAME_RES = [(spdx, re.compile(rf"(?<![a-z0-9]){re.escape(p)}(?![a-z0-9])")) for spdx, p in _NAME_RULES]
 
-_POM_LICENSES = re.compile(r"<licenses>(.*?)</licenses>", re.S | re.I)
-_POM_LICENSE = re.compile(r"<license>(.*?)</license>", re.S | re.I)
-_POM_FIELD = re.compile(r"<(name|url)>\s*(.*?)\s*</\1>", re.S | re.I)
-
 
 def is_license_filename(name: str) -> bool:
     if not LICENSE_NAME.match(name):
@@ -168,12 +171,20 @@ def _norm(text: str) -> str:
 def classify_text(text: str) -> str:
     """SPDX id of a license text, or NOASSERTION."""
     t = _norm(text)
+    if t.startswith("木兰宽松许可证, 第2版"):
+        return "MulanPSL-2.0"
+    if t.startswith("eclipse public license -v 1.0"):
+        return "EPL-1.0"
+    if t.startswith("common public license version 1.0"):
+        return "CPL-1.0"
     best: tuple[int, int, str] | None = None
     for order, (spdx, phrase) in enumerate(_TEXT_RULES):
         pos = t.find(phrase)
         if pos >= 0 and (best is None or (pos, order) < best[:2]):
             best = (pos, order, spdx)
     if best is None:
+        if t.startswith("/*"):
+            return _header_license(text) or "NOASSERTION"
         return "NOASSERTION"
     spdx = best[2]
     if spdx == "BSD":
@@ -198,12 +209,15 @@ def classify_name(name: str) -> str:
 
 def pom_licenses(pom: str) -> list[str]:
     """SPDX ids declared in a pom.xml <licenses> block (may be several: dual licensing)."""
-    m = _POM_LICENSES.search(pom)
-    if not m:
-        return []
+    project = _pom_xml(pom)
+    licenses = project.find("{*}licenses") if project is not None else None
+    return _license_ids(licenses) if licenses is not None else []
+
+
+def _license_ids(licenses: ET.Element) -> list[str]:
     out = []
-    for lic in _POM_LICENSE.findall(m.group(1)):
-        fields = " ".join(v for _, v in _POM_FIELD.findall(lic))
+    for lic in licenses.findall("{*}license"):
+        fields = " ".join(lic.findtext("{*}" + key, "") for key in ("name", "url"))
         spdx = classify_name(fields)
         if spdx not in out:
             out.append(spdx)
@@ -221,7 +235,7 @@ def _expr(ids: list[str]) -> str:
     return " OR ".join(uniq) if uniq else "NOASSERTION"
 
 
-def _ls_dirs(repo: Repo, commit: str, dirs: set[str]) -> dict[str, dict[str, str]]:
+def _ls_dirs(repo: Repo, commit: str, dirs: set[str], links: set[tuple[str, str]]) -> dict[str, dict[str, str]]:
     """List blobs directly inside each directory in `dirs` at `commit` in one offline git call."""
     if not dirs:
         return {}
@@ -238,6 +252,8 @@ def _ls_dirs(repo: Repo, commit: str, dirs: set[str]) -> dict[str, dict[str, str
         parts = meta.split()
         if len(parts) == 3 and parts[1] == b"blob":
             full_s = full.decode("utf-8", "replace")
+            if parts[0] == b"120000":
+                links.add((commit, full_s))
             parent_d = "" if "/" not in full_s else full_s.rsplit("/", 1)[0]
             bname = full_s.rsplit("/", 1)[-1]
             by_dir.setdefault(parent_d, {})[bname] = parts[2].decode()
@@ -268,9 +284,9 @@ def fetch_missing_blobs(repo: Repo, oids: set[str]) -> int:
     return len(missing)
 
 
-def _read_blob(repo: Repo, sha: str) -> str | None:
+def _read_blob(repo: Repo, sha: str, *, fetch: bool = False) -> str | None:
     try:
-        return repo.run("cat-file", "blob", sha, lazy_fetch=False).decode("utf-8", "replace")
+        return repo.run("cat-file", "blob", sha, lazy_fetch=fetch).decode("utf-8", "replace")
     except GitError:
         return None
 
@@ -299,6 +315,84 @@ def _pick_candidates(by_dir: dict[str, dict[str, str]], path: str, head_dirs: di
     return "none", []
 
 
+def _relative_blob(repo: Repo, commit: str, path: str, target: str) -> tuple[str, str] | None:
+    rel = posixpath.normpath(posixpath.join(posixpath.dirname(path), target))
+    if not target or rel.startswith("/") or ".." in PurePosixPath(rel).parts or "\0" in rel:
+        return None
+    try:
+        sha = repo.run("rev-parse", "--verify", f"{commit}:{rel}", lazy_fetch=False).decode().strip()
+    except GitError:
+        return None
+    return (rel, sha) if _HEX40.fullmatch(sha) else None
+
+
+def _pom_xml(text: str) -> ET.Element | None:
+    if "<!DOCTYPE" in text:
+        return None
+    try:
+        return ET.fromstring(text)
+    except ET.ParseError:
+        return None
+
+
+def _matches_parent(parent: ET.Element, candidate: ET.Element) -> bool:
+    for key in ("groupId", "artifactId", "version"):
+        expected = parent.findtext("{*}" + key)
+        actual = candidate.findtext("{*}" + key)
+        if not actual and key != "artifactId":
+            actual = candidate.findtext("{*}parent/{*}" + key)
+        if not expected or expected != actual or "$" in expected:
+            return False
+    return True
+
+
+def _header_license(text: str) -> str | None:
+    match = re.match(
+        r"\s*(?:<\?xml[^>]+\?>\s*|package [\w.]+;\s*)?"
+        r"(?:/\*(.*?)\*/|<!--(.*?)-->|((?:[ \t]*//[^\n]*(?:\n|$))+))", text[:4096], re.S)
+    if not match:
+        return None
+    comment = next(part for part in match.groups() if part is not None)
+    lines = re.sub(r"(?m)^[ \t]*(?:\*+|//|-[ \t])", "", comment)
+    header = _norm(lines.replace("*", " "))
+    if "spdx-license-identifier:" in header:
+        if header.count("spdx-license-identifier:") == 1 and header.endswith("spdx-license-identifier: mpl-2.0"):
+            return "MPL-2.0"
+        return None
+    if ("the asf licenses this file to you under the apache license, version 2.0" in header
+            or re.search(r'(?m)^\s*licensed under the apache license, version 2\.0 \(the "license"\)', lines, re.I)):
+        return "Apache-2.0"
+    if ("permission is hereby granted, free of charge, to any person obtaining a copy" in header
+            and "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell" in header):
+        return "MIT"
+    if "under the terms of the gnu lesser general public license as published by the free software foundation;" in header:
+        if "either version 2.1 of the license, or (at your option) any later version" in header:
+            return "LGPL-2.1-or-later"
+        if "foundation; version 2.1 of the license." in header:
+            return "LGPL-2.1-only"
+    if "under the terms of version 2.1 of the gnu lesser general public license as published by the free software foundation." in header:
+        return "LGPL-2.1-only"
+    if "terms of the eclipse public license v1.0 which accompanies this distribution" in header:
+        return "EPL-1.0"
+    if "subject to the apple public source license version 1.1 (the 'license')" in header:
+        return "APSL-1.1"
+    if "this file is hereby placed into the public domain." in header:
+        return "LicenseRef-Public-Domain"
+    if ("redistribution and use in source and binary forms, with or without modification" in header
+            and "neither the name" in header and "endorse or promote" in header):
+        return "BSD-3-Clause"
+    return None
+
+
+def _file_header(repo: Repo, commit: str, path: str) -> dict | None:
+    if not path.endswith((".java", ".kt", ".scala", ".groovy", ".js", ".xml", ".jelly", ".c", ".h")):
+        return None
+    spdx = _header_license(_read_blob(repo, f"{commit}:{path}") or "")
+    if not spdx:
+        return None
+    return {"spdx": spdx, "source": "file_header", "files": []}
+
+
 def resolve_repo_licenses(
     repo: Repo,
     queries: list[tuple[str, str]],
@@ -308,15 +402,15 @@ def resolve_repo_licenses(
 ) -> dict[tuple[str, str], dict]:
     """Resolve licenses for all (commit, path) queries in one repo.
 
-    Pass 1 lists trees offline (one git call per commit). Pass 2 batch-fetches any missing
-    candidate blobs once for the repo. Pass 3 classifies blobs and saves each unique text once.
+    Batch-fetch initial candidates, then follow local references at the same revision.
     """
     dirs_by_commit: dict[str, set[str]] = {}
     for commit, path in queries:
-        s = dirs_by_commit.setdefault(commit, set(_EXTRA_DIRS))
+        s = dirs_by_commit.setdefault(commit, {*_EXTRA_DIRS, "src/main/resources"})
         s.update(ancestors(path))
 
-    trees = {c: _ls_dirs(repo, c, dirs) for c, dirs in dirs_by_commit.items()}
+    links: set[tuple[str, str]] = set()
+    trees = {c: _ls_dirs(repo, c, dirs, links) for c, dirs in dirs_by_commit.items()}
     head_dirs: dict[str, dict[str, str]] = {}
 
     picks: dict[tuple[str, str], tuple[str, list[tuple[str, str]]]] = {}
@@ -328,12 +422,11 @@ def resolve_repo_licenses(
         picks[q] = (src, items)
 
     if need_head:
-        head_dirs = _ls_dirs(repo, "HEAD", {"", *_EXTRA_DIRS})
+        head_dirs = _ls_dirs(repo, "HEAD", {"", *_EXTRA_DIRS}, links)
         for q, (src, _) in list(picks.items()):
             if src == "none":
                 picks[q] = _pick_candidates(trees.get(q[0], {}), q[1], head_dirs)
 
-    # Also check ancestor pom.xml fallback if a pom had no <licenses> block (rare) or license file was NOASSERTION
     oids = {sha for _, items in picks.values() for _, sha in items}
     fetch_error: str | None = None
     if fetch and oids:
@@ -343,55 +436,107 @@ def resolve_repo_licenses(
             fetch_error = str(e)
 
     blob_spdx: dict[str, str] = {}
-    pom_spdx: dict[str, list[str]] = {}
+    mixed_notices: set[str] = set()
+    poms: dict[str, ET.Element | None] = {}
     results: dict[tuple[str, str], dict] = {}
 
+    def read_pom(sha: str) -> ET.Element | None:
+        if sha not in poms:
+            poms[sha] = _pom_xml(_read_blob(repo, sha, fetch=fetch and sha not in oids) or "")
+        return poms[sha]
+
     for q, (src, items) in picks.items():
-        if src == "none":
-            results[q] = {"spdx": "NOASSERTION", "source": "none", "files": []}
-            continue
         if src == "pom":
-            # Walk ancestor poms nearest-first until one declares <licenses>.
-            chosen_rel, chosen_sha, ids = items[0][0], items[0][1], []
+            chosen_rel, chosen_sha = items[0]
+            ids = []
             for rel, sha in items:
-                if sha not in pom_spdx:
-                    text = _read_blob(repo, sha)
-                    pom_spdx[sha] = pom_licenses(text) if text is not None else []
-                cand_ids = [x for x in pom_spdx[sha] if x != "NOASSERTION"]
-                if cand_ids:
-                    chosen_rel, chosen_sha, ids = rel, sha, cand_ids
+                project = read_pom(sha)
+                if project is None:
                     break
+                licenses = project.find("{*}licenses")
+                if licenses is not None:
+                    chosen_rel, chosen_sha = rel, sha
+                    ids = [x for x in _license_ids(licenses) if x != "NOASSERTION"]
+                    break
+                parent = project.find("{*}parent")
+                if parent is None:
+                    continue
+                target = parent.findtext("{*}relativePath", "").strip()
+                ref = _relative_blob(repo, q[0], rel, target) if target else None
+                if not ref:
+                    continue
+                candidate = read_pom(ref[1])
+                if candidate is None or not _matches_parent(parent, candidate):
+                    continue
+                licenses = candidate.find("{*}licenses")
+                if licenses is not None:
+                    chosen_rel, chosen_sha = ref
+                    ids = _license_ids(licenses)
+                    if any(x == "NOASSERTION" or x.startswith("LicenseRef-") for x in ids):
+                        ids = []
+                    break
+            else:
+                # Only fall back when every readable POM lacked a license declaration.
+                src = "none"
             entry = {"spdx": _expr(ids), "source": "pom", "files": [{"path": chosen_rel, "blob": chosen_sha}]}
             if fetch_error and not ids:
                 entry["error"] = fetch_error
-            results[q] = entry
-            continue
+            if src == "pom":
+                results[q] = entry
+                continue
+        else:
+            entry = {"spdx": "NOASSERTION", "source": "none", "files": []}
+
+        if src == "none":
+            header = _file_header(repo, *q)
+            if header:
+                results[q] = header
+                continue
+            tree = trees[q[0]]
+            items = [(f"{d}/{n}" if d else n, tree[d][n])
+                     for d, n in (("", "MIT-LICENSE.txt"), ("src/main/resources", "license.txt"))
+                     if n in tree.get(d, {})]
+            if len(items) != 1:
+                results[q] = entry
+                continue
+            src = "license_file"
 
         found = []
         for rel, sha in items:
+            commit = "HEAD" if src == "head_license_file" else q[0]
+            if (commit, rel) in links:
+                target = _read_blob(repo, sha)
+                ref = _relative_blob(repo, commit, rel, target) if target else None
+                if not ref:
+                    if target and len(items) == 1:
+                        header = _file_header(repo, *q)
+                        if header:
+                            results[q] = header
+                    continue
+                rel, sha = ref
+                if PurePosixPath(rel.lower()).suffix in _EXCLUDE_EXT:
+                    continue
             if sha not in blob_spdx:
-                text = _read_blob(repo, sha)
-                resolved_symlink = False
-                if text is not None and len(text) < 256 and "\n" not in text.strip():
-                    # Symlink blob pointing to another repo path (e.g. src/main/resources/META-INF/LICENSE)
-                    target = text.strip()
-                    if "/" in target and not target.startswith(("/", "..")):
-                        tcommit = "HEAD" if src == "head_license_file" else q[0]
-                        try:
-                            target_text = repo.run("cat-file", "blob", f"{tcommit}:{target}", lazy_fetch=fetch).decode("utf-8", "replace")
-                            if target_text:
-                                text = target_text
-                                resolved_symlink = True
-                        except GitError:
-                            pass
+                text = _read_blob(repo, sha, fetch=fetch)
                 if text is None:
                     blob_spdx[sha] = "ERROR"
                 else:
-                    blob_spdx[sha] = classify_text(text)
+                    if "the following files are subject to the apache license" in _norm(text):
+                        mixed_notices.add(sha)
+                        blob_spdx[sha] = "NOASSERTION"
+                    else:
+                        blob_spdx[sha] = classify_text(text)
                     out_file = store / f"{sha}.txt"
-                    if resolved_symlink or not out_file.exists():
+                    if not out_file.exists():
                         out_file.write_text(text, encoding="utf-8")
             found.append({"path": rel, "blob": sha, "spdx": blob_spdx[sha]})
+        if q in results:
+            continue
+        if len(found) == 1 and found[0]["blob"] in mixed_notices:
+            header = _file_header(repo, *q)
+            if header:
+                results[q] = header
+                continue
         ids = [x["spdx"] for x in found if x["spdx"] not in ("NOASSERTION", "ERROR")]
         entry = {"spdx": _expr(ids), "source": src, "files": found}
         if fetch_error and not ids:

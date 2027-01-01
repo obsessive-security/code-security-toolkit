@@ -182,7 +182,7 @@ def collect_prompt_versions(repo_root: Path, wanted_hashes: set[str]) -> list[di
     for location in locations:
         try:
             commits = subprocess.check_output(
-                ["git", "-C", str(repo_root), "log", "--format=%H", "--", location],
+                ["git", "-C", str(repo_root), "log", "--format=%H", "HEAD", "--branches", "--", location],
                 text=True, stderr=subprocess.DEVNULL,
             ).splitlines()
         except (OSError, subprocess.SubprocessError):
@@ -357,7 +357,7 @@ def render_dataset_card(
     noassertion = stats["file_licenses"].get("NOASSERTION", 0)
     exact_spdx = files_n - noassertion
     processed_pct = f"{(processed / total * 100):.1f}" if total else "0.0"
-    exact_spdx_pct = f"{(exact_spdx / files_n * 100):.1f}" if files_n else "0.0"
+    exact_spdx_pct = f"{(exact_spdx / files_n * 100):.2f}" if files_n else "0.0"
 
     status_parts = [f"`{k}`: {v:,}" for k, v in status.items() if k != "pending"]
     status_line = " · ".join(status_parts) if status_parts else "`none`: 0"
@@ -385,7 +385,7 @@ def render_dataset_card(
         "{{repos_count}}": f"{stats['distinct_repos_fixed']:,}",
         "{{dup_clusters}}": f"{stats['duplicate_clusters_multi']:,}",
         "{{status_line}}": status_line,
-        "{{vuln_class_table}}": _two_col_table(list(stats["vuln_class"].items()), "`vuln_class`", "Count"),
+        "{{vuln_class_table}}": _two_col_table([(k or "unclassified", v) for k, v in stats["vuln_class"].items()], "`vuln_class`", "Count"),
         "{{exact_spdx_pct}}": exact_spdx_pct,
         "{{exact_spdx_count}}": f"{exact_spdx:,}",
         "{{noassertion_count}}": f"{noassertion:,}",

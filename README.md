@@ -2,28 +2,41 @@
 
 Open-source vulnerability extraction tools and dataset pipeline for AI code security review and vulnerability detection.
 Builds paired vulnerable and fixed code at file, method, and diff hunk granularities.
-Starts with Java and Kotlin from OSV Maven (v0.2.1) and expands to other languages, ecosystems, and vulnerability sources.
+The first full Maven snapshot pairs selected security fixes with their vulnerable revisions and extracts Java and Kotlin methods.
 
 - **Dataset:** [obsessive-security/code-security-dataset](https://huggingface.co/datasets/obsessive-security/code-security-dataset)
 - **Repository:** [obsessive-security/code-security-toolkit](https://github.com/obsessive-security/code-security-toolkit)
 - **Author:** Dmitry Protsenko ([protsenko.dev](https://protsenko.dev))
 
-## Dataset (v0.2.1 Snapshot)
+## [Dataset v1.0.0](https://huggingface.co/datasets/obsessive-security/code-security-dataset/tree/v1.0.0)
 
-v0.2.1 processes **4,108 of 7,461** OSV Maven advisories (55.1%, December 2026 snapshot).
-Every confirmed fix ships at three aligned granularities (file, method, diff hunk) with sanitized problem text, CWE IDs, 28 canonical vulnerability classes, detectability labels, and per-file SPDX licenses.
+The pipeline processed all **7,461 advisories** in the December 2026 OSV Maven snapshot, up from 4,108 in v0.2.1.
+It identified fixes for **5,630 advisories** across **1,246 repositories**. A single advisory can have several fixes, including backports.
 
-| Metric | Count |
+| Release contents | Count |
 |---|---:|
-| Confirmed fixes (`status=fixed`) | 3,102 advisories (5,440 commits/ranges) |
-| File pairs | 14,716 across 921 repositories |
-| Java/Kotlin method pairs | 35,688 |
-| Diff hunks | 36,992 |
-| Exact SPDX license coverage | 97.7% (14,374 / 14,716 files; 870 verbatim texts) |
-| Six-source external endpoint match | 61.1% (1,896 / 3,102 fixed advisories) |
+| Fix records (commits or ranges) | 10,271 |
+| File pairs | 27,447 |
+| Java/Kotlin method rows | 63,315 |
+| Diff hunks | 69,724 |
+| File pairs with an identified license | 27,103 (98.75%) |
+| Upstream license texts | 1,175 |
 
-**Roadmap:** finish OSV Maven, expand Kotlin coverage beyond Maven, and add PyPI, npm, Go, Rust, and additional vulnerability datasets.
-See the [six-source dataset comparison](researches/datasources-comparison/README.md) for coverage and limitations.
+The remaining 344 file pairs retain metadata, with code and diff fields set to null. License labels include project-specific `LicenseRef` values.
+The [dataset card](https://huggingface.co/datasets/obsessive-security/code-security-dataset/blob/v1.0.0/README.md) lists all outcomes, including three failed judge runs and 242 ambiguous advisories.
+
+### Load the release
+
+```python
+from datasets import load_dataset
+
+methods = load_dataset(
+    "obsessive-security/code-security-dataset", "methods", split="full", revision="v1.0.0"
+)
+```
+
+All six tables use the `full` split. For evaluation, keep duplicate groups, repositories and backports together.
+The [six-source comparison](researches/datasources-comparison/README.md) covers an earlier snapshot.
 
 ## Pipeline
 
@@ -46,8 +59,8 @@ osvtool export-hf         Export six flat Parquet / JSONL.gz tables for Hugging 
 - **Clean fixed snapshots:** Applies only judge-selected security hunks onto the vulnerable file so file, method, and hunk views match (keeping the untouched upstream file as `fixed_upstream`).
 - **Tree-sitter methods:** Extracts enclosing Java and Kotlin methods overlapping selected hunks, paired by signature (`<fqcn>#<name>(<param types>)`).
 - **Hardened execution:** Treats all advisory and repo content as untrusted data, runs network git inside a read-only Chainguard container (`OSVTOOL_GIT_SANDBOX=docker`), and restricts judges to allowlisted `osvtool inspect` views.
-- **Leak-free labels:** Strips fixed versions, patch URLs, and workarounds from `problem_text`; normalizes `vuln_class` into 28 canonical classes; attaches `duplicate_group` IDs for leak-free train/test splits.
-- **License provenance:** Resolves the nearest upstream license file or `pom.xml` declaration per changed file and preserves verbatim license texts.
+- **Leakage controls:** Strips fixed versions, patch URLs, and workarounds from `problem_text`; normalizes `vuln_class` into 28 canonical classes; attaches `duplicate_group` IDs to help group related examples during splitting.
+- **License provenance:** Resolves the nearest upstream license file or `pom.xml` declaration per changed file, checks source headers when needed, and preserves verbatim license texts.
 
 ## Setup & Usage
 
@@ -68,7 +81,7 @@ osvtool build-repo-map
 osvtool run --only-resolve
 osvtool run --workers 4 --judges claude,agy,codex
 osvtool licenses --workers 8
-osvtool export-hf
+osvtool export-hf --format jsonl.gz --out workspace/export/hf-v1.0.0 --release-version v1.0.0
 pytest
 ```
 
@@ -99,5 +112,5 @@ Starting with v0.2.1, original project-controlled annotations, vulnerability-to-
 See [LICENSE-DATA.md](LICENSE-DATA.md) for covered fields, exclusions, the v0.1/v0.2 historical release boundary, and attribution examples.
 
 - **Original annotations, labels, mappings, prompts, docs, and `researches/` reports:** **CC-BY-4.0** (no commercial permission required; attribution required).
-- **Upstream source code, methods, diffs, and commit messages:** Excluded from `CC-BY-4.0`; governed by each repository's original license (`license_spdx`, verbatim texts in `licenses`), with links and identifiers only where redistribution rights remain unclear.
+- **Upstream source code, methods, diffs, and commit messages:** Excluded from `CC-BY-4.0`; governed by each repository's original license (`license_spdx`, verbatim texts in `licenses`), with code and diffs omitted for `NOASSERTION` rows.
 - **Upstream advisory metadata (`summary`, `details`, `aliases`, `cwe_ids`, `severity`):** Sourced via [OSV.dev](https://osv.dev) under source-specific upstream terms (GitHub Security Advisories, Gradle Security Advisories, OpenSSF Malicious Packages, and originating CVE/NVD/CNA records).

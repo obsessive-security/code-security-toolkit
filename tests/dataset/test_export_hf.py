@@ -286,3 +286,14 @@ def test_export_omits_code_for_noassertion_license(tmp_path):
     hrow = json.loads(next(gzip.open(out / "data/hunks/full-00000-of-00001.jsonl.gz", "rt")))
     assert hrow["hunk_text"] is None
 
+
+
+def test_prompt_only_on_historical_branch(make_repo, git):
+    path = "prompts/ANALYZE.md"
+    repo, commits = make_repo([{"files": {path: "current"}}, {"files": {path: "historical"}}])
+    git(repo, "branch", "archive")
+    git(repo, "checkout", "--detach", commits[0])
+    git(repo, "branch", "-f", "main", commits[0])
+    wanted = hashlib.sha256(b"historical").hexdigest()[:16]
+    rows = collect_prompt_versions(repo, {wanted})
+    assert [(r["prompt_hash"], r["git_commit"]) for r in rows] == [(wanted, commits[1])]

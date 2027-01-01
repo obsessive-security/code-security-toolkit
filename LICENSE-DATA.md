@@ -4,7 +4,7 @@ Copyright (C) 2026 Dmitry Protsenko ([protsenko.dev](https://protsenko.dev)).
 
 ## 1. Scope of CC BY 4.0 Coverage
 
-Starting with the next dataset release after v0.2, and for all original repository documentation and research reports going forward, the project releases its original data assets under the **Creative Commons Attribution 4.0 International License (`CC-BY-4.0`)**:
+Starting with v0.2.1, and for all original repository documentation and research reports going forward, the project releases its original data assets under the **Creative Commons Attribution 4.0 International License (`CC-BY-4.0`)**:
 
 - Human-readable summary: https://creativecommons.org/licenses/by/4.0/
 - Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
@@ -61,8 +61,8 @@ Third-party content bundled in or referenced by exports is **excluded** from `CC
 
 ## 5. Unresolved Rights and Redistribution Policy
 
-- **Unclear upstream code licenses (`NOASSERTION`):** Files whose upstream license could not be mapped to an exact SPDX identifier are flagged with `license_spdx="NOASSERTION"` (342 of 14,716 files across 64 repositories in the v0.2 snapshot).
-- **Redistribution rule:** Where upstream redistribution rights are unclear (`license_spdx="NOASSERTION"`), `osvtool export-hf` omits third-party source code, diffs, and hunk text (`vulnerable_code`, `fixed_code`, `fixed_upstream_code`, `diff_text`, `hunk_text` set to `null`) and publishes repository URLs, commit SHAs, paths, and advisory identifiers only.
+- **Unclear upstream code licenses (`NOASSERTION`):** In v1.0.0, 344 of 27,447 file pairs across 45 repositories have no identified license. The other 27,103 include SPDX identifiers, expressions and project-specific `LicenseRef` labels.
+- **Redistribution rule:** For unresolved rows, the published export retains metadata and sets applicable source and diff fields (`vulnerable_code`, `fixed_code`, `fixed_upstream_code`, `diff_text`, `hunk_text`) to `null`.
 - **Mixed-license bundle notice:** Dataset exports are mixed-license bundles (`CC-BY-4.0` original annotations plus third-party upstream code and advisory records). Consumers must honor both `CC-BY-4.0` attribution for project annotations and the per-file `license_spdx` notices for any third-party source code used.
 
 ## 6. Attribution Example
